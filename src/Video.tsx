@@ -1,7 +1,6 @@
 import React, { useEffect, useLayoutEffect, useRef, useState } from "react";
 import {
   AbsoluteFill,
-  Audio,
   Easing,
   Sequence,
   continueRender,
@@ -12,6 +11,7 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from "remotion";
+import { Audio } from "@remotion/media";
 import type { CSSProperties } from "react";
 
 /* ---------- Types (mengikuti props/remotion-props.json) ---------- */
