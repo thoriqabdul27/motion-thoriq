@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<g id="sedotan"><path d="M262 340 L262 70 L40 70" stroke="#7a6585" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M262 340 L262 70 L40 70" stroke="#bfe3ee" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+<g id="gelas"><path d="M130 140 L382 140 L350 496 L162 496 Z" fill="#ffffff" stroke="#7a6585" stroke-width="6" stroke-linejoin="round"/></g>
+<g id="teh"><path d="M140 190 L372 190 L346 486 L166 486 Z" fill="#e8a094"/></g>
+<g id="es" data-poros="256 300"><rect x="170" y="206" width="70" height="70" rx="12" fill="#bfe3ee" transform="rotate(-14 205 241)"/><rect x="262" y="236" width="64" height="64" rx="12" fill="#bfe3ee" transform="rotate(12 294 268)"/><rect x="204" y="320" width="60" height="60" rx="12" fill="#bfe3ee" transform="rotate(8 234 350)"/></g>
+</svg>

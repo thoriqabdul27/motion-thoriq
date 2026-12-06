@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+<rect width="1080" height="1920" fill="#8ecae6"/>
+<path d="M0 520 Q270 470 540 520 T1080 520" stroke="#ffffff" stroke-width="10" fill="none" stroke-linecap="round"/>
+<path d="M0 1500 Q270 1450 540 1500 T1080 1500" stroke="#ffffff" stroke-width="10" fill="none" stroke-linecap="round"/>
+<path d="M50 900 L300 820 L520 850 L720 890 L1030 980 L1010 1090 L700 1060 L420 1030 L260 1020 L70 1010 Z" fill="#fdf0d5" stroke="#1d2b3a" stroke-width="10" stroke-linejoin="round"/>
+</svg>

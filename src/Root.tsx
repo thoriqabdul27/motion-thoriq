@@ -2,17 +2,39 @@ import React from "react";
 import { Composition } from "remotion";
 import { Video, type VideoProps } from "./Video";
 import props from "../props/remotion-props.json";
+import propsEsTeh from "../props/remotion-props-es-teh.json";
+import propsRindu from "../props/remotion-props-es-teh-rindu.json";
 
 export const RemotionRoot: React.FC = () => {
   return (
-    <Composition
-      id="SemutSegedeMobil"
-      component={Video}
-      durationInFrames={props.meta.durasiFrame}
-      fps={props.meta.fps}
-      width={props.meta.lebar}
-      height={props.meta.tinggi}
-      defaultProps={props as unknown as VideoProps}
-    />
+    <>
+      <Composition
+        id="SemutSegedeMobil"
+        component={Video}
+        durationInFrames={props.meta.durasiFrame}
+        fps={props.meta.fps}
+        width={props.meta.lebar}
+        height={props.meta.tinggi}
+        defaultProps={props as unknown as VideoProps}
+      />
+      <Composition
+        id="EsTehBanyuwangi"
+        component={Video}
+        durationInFrames={propsEsTeh.meta.durasiFrame}
+        fps={propsEsTeh.meta.fps}
+        width={propsEsTeh.meta.lebar}
+        height={propsEsTeh.meta.tinggi}
+        defaultProps={propsEsTeh as unknown as VideoProps}
+      />
+      <Composition
+        id="EsTehRindu"
+        component={Video}
+        durationInFrames={propsRindu.meta.durasiFrame}
+        fps={propsRindu.meta.fps}
+        width={propsRindu.meta.lebar}
+        height={propsRindu.meta.tinggi}
+        defaultProps={propsRindu as unknown as VideoProps}
+      />
+    </>
   );
 };

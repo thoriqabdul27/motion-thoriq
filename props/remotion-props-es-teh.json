@@ -1,0 +1,1476 @@
+{
+  "meta": {
+    "judul": "Es Teh Banyuwangi, Kamu di Bekasi",
+    "akun": "@freaknfact",
+    "bahasa": "id",
+    "fps": 30,
+    "lebar": 1080,
+    "tinggi": 1920,
+    "durasiDetik": 70,
+    "durasiFrame": 2100
+  },
+  "palet": {
+    "latar": "#fdf0d5",
+    "utama": "#c8561e",
+    "aksen": "#ffb703",
+    "gelap": "#1d2b3a",
+    "terang": "#ffffff",
+    "es": "#8ecae6"
+  },
+  "audio": {
+    "voiceover": null,
+    "musik": null,
+    "volumeMusik": 0.15
+  },
+  "aset": [
+    {
+      "id": "orang",
+      "file": "es-teh/karakter/orang.svg",
+      "jenis": "karakter",
+      "bagian": [
+        "badan",
+        "kepala",
+        "mata",
+        "mulut",
+        "lengan-kiri",
+        "lengan-kanan"
+      ]
+    },
+    {
+      "id": "orang-nyedot",
+      "file": "es-teh/karakter/orang-nyedot.svg",
+      "jenis": "karakter",
+      "bagian": [
+        "badan",
+        "kepala",
+        "mata",
+        "mulut",
+        "lengan-kiri",
+        "lengan-kanan",
+        "sedotan-mulut"
+      ]
+    },
+    {
+      "id": "gelas",
+      "file": "es-teh/karakter/gelas.svg",
+      "jenis": "properti",
+      "bagian": [
+        "sedotan",
+        "gelas",
+        "teh",
+        "es"
+      ]
+    },
+    {
+      "id": "sedotan",
+      "file": "es-teh/karakter/sedotan.svg",
+      "jenis": "properti",
+      "bagian": [
+        "sedotan",
+        "teh"
+      ]
+    },
+    {
+      "id": "udara",
+      "file": "es-teh/karakter/udara.svg",
+      "jenis": "properti",
+      "bagian": [
+        "awan",
+        "panah"
+      ]
+    },
+    {
+      "id": "gedung",
+      "file": "es-teh/karakter/gedung.svg",
+      "jenis": "properti",
+      "bagian": [
+        "gedung",
+        "penanda"
+      ]
+    },
+    {
+      "id": "kalender",
+      "file": "es-teh/karakter/kalender.svg",
+      "jenis": "properti",
+      "bagian": [
+        "kalender",
+        "lembar",
+        "cincin"
+      ]
+    },
+    {
+      "id": "tetes",
+      "file": "es-teh/karakter/tetes.svg",
+      "jenis": "properti",
+      "bagian": [
+        "tetes"
+      ]
+    },
+    {
+      "id": "pin",
+      "file": "es-teh/karakter/pin.svg",
+      "jenis": "properti",
+      "bagian": [
+        "pin"
+      ]
+    },
+    {
+      "id": "latar-peta",
+      "file": "es-teh/karakter/latar-peta.svg",
+      "jenis": "latar",
+      "bagian": []
+    },
+    {
+      "id": "latar-langit",
+      "file": "es-teh/karakter/latar-langit.svg",
+      "jenis": "latar",
+      "bagian": []
+    },
+    {
+      "id": "latar-warung",
+      "file": "es-teh/karakter/latar-warung.svg",
+      "jenis": "latar",
+      "bagian": []
+    }
+  ],
+  "adegan": [
+    {
+      "id": "adegan-1",
+      "bagianNaskah": "hook",
+      "mulaiFrame": 0,
+      "durasiFrame": 132,
+      "voiceover": "Kamu di Bekasi. Es tehmu di Banyuwangi. Cuma ada satu sedotan.",
+      "latar": "latar-peta",
+      "elemen": [
+        {
+          "id": "orang-bekasi",
+          "aset": "orang",
+          "x": 270,
+          "y": 730,
+          "skala": 0.9,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "geser-kiri",
+            "frame": 0,
+            "durasi": 15
+          },
+          "gerak": [
+            {
+              "animasi": "kedip",
+              "bagian": "mata",
+              "kecepatan": 0.4,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "gelas-banyuwangi",
+          "aset": "gelas",
+          "x": 810,
+          "y": 1330,
+          "skala": 0.8,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "geser-kanan",
+            "frame": 6,
+            "durasi": 15
+          },
+          "gerak": [
+            {
+              "animasi": "melayang",
+              "bagian": null,
+              "kecepatan": 0.5,
+              "kekuatan": 10
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "pin-bekasi",
+          "aset": "pin",
+          "x": 150,
+          "y": 880,
+          "skala": 0.4,
+          "rotasi": 0,
+          "lapisan": 3,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 30,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "denyut",
+              "bagian": "pin",
+              "kecepatan": 1,
+              "kekuatan": 6
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "pin-banyuwangi",
+          "aset": "pin",
+          "x": 940,
+          "y": 990,
+          "skala": 0.4,
+          "rotasi": 0,
+          "lapisan": 3,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 50,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "denyut",
+              "bagian": "pin",
+              "kecepatan": 1,
+              "kekuatan": 6
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "KAMU DI BEKASI, ES TEHMU DI BANYUWANGI",
+          "mulaiFrame": 0,
+          "durasiFrame": 125,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        },
+        {
+          "teks": "BEKASI",
+          "mulaiFrame": 40,
+          "durasiFrame": 90,
+          "posisi": {
+            "x": 170,
+            "y": 1010
+          },
+          "gaya": "label",
+          "animasi": "muncul"
+        },
+        {
+          "teks": "BANYUWANGI",
+          "mulaiFrame": 60,
+          "durasiFrame": 70,
+          "posisi": {
+            "x": 860,
+            "y": 1120
+          },
+          "gaya": "label",
+          "animasi": "muncul"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "whoosh.mp3",
+          "frame": 0
+        }
+      ],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-2",
+      "bagianNaskah": "bukti",
+      "mulaiFrame": 132,
+      "durasiFrame": 264,
+      "voiceover": "Jaraknya sekitar sembilan ratus kilometer. Sedotannya aku sambungin lurus, dari mulutmu sampai gelas itu. Sekarang kamu sedot. Pertanyaannya, kapan es tehnya sampai?",
+      "latar": "latar-peta",
+      "elemen": [
+        {
+          "id": "orang-bekasi",
+          "aset": "orang",
+          "x": 270,
+          "y": 730,
+          "skala": 0.9,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "muncul",
+            "frame": 0,
+            "durasi": 1
+          },
+          "gerak": [
+            {
+              "animasi": "kedip",
+              "bagian": "mata",
+              "kecepatan": 0.4,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": {
+            "animasi": "hilang",
+            "frame": 168,
+            "durasi": 4
+          }
+        },
+        {
+          "id": "orang-nyedot",
+          "aset": "orang-nyedot",
+          "x": 270,
+          "y": 730,
+          "skala": 0.9,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "muncul",
+            "frame": 168,
+            "durasi": 4
+          },
+          "gerak": [],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "gelas-banyuwangi",
+          "aset": "gelas",
+          "x": 810,
+          "y": 1330,
+          "skala": 0.8,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "muncul",
+            "frame": 0,
+            "durasi": 1
+          },
+          "gerak": [
+            {
+              "animasi": "melayang",
+              "bagian": null,
+              "kecepatan": 0.5,
+              "kekuatan": 10
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "pin-bekasi",
+          "aset": "pin",
+          "x": 150,
+          "y": 880,
+          "skala": 0.4,
+          "rotasi": 0,
+          "lapisan": 3,
+          "cermin": false,
+          "masuk": {
+            "animasi": "muncul",
+            "frame": 0,
+            "durasi": 1
+          },
+          "gerak": [],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "pin-banyuwangi",
+          "aset": "pin",
+          "x": 940,
+          "y": 990,
+          "skala": 0.4,
+          "rotasi": 0,
+          "lapisan": 3,
+          "cermin": false,
+          "masuk": {
+            "animasi": "muncul",
+            "frame": 0,
+            "durasi": 1
+          },
+          "gerak": [],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "sedotan-panjang",
+          "aset": "sedotan",
+          "x": 545,
+          "y": 1010,
+          "skala": 1.55,
+          "rotasi": 12,
+          "lapisan": 1,
+          "cermin": false,
+          "masuk": {
+            "animasi": "tumbuh",
+            "frame": 40,
+            "durasi": 60
+          },
+          "gerak": [
+            {
+              "animasi": "bersinar",
+              "bagian": "teh",
+              "kecepatan": 1,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "±900 KM",
+          "mulaiFrame": 20,
+          "durasiFrame": 140,
+          "posisi": {
+            "x": 540,
+            "y": 560
+          },
+          "gaya": "angka",
+          "animasi": "pop"
+        },
+        {
+          "teks": "SEKARANG KAMU SEDOT",
+          "mulaiFrame": 170,
+          "durasiFrame": 90,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "pop.mp3",
+          "frame": 40
+        },
+        {
+          "file": "srrp.mp3",
+          "frame": 170
+        }
+      ],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-3",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 396,
+      "durasiFrame": 420,
+      "voiceover": "Pertama, kamu harus tahu satu hal. Sedotan itu nggak menyedot. Kamu cuma bikin tekanan di mulut jadi lebih kecil. Udara di luar yang mendorong teh naik ke mulutmu. Jadi yang kerja bukan kamu. Tapi udara.",
+      "latar": "#fdf0d5",
+      "elemen": [
+        {
+          "id": "orang-nyedot",
+          "aset": "orang-nyedot",
+          "x": 290,
+          "y": 1330,
+          "skala": 0.9,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "geser-kiri",
+            "frame": 0,
+            "durasi": 15
+          },
+          "gerak": [],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "gelas",
+          "aset": "gelas",
+          "x": 780,
+          "y": 1330,
+          "skala": 0.9,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "geser-kanan",
+            "frame": 0,
+            "durasi": 15
+          },
+          "gerak": [
+            {
+              "animasi": "denyut",
+              "bagian": "es",
+              "kecepatan": 1,
+              "kekuatan": 4
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "udara",
+          "aset": "udara",
+          "x": 780,
+          "y": 760,
+          "skala": 1.2,
+          "rotasi": 0,
+          "lapisan": 3,
+          "cermin": false,
+          "masuk": {
+            "animasi": "geser-atas",
+            "frame": 20,
+            "durasi": 20
+          },
+          "gerak": [
+            {
+              "animasi": "denyut",
+              "bagian": "panah",
+              "kecepatan": 1.2,
+              "kekuatan": 8
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "SEDOTAN NGGAK MENYEDOT",
+          "mulaiFrame": 20,
+          "durasiFrame": 170,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        },
+        {
+          "teks": "UDARA YANG MENDORONG",
+          "mulaiFrame": 200,
+          "durasiFrame": 190,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "ketik"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "whoosh.mp3",
+          "frame": 20
+        }
+      ],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-4",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 816,
+      "durasiFrame": 360,
+      "voiceover": "Dan tenaga udara itu ada batasnya. Cuma sanggup mendorong air naik sepuluh meter. Lebih tinggi dari itu, airnya putus. Jadi kalau sedotanmu naik ke gedung, kamu nyerah di lantai tiga.",
+      "latar": "latar-langit",
+      "elemen": [
+        {
+          "id": "gedung",
+          "aset": "gedung",
+          "x": 540,
+          "y": 1000,
+          "skala": 2.0,
+          "rotasi": 0,
+          "lapisan": 1,
+          "cermin": false,
+          "masuk": {
+            "animasi": "tumbuh",
+            "frame": 0,
+            "durasi": 30
+          },
+          "gerak": [
+            {
+              "animasi": "denyut",
+              "bagian": "penanda",
+              "kecepatan": 1,
+              "kekuatan": 6
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "orang",
+          "aset": "orang",
+          "x": 200,
+          "y": 1420,
+          "skala": 0.5,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 20,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "kedip",
+              "bagian": "mata",
+              "kecepatan": 0.4,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "gelas",
+          "aset": "gelas",
+          "x": 880,
+          "y": 1420,
+          "skala": 0.5,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 28,
+            "durasi": 10
+          },
+          "gerak": [],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "MAKS ±10 METER",
+          "mulaiFrame": 40,
+          "durasiFrame": 170,
+          "posisi": {
+            "x": 540,
+            "y": 560
+          },
+          "gaya": "angka",
+          "animasi": "pop"
+        },
+        {
+          "teks": "LANTAI 3 NYERAH",
+          "mulaiFrame": 230,
+          "durasiFrame": 120,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "pop.mp3",
+          "frame": 40
+        }
+      ],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-5",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 1176,
+      "durasiFrame": 420,
+      "voiceover": "Untungnya sedotanku datar di tanah. Tapi sekarang musuhnya gesekan. Teh harus lewat lubang selebar enam milimeter sejauh sembilan ratus kilometer. Hitunganku, kamu butuh tekanan sekitar delapan ribu kali tekanan udara. Padahal kamu cuma punya satu.",
+      "latar": "#1d2b3a",
+      "elemen": [
+        {
+          "id": "sedotan-panjang",
+          "aset": "sedotan",
+          "x": 540,
+          "y": 960,
+          "skala": 2.1,
+          "rotasi": 0,
+          "lapisan": 1,
+          "cermin": false,
+          "masuk": {
+            "animasi": "zoom-in",
+            "frame": 0,
+            "durasi": 20
+          },
+          "gerak": [
+            {
+              "animasi": "bersinar",
+              "bagian": "teh",
+              "kecepatan": 1,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "tetes",
+          "aset": "tetes",
+          "x": 120,
+          "y": 960,
+          "skala": 0.15,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 20,
+            "durasi": 8
+          },
+          "gerak": [],
+          "pindah": [
+            {
+              "frame": 20,
+              "x": 120,
+              "y": 960
+            },
+            {
+              "frame": 419,
+              "x": 150,
+              "y": 960
+            }
+          ],
+          "keluar": null
+        },
+        {
+          "id": "orang",
+          "aset": "orang",
+          "x": 160,
+          "y": 1350,
+          "skala": 0.6,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "geser-kiri",
+            "frame": 10,
+            "durasi": 15
+          },
+          "gerak": [
+            {
+              "animasi": "kedip",
+              "bagian": "mata",
+              "kecepatan": 0.4,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "gelas",
+          "aset": "gelas",
+          "x": 900,
+          "y": 1350,
+          "skala": 0.6,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "geser-kanan",
+            "frame": 10,
+            "durasi": 15
+          },
+          "gerak": [],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "±25.000 LITER",
+          "mulaiFrame": 40,
+          "durasiFrame": 170,
+          "posisi": "atas",
+          "gaya": "angka",
+          "animasi": "pop"
+        },
+        {
+          "teks": "isi sedotan itu (contoh)",
+          "mulaiFrame": 60,
+          "durasiFrame": 150,
+          "posisi": {
+            "x": 540,
+            "y": 640
+          },
+          "gaya": "label",
+          "animasi": "muncul"
+        },
+        {
+          "teks": "BUTUH ±8.000× TEKANAN UDARA",
+          "mulaiFrame": 220,
+          "durasiFrame": 190,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        },
+        {
+          "teks": "KAMU CUMA PUNYA 1×",
+          "mulaiFrame": 330,
+          "durasiFrame": 85,
+          "posisi": {
+            "x": 540,
+            "y": 1250
+          },
+          "gaya": "judul",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "whoosh.mp3",
+          "frame": 0
+        }
+      ],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-6",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 1596,
+      "durasiFrame": 252,
+      "voiceover": "Dengan satu tekanan udara, tehnya cuma merayap seperdelapan milimeter per detik. Tetes pertama baru sampai ke mulutmu dua ratus tahun lagi.",
+      "latar": "#fdf0d5",
+      "elemen": [
+        {
+          "id": "kalender",
+          "aset": "kalender",
+          "x": 540,
+          "y": 760,
+          "skala": 1.3,
+          "rotasi": 0,
+          "lapisan": 1,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 0,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "lembar",
+              "kecepatan": 1.5,
+              "kekuatan": 10
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "tetes",
+          "aset": "tetes",
+          "x": 300,
+          "y": 1280,
+          "skala": 0.5,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 10,
+            "durasi": 10
+          },
+          "gerak": [],
+          "pindah": [
+            {
+              "frame": 10,
+              "x": 300,
+              "y": 1280
+            },
+            {
+              "frame": 251,
+              "x": 330,
+              "y": 1280
+            }
+          ],
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "1/8 MM PER DETIK",
+          "mulaiFrame": 10,
+          "durasiFrame": 110,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        },
+        {
+          "teks": "±200 TAHUN",
+          "mulaiFrame": 130,
+          "durasiFrame": 120,
+          "posisi": {
+            "x": 540,
+            "y": 1110
+          },
+          "gaya": "angka",
+          "animasi": "pop"
+        },
+        {
+          "teks": "hitungan kasar",
+          "mulaiFrame": 140,
+          "durasiFrame": 110,
+          "posisi": {
+            "x": 540,
+            "y": 1480
+          },
+          "gaya": "label",
+          "animasi": "muncul"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "pop.mp3",
+          "frame": 130
+        }
+      ],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-7",
+      "bagianNaskah": "cta",
+      "mulaiFrame": 1848,
+      "durasiFrame": 252,
+      "voiceover": "Jadi es tehmu aman, masih di Banyuwangi. Beli yang di warung depan aja. Komen KURANG ANEH buat fakta aneh lainnya.",
+      "latar": "latar-warung",
+      "elemen": [
+        {
+          "id": "orang",
+          "aset": "orang",
+          "x": 270,
+          "y": 1250,
+          "skala": 0.9,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 0,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "kedip",
+              "bagian": "mata",
+              "kecepatan": 0.4,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "gelas",
+          "aset": "gelas",
+          "x": 800,
+          "y": 1300,
+          "skala": 0.8,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 6,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "melayang",
+              "bagian": null,
+              "kecepatan": 0.6,
+              "kekuatan": 10
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "ES TEHMU AMAN",
+          "mulaiFrame": 0,
+          "durasiFrame": 100,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        },
+        {
+          "teks": "KOMEN: KURANG ANEH",
+          "mulaiFrame": 110,
+          "durasiFrame": 142,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "pop.mp3",
+          "frame": 0
+        }
+      ],
+      "transisi": {
+        "jenis": "potong",
+        "durasiFrame": 0
+      }
+    }
+  ],
+  "subtitle": [
+    {
+      "teks": "Kamu di Bekasi.",
+      "mulaiFrame": 0,
+      "selesaiFrame": 36,
+      "kataKunci": [
+        "Bekasi"
+      ]
+    },
+    {
+      "teks": "Es tehmu di Banyuwangi.",
+      "mulaiFrame": 36,
+      "selesaiFrame": 84,
+      "kataKunci": [
+        "Banyuwangi"
+      ]
+    },
+    {
+      "teks": "Cuma ada satu sedotan.",
+      "mulaiFrame": 84,
+      "selesaiFrame": 132,
+      "kataKunci": [
+        "sedotan"
+      ]
+    },
+    {
+      "teks": "Jaraknya sekitar sembilan",
+      "mulaiFrame": 132,
+      "selesaiFrame": 168,
+      "kataKunci": [
+        "Jaraknya"
+      ]
+    },
+    {
+      "teks": "ratus kilometer.",
+      "mulaiFrame": 168,
+      "selesaiFrame": 192,
+      "kataKunci": [
+        "kilometer"
+      ]
+    },
+    {
+      "teks": "Sedotannya aku sambungin lurus,",
+      "mulaiFrame": 192,
+      "selesaiFrame": 240,
+      "kataKunci": [
+        "Sedotannya"
+      ]
+    },
+    {
+      "teks": "dari mulutmu sampai",
+      "mulaiFrame": 240,
+      "selesaiFrame": 276,
+      "kataKunci": [
+        "mulutmu"
+      ]
+    },
+    {
+      "teks": "gelas itu.",
+      "mulaiFrame": 276,
+      "selesaiFrame": 300,
+      "kataKunci": [
+        "gelas"
+      ]
+    },
+    {
+      "teks": "Sekarang kamu sedot.",
+      "mulaiFrame": 300,
+      "selesaiFrame": 336,
+      "kataKunci": [
+        "Sekarang"
+      ]
+    },
+    {
+      "teks": "Pertanyaannya, kapan es",
+      "mulaiFrame": 336,
+      "selesaiFrame": 372,
+      "kataKunci": [
+        "Pertanyaannya"
+      ]
+    },
+    {
+      "teks": "tehnya sampai?",
+      "mulaiFrame": 372,
+      "selesaiFrame": 396,
+      "kataKunci": [
+        "tehnya"
+      ]
+    },
+    {
+      "teks": "Pertama, kamu harus tahu",
+      "mulaiFrame": 396,
+      "selesaiFrame": 444,
+      "kataKunci": [
+        "Pertama"
+      ]
+    },
+    {
+      "teks": "satu hal.",
+      "mulaiFrame": 444,
+      "selesaiFrame": 468,
+      "kataKunci": [
+        "hal"
+      ]
+    },
+    {
+      "teks": "Sedotan itu nggak menyedot.",
+      "mulaiFrame": 468,
+      "selesaiFrame": 516,
+      "kataKunci": [
+        "menyedot"
+      ]
+    },
+    {
+      "teks": "Kamu cuma bikin tekanan",
+      "mulaiFrame": 516,
+      "selesaiFrame": 564,
+      "kataKunci": [
+        "tekanan"
+      ]
+    },
+    {
+      "teks": "di mulut jadi",
+      "mulaiFrame": 564,
+      "selesaiFrame": 600,
+      "kataKunci": [
+        "mulut"
+      ]
+    },
+    {
+      "teks": "lebih kecil.",
+      "mulaiFrame": 600,
+      "selesaiFrame": 624,
+      "kataKunci": [
+        "kecil"
+      ]
+    },
+    {
+      "teks": "Udara di luar yang",
+      "mulaiFrame": 624,
+      "selesaiFrame": 672,
+      "kataKunci": [
+        "Udara"
+      ]
+    },
+    {
+      "teks": "mendorong teh naik",
+      "mulaiFrame": 672,
+      "selesaiFrame": 708,
+      "kataKunci": [
+        "mendorong"
+      ]
+    },
+    {
+      "teks": "ke mulutmu.",
+      "mulaiFrame": 708,
+      "selesaiFrame": 732,
+      "kataKunci": [
+        "mulutmu"
+      ]
+    },
+    {
+      "teks": "Jadi yang kerja",
+      "mulaiFrame": 732,
+      "selesaiFrame": 768,
+      "kataKunci": [
+        "kerja"
+      ]
+    },
+    {
+      "teks": "bukan kamu.",
+      "mulaiFrame": 768,
+      "selesaiFrame": 792,
+      "kataKunci": [
+        "bukan"
+      ]
+    },
+    {
+      "teks": "Tapi udara.",
+      "mulaiFrame": 792,
+      "selesaiFrame": 816,
+      "kataKunci": [
+        "udara"
+      ]
+    },
+    {
+      "teks": "Dan tenaga udara itu",
+      "mulaiFrame": 816,
+      "selesaiFrame": 864,
+      "kataKunci": [
+        "tenaga"
+      ]
+    },
+    {
+      "teks": "ada batasnya.",
+      "mulaiFrame": 864,
+      "selesaiFrame": 888,
+      "kataKunci": [
+        "batasnya"
+      ]
+    },
+    {
+      "teks": "Cuma sanggup mendorong air",
+      "mulaiFrame": 888,
+      "selesaiFrame": 936,
+      "kataKunci": [
+        "mendorong"
+      ]
+    },
+    {
+      "teks": "naik sepuluh meter.",
+      "mulaiFrame": 936,
+      "selesaiFrame": 972,
+      "kataKunci": [
+        "sepuluh"
+      ]
+    },
+    {
+      "teks": "Lebih tinggi dari itu,",
+      "mulaiFrame": 972,
+      "selesaiFrame": 1020,
+      "kataKunci": [
+        "tinggi"
+      ]
+    },
+    {
+      "teks": "airnya putus.",
+      "mulaiFrame": 1020,
+      "selesaiFrame": 1044,
+      "kataKunci": [
+        "airnya"
+      ]
+    },
+    {
+      "teks": "Jadi kalau sedotanmu naik",
+      "mulaiFrame": 1044,
+      "selesaiFrame": 1092,
+      "kataKunci": [
+        "sedotanmu"
+      ]
+    },
+    {
+      "teks": "ke gedung, kamu nyerah",
+      "mulaiFrame": 1092,
+      "selesaiFrame": 1140,
+      "kataKunci": [
+        "gedung"
+      ]
+    },
+    {
+      "teks": "di lantai tiga.",
+      "mulaiFrame": 1140,
+      "selesaiFrame": 1176,
+      "kataKunci": [
+        "lantai"
+      ]
+    },
+    {
+      "teks": "Untungnya sedotanku datar",
+      "mulaiFrame": 1176,
+      "selesaiFrame": 1212,
+      "kataKunci": [
+        "Untungnya"
+      ]
+    },
+    {
+      "teks": "di tanah.",
+      "mulaiFrame": 1212,
+      "selesaiFrame": 1236,
+      "kataKunci": [
+        "tanah"
+      ]
+    },
+    {
+      "teks": "Tapi sekarang musuhnya gesekan.",
+      "mulaiFrame": 1236,
+      "selesaiFrame": 1284,
+      "kataKunci": [
+        "sekarang"
+      ]
+    },
+    {
+      "teks": "Teh harus lewat lubang",
+      "mulaiFrame": 1284,
+      "selesaiFrame": 1332,
+      "kataKunci": [
+        "lubang"
+      ]
+    },
+    {
+      "teks": "selebar enam milimeter sejauh",
+      "mulaiFrame": 1332,
+      "selesaiFrame": 1380,
+      "kataKunci": [
+        "milimeter"
+      ]
+    },
+    {
+      "teks": "sembilan ratus kilometer.",
+      "mulaiFrame": 1380,
+      "selesaiFrame": 1416,
+      "kataKunci": [
+        "kilometer"
+      ]
+    },
+    {
+      "teks": "Hitunganku, kamu butuh tekanan",
+      "mulaiFrame": 1416,
+      "selesaiFrame": 1464,
+      "kataKunci": [
+        "Hitunganku"
+      ]
+    },
+    {
+      "teks": "sekitar delapan ribu kali",
+      "mulaiFrame": 1464,
+      "selesaiFrame": 1512,
+      "kataKunci": [
+        "sekitar"
+      ]
+    },
+    {
+      "teks": "tekanan udara.",
+      "mulaiFrame": 1512,
+      "selesaiFrame": 1536,
+      "kataKunci": [
+        "tekanan"
+      ]
+    },
+    {
+      "teks": "Padahal kamu cuma",
+      "mulaiFrame": 1536,
+      "selesaiFrame": 1572,
+      "kataKunci": [
+        "Padahal"
+      ]
+    },
+    {
+      "teks": "punya satu.",
+      "mulaiFrame": 1572,
+      "selesaiFrame": 1596,
+      "kataKunci": [
+        "punya"
+      ]
+    },
+    {
+      "teks": "Dengan satu tekanan udara,",
+      "mulaiFrame": 1596,
+      "selesaiFrame": 1644,
+      "kataKunci": [
+        "tekanan"
+      ]
+    },
+    {
+      "teks": "tehnya cuma merayap seperdelapan",
+      "mulaiFrame": 1644,
+      "selesaiFrame": 1692,
+      "kataKunci": [
+        "seperdelapan"
+      ]
+    },
+    {
+      "teks": "milimeter per detik.",
+      "mulaiFrame": 1692,
+      "selesaiFrame": 1728,
+      "kataKunci": [
+        "milimeter"
+      ]
+    },
+    {
+      "teks": "Tetes pertama baru sampai",
+      "mulaiFrame": 1728,
+      "selesaiFrame": 1776,
+      "kataKunci": [
+        "pertama"
+      ]
+    },
+    {
+      "teks": "ke mulutmu dua ratus",
+      "mulaiFrame": 1776,
+      "selesaiFrame": 1824,
+      "kataKunci": [
+        "mulutmu"
+      ]
+    },
+    {
+      "teks": "tahun lagi.",
+      "mulaiFrame": 1824,
+      "selesaiFrame": 1848,
+      "kataKunci": [
+        "tahun"
+      ]
+    },
+    {
+      "teks": "Jadi es tehmu aman,",
+      "mulaiFrame": 1848,
+      "selesaiFrame": 1896,
+      "kataKunci": [
+        "tehmu"
+      ]
+    },
+    {
+      "teks": "masih di Banyuwangi.",
+      "mulaiFrame": 1896,
+      "selesaiFrame": 1932,
+      "kataKunci": [
+        "Banyuwangi"
+      ]
+    },
+    {
+      "teks": "Beli yang di warung",
+      "mulaiFrame": 1932,
+      "selesaiFrame": 1980,
+      "kataKunci": [
+        "warung"
+      ]
+    },
+    {
+      "teks": "depan aja.",
+      "mulaiFrame": 1980,
+      "selesaiFrame": 2004,
+      "kataKunci": [
+        "depan"
+      ]
+    },
+    {
+      "teks": "Komen KURANG ANEH buat",
+      "mulaiFrame": 2004,
+      "selesaiFrame": 2052,
+      "kataKunci": [
+        "KURANG"
+      ]
+    },
+    {
+      "teks": "fakta aneh lainnya.",
+      "mulaiFrame": 2052,
+      "selesaiFrame": 2088,
+      "kataKunci": [
+        "lainnya"
+      ]
+    }
+  ]
+}
