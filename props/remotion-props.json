@@ -1,0 +1,1565 @@
+{
+  "meta": {
+    "judul": "Kalau Semut Segede Mobil",
+    "akun": "@freaknfact",
+    "bahasa": "id",
+    "fps": 30,
+    "lebar": 1080,
+    "tinggi": 1920,
+    "durasiDetik": 74.83,
+    "durasiFrame": 2245
+  },
+  "palet": {
+    "latar": "#8fd3b6",
+    "utama": "#b5482c",
+    "aksen": "#ffd23f",
+    "gelap": "#1b1b2f",
+    "terang": "#fff6e5",
+    "sekunder": "#3f7cc0"
+  },
+  "audio": {
+    "voiceover": "voiceover.mp3",
+    "musik": null,
+    "volumeMusik": 0.15
+  },
+  "aset": [
+    {
+      "id": "semut",
+      "file": "karakter/semut.svg",
+      "jenis": "karakter",
+      "bagian": [
+        "kaki-belakang",
+        "kaki-tengah",
+        "kaki-depan",
+        "badan",
+        "antena",
+        "kepala",
+        "mata"
+      ]
+    },
+    {
+      "id": "semut-lemas",
+      "file": "karakter/semut-lemas.svg",
+      "jenis": "karakter",
+      "bagian": [
+        "kaki",
+        "kaki-belakang",
+        "kaki-tengah",
+        "kaki-depan",
+        "badan",
+        "antena-lemas",
+        "kepala",
+        "mata",
+        "keringat"
+      ]
+    },
+    {
+      "id": "orang",
+      "file": "karakter/orang.svg",
+      "jenis": "karakter",
+      "bagian": [
+        "kaki",
+        "badan",
+        "lengan-kiri",
+        "lengan-kanan",
+        "kepala",
+        "mata",
+        "mulut"
+      ]
+    },
+    {
+      "id": "orang-kaget",
+      "file": "karakter/orang-kaget.svg",
+      "jenis": "karakter",
+      "bagian": [
+        "kaki",
+        "badan",
+        "lengan-kiri",
+        "lengan-kanan",
+        "kepala",
+        "mata",
+        "mulut",
+        "keringat"
+      ]
+    },
+    {
+      "id": "mobil",
+      "file": "karakter/mobil.svg",
+      "jenis": "properti",
+      "bagian": [
+        "badan",
+        "roda-belakang",
+        "roda-depan"
+      ]
+    },
+    {
+      "id": "beban",
+      "file": "karakter/beban.svg",
+      "jenis": "properti",
+      "bagian": [
+        "beban"
+      ]
+    },
+    {
+      "id": "trakea",
+      "file": "karakter/trakea.svg",
+      "jenis": "properti",
+      "bagian": [
+        "siluet",
+        "pipa",
+        "oksigen"
+      ]
+    },
+    {
+      "id": "cangkang",
+      "file": "karakter/cangkang.svg",
+      "jenis": "properti",
+      "bagian": [
+        "cangkang",
+        "retak"
+      ]
+    },
+    {
+      "id": "capung-purba",
+      "file": "karakter/capung-purba.svg",
+      "jenis": "karakter",
+      "bagian": [
+        "sayap-atas",
+        "sayap-bawah",
+        "badan",
+        "kepala",
+        "mata"
+      ]
+    },
+    {
+      "id": "papan-film",
+      "file": "karakter/papan-film.svg",
+      "jenis": "properti",
+      "bagian": [
+        "papan",
+        "tutup"
+      ]
+    },
+    {
+      "id": "latar-rumah",
+      "file": "karakter/latar-rumah.svg",
+      "jenis": "latar",
+      "bagian": []
+    },
+    {
+      "id": "latar-lab",
+      "file": "karakter/latar-lab.svg",
+      "jenis": "latar",
+      "bagian": []
+    },
+    {
+      "id": "latar-purba",
+      "file": "karakter/latar-purba.svg",
+      "jenis": "latar",
+      "bagian": []
+    }
+  ],
+  "adegan": [
+    {
+      "id": "adegan-1",
+      "bagianNaskah": "hook",
+      "mulaiFrame": 0,
+      "durasiFrame": 97,
+      "voiceover": "Semut segede mobil? Dia bakal mati duluan.",
+      "latar": "latar-rumah",
+      "elemen": [
+        {
+          "id": "semut-hook",
+          "aset": "semut",
+          "x": 540,
+          "y": 1000,
+          "skala": 1.6,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 0,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "antena",
+              "kecepatan": 2,
+              "kekuatan": 10
+            }
+          ],
+          "pindah": null,
+          "keluar": {
+            "animasi": "hilang",
+            "frame": 58,
+            "durasi": 6
+          }
+        },
+        {
+          "id": "semut-hook-lemas",
+          "aset": "semut-lemas",
+          "x": 540,
+          "y": 1020,
+          "skala": 1.6,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 65,
+            "durasi": 8
+          },
+          "gerak": [
+            {
+              "animasi": "getar",
+              "bagian": null,
+              "kecepatan": 6,
+              "kekuatan": 4
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "SEGEDE MOBIL?!",
+          "mulaiFrame": 4,
+          "durasiFrame": 54,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        },
+        {
+          "teks": "MATI DULUAN",
+          "mulaiFrame": 65,
+          "durasiFrame": 32,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "boom.mp3",
+          "frame": 0
+        },
+        {
+          "file": "jatuh.mp3",
+          "frame": 65
+        }
+      ],
+      "transisi": {
+        "jenis": "potong",
+        "durasiFrame": 0
+      }
+    },
+    {
+      "id": "adegan-2",
+      "bagianNaskah": "bukti",
+      "mulaiFrame": 97,
+      "durasiFrame": 293,
+      "voiceover": "Bayangin lu buka pintu pagi-pagi, terus ada semut segede mobil nongkrong di garasi. Panik? Santai dulu. Kata sains, dia yang bakal panik duluan.",
+      "latar": "latar-rumah",
+      "elemen": [
+        {
+          "id": "orang-santai",
+          "aset": "orang",
+          "x": 260,
+          "y": 1230,
+          "skala": 0.95,
+          "rotasi": 0,
+          "lapisan": 3,
+          "cermin": false,
+          "masuk": {
+            "animasi": "geser-kiri",
+            "frame": 0,
+            "durasi": 15
+          },
+          "gerak": [
+            {
+              "animasi": "melayang",
+              "bagian": null,
+              "kecepatan": 0.5,
+              "kekuatan": 6
+            }
+          ],
+          "pindah": null,
+          "keluar": {
+            "animasi": "hilang",
+            "frame": 159,
+            "durasi": 4
+          }
+        },
+        {
+          "id": "orang-panik",
+          "aset": "orang-kaget",
+          "x": 260,
+          "y": 1230,
+          "skala": 0.95,
+          "rotasi": 0,
+          "lapisan": 3,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 163,
+            "durasi": 6
+          },
+          "gerak": [
+            {
+              "animasi": "getar",
+              "bagian": null,
+              "kecepatan": 5,
+              "kekuatan": 4
+            },
+            {
+              "animasi": "goyang",
+              "bagian": "lengan-kiri",
+              "kecepatan": 3,
+              "kekuatan": 10
+            },
+            {
+              "animasi": "goyang",
+              "bagian": "lengan-kanan",
+              "kecepatan": 3,
+              "kekuatan": 10
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "semut-garasi",
+          "aset": "semut",
+          "x": 720,
+          "y": 1180,
+          "skala": 1.15,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": true,
+          "masuk": {
+            "animasi": "geser-kanan",
+            "frame": 64,
+            "durasi": 20
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "antena",
+              "kecepatan": 1.5,
+              "kekuatan": 8
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "SEMUT DI GARASI",
+          "mulaiFrame": 74,
+          "durasiFrame": 85,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        },
+        {
+          "teks": "PANIK?",
+          "mulaiFrame": 163,
+          "durasiFrame": 43,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        },
+        {
+          "teks": "KATA SAINS: DIA YANG PANIK",
+          "mulaiFrame": 212,
+          "durasiFrame": 81,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "pintu.mp3",
+          "frame": 0
+        },
+        {
+          "file": "kaget.mp3",
+          "frame": 163
+        }
+      ],
+      "transisi": {
+        "jenis": "geser",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-3",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 390,
+      "durasiFrame": 548,
+      "voiceover": "Semut biasa panjangnya cuma sekitar lima milimeter. Biar segede mobil, badannya harus digedein kira-kira sembilan ratus kali. Masalahnya, berat itu naik jauh lebih cepet daripada tenaga. Kakinya cuma makin kuat delapan ratus ribu kali, tapi beratnya naik tujuh ratus juta kali. Ya udah, ambruk.",
+      "latar": "latar-lab",
+      "elemen": [
+        {
+          "id": "semut-mini",
+          "aset": "semut",
+          "x": 540,
+          "y": 1000,
+          "skala": 0.12,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 0,
+            "durasi": 8
+          },
+          "gerak": [],
+          "pindah": null,
+          "keluar": {
+            "animasi": "zoom-out",
+            "frame": 87,
+            "durasi": 6
+          }
+        },
+        {
+          "id": "semut-gede",
+          "aset": "semut",
+          "x": 540,
+          "y": 900,
+          "skala": 1.2,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "tumbuh",
+            "frame": 93,
+            "durasi": 30
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "antena",
+              "kecepatan": 1.5,
+              "kekuatan": 8
+            }
+          ],
+          "pindah": null,
+          "keluar": {
+            "animasi": "hilang",
+            "frame": 316,
+            "durasi": 8
+          }
+        },
+        {
+          "id": "mobil-banding",
+          "aset": "mobil",
+          "x": 540,
+          "y": 1330,
+          "skala": 0.75,
+          "rotasi": 0,
+          "lapisan": 1,
+          "cermin": false,
+          "masuk": {
+            "animasi": "geser-kanan",
+            "frame": 114,
+            "durasi": 15
+          },
+          "gerak": [
+            {
+              "animasi": "putar",
+              "bagian": "roda-depan",
+              "kecepatan": 1,
+              "kekuatan": 360
+            },
+            {
+              "animasi": "putar",
+              "bagian": "roda-belakang",
+              "kecepatan": 1,
+              "kekuatan": 360
+            }
+          ],
+          "pindah": [
+            {
+              "frame": 130,
+              "x": 540,
+              "y": 1330
+            },
+            {
+              "frame": 208,
+              "x": 560,
+              "y": 1330
+            }
+          ],
+          "keluar": {
+            "animasi": "hilang",
+            "frame": 316,
+            "durasi": 8
+          }
+        },
+        {
+          "id": "semut-ambruk",
+          "aset": "semut-lemas",
+          "x": 540,
+          "y": 1230,
+          "skala": 1.3,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "muncul",
+            "frame": 324,
+            "durasi": 8
+          },
+          "gerak": [
+            {
+              "animasi": "getar",
+              "bagian": null,
+              "kecepatan": 6,
+              "kekuatan": 3
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "beban-jatuh",
+          "aset": "beban",
+          "x": 540,
+          "y": 820,
+          "skala": 0.8,
+          "rotasi": 0,
+          "lapisan": 3,
+          "cermin": false,
+          "masuk": {
+            "animasi": "geser-atas",
+            "frame": 415,
+            "durasi": 15
+          },
+          "gerak": [
+            {
+              "animasi": "getar",
+              "bagian": null,
+              "kecepatan": 8,
+              "kekuatan": 3
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "±5 MM",
+          "mulaiFrame": 8,
+          "durasiFrame": 77,
+          "posisi": "tengah",
+          "gaya": "angka",
+          "animasi": "pop"
+        },
+        {
+          "teks": "×900",
+          "mulaiFrame": 100,
+          "durasiFrame": 112,
+          "posisi": "atas",
+          "gaya": "angka",
+          "animasi": "pop"
+        },
+        {
+          "teks": "BERAT NAIK LEBIH CEPET",
+          "mulaiFrame": 216,
+          "durasiFrame": 104,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        },
+        {
+          "teks": "TENAGA ×810.000",
+          "mulaiFrame": 328,
+          "durasiFrame": 183,
+          "posisi": {
+            "x": 540,
+            "y": 360
+          },
+          "gaya": "angka",
+          "animasi": "pop"
+        },
+        {
+          "teks": "BERAT ×729 JUTA",
+          "mulaiFrame": 415,
+          "durasiFrame": 96,
+          "posisi": {
+            "x": 540,
+            "y": 480
+          },
+          "gaya": "angka",
+          "animasi": "pop"
+        },
+        {
+          "teks": "AMBRUK.",
+          "mulaiFrame": 513,
+          "durasiFrame": 35,
+          "posisi": "tengah",
+          "gaya": "judul",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "boing.mp3",
+          "frame": 93
+        },
+        {
+          "file": "brak.mp3",
+          "frame": 428
+        }
+      ],
+      "transisi": {
+        "jenis": "zoom",
+        "durasiFrame": 10
+      }
+    },
+    {
+      "id": "adegan-4",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 938,
+      "durasiFrame": 463,
+      "voiceover": "Terus, semut tuh nggak punya paru-paru. Dia napas lewat lubang kecil di badannya, oksigen jalan sendiri lewat pipa-pipa halus. Di badan mungil, lancar. Di badan segede mobil, oksigennya nyasar sebelum nyampe. Ngos-ngosan, padahal belum ngapa-ngapain.",
+      "latar": "latar-lab",
+      "elemen": [
+        {
+          "id": "trakea-zoom",
+          "aset": "trakea",
+          "x": 540,
+          "y": 960,
+          "skala": 1.7,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "zoom-in",
+            "frame": 79,
+            "durasi": 15
+          },
+          "gerak": [
+            {
+              "animasi": "denyut",
+              "bagian": "oksigen",
+              "kecepatan": 1.5,
+              "kekuatan": 8
+            },
+            {
+              "animasi": "bersinar",
+              "bagian": "oksigen",
+              "kecepatan": 1,
+              "kekuatan": 6
+            }
+          ],
+          "pindah": null,
+          "keluar": {
+            "animasi": "hilang",
+            "frame": 295,
+            "durasi": 8
+          }
+        },
+        {
+          "id": "semut-ngos",
+          "aset": "semut-lemas",
+          "x": 540,
+          "y": 1050,
+          "skala": 1.4,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 304,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "denyut",
+              "bagian": "badan",
+              "kecepatan": 2.5,
+              "kekuatan": 6
+            },
+            {
+              "animasi": "melayang",
+              "bagian": "keringat",
+              "kecepatan": 2,
+              "kekuatan": 8
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "NGGAK PUNYA PARU-PARU",
+          "mulaiFrame": 4,
+          "durasiFrame": 73,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        },
+        {
+          "teks": "NAPAS LEWAT PIPA HALUS",
+          "mulaiFrame": 88,
+          "durasiFrame": 161,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        },
+        {
+          "teks": "BADAN MUNGIL: LANCAR",
+          "mulaiFrame": 254,
+          "durasiFrame": 48,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        },
+        {
+          "teks": "OKSIGEN NYASAR",
+          "mulaiFrame": 309,
+          "durasiFrame": 86,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        },
+        {
+          "teks": "NGOS-NGOSAN",
+          "mulaiFrame": 399,
+          "durasiFrame": 64,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "napas.mp3",
+          "frame": 397
+        }
+      ],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-5",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 1401,
+      "durasiFrame": 358,
+      "voiceover": "Belum lagi cangkangnya. Tulang semut ada di luar, kayak baju zirah. Biar kuat, zirahnya harus tebel. Makin tebel, makin berat. Makin berat, makin harus tebel. Muter terus kayak cicilan.",
+      "latar": "latar-lab",
+      "elemen": [
+        {
+          "id": "cangkang-zirah",
+          "aset": "cangkang",
+          "x": 540,
+          "y": 980,
+          "skala": 1.4,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 0,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "bersinar",
+              "bagian": "cangkang",
+              "kecepatan": 1,
+              "kekuatan": 6
+            }
+          ],
+          "pindah": null,
+          "keluar": {
+            "animasi": "hilang",
+            "frame": 191,
+            "durasi": 6
+          }
+        },
+        {
+          "id": "cangkang-loop",
+          "aset": "cangkang",
+          "x": 340,
+          "y": 1020,
+          "skala": 0.75,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 198,
+            "durasi": 8
+          },
+          "gerak": [
+            {
+              "animasi": "putar",
+              "bagian": null,
+              "kecepatan": 0.5,
+              "kekuatan": 360
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "beban-loop",
+          "aset": "beban",
+          "x": 740,
+          "y": 1020,
+          "skala": 0.7,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 206,
+            "durasi": 8
+          },
+          "gerak": [
+            {
+              "animasi": "putar",
+              "bagian": null,
+              "kecepatan": 0.5,
+              "kekuatan": 360
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "TULANG DI LUAR",
+          "mulaiFrame": 41,
+          "durasiFrame": 93,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        },
+        {
+          "teks": "HARUS TEBEL",
+          "mulaiFrame": 138,
+          "durasiFrame": 57,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        },
+        {
+          "teks": "MAKIN TEBEL = MAKIN BERAT",
+          "mulaiFrame": 200,
+          "durasiFrame": 107,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        },
+        {
+          "teks": "KAYAK CICILAN",
+          "mulaiFrame": 311,
+          "durasiFrame": 47,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "tring.mp3",
+          "frame": 0
+        },
+        {
+          "file": "whoosh.mp3",
+          "frame": 198
+        }
+      ],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 10
+      }
+    },
+    {
+      "id": "adegan-6",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 1759,
+      "durasiFrame": 303,
+      "voiceover": "Tapi dulu, sekitar tiga ratus juta tahun lalu, pernah ada capung yang sayapnya hampir tujuh puluh senti. Rahasianya, oksigen di udara waktu itu lebih banyak dari sekarang.",
+      "latar": "latar-purba",
+      "elemen": [
+        {
+          "id": "capung-raksasa",
+          "aset": "capung-purba",
+          "x": 420,
+          "y": 880,
+          "skala": 1.5,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "geser-kiri",
+            "frame": 0,
+            "durasi": 20
+          },
+          "gerak": [
+            {
+              "animasi": "getar",
+              "bagian": "sayap-atas",
+              "kecepatan": 10,
+              "kekuatan": 8
+            },
+            {
+              "animasi": "getar",
+              "bagian": "sayap-bawah",
+              "kecepatan": 10,
+              "kekuatan": 8
+            },
+            {
+              "animasi": "melayang",
+              "bagian": null,
+              "kecepatan": 0.6,
+              "kekuatan": 20
+            }
+          ],
+          "pindah": [
+            {
+              "frame": 19,
+              "x": 420,
+              "y": 880
+            },
+            {
+              "frame": 281,
+              "x": 660,
+              "y": 840
+            }
+          ],
+          "keluar": null
+        },
+        {
+          "id": "orang-mini",
+          "aset": "orang-kaget",
+          "x": 300,
+          "y": 1360,
+          "skala": 0.6,
+          "rotasi": 0,
+          "lapisan": 3,
+          "cermin": false,
+          "masuk": {
+            "animasi": "geser-bawah",
+            "frame": 84,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "getar",
+              "bagian": null,
+              "kecepatan": 4,
+              "kekuatan": 3
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "±300 JUTA TAHUN LALU",
+          "mulaiFrame": 6,
+          "durasiFrame": 73,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        },
+        {
+          "teks": "SAYAP ±70 CM",
+          "mulaiFrame": 84,
+          "durasiFrame": 94,
+          "posisi": "atas",
+          "gaya": "angka",
+          "animasi": "pop"
+        },
+        {
+          "teks": "OKSIGEN LEBIH BANYAK",
+          "mulaiFrame": 183,
+          "durasiFrame": 120,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "dengung.mp3",
+          "frame": 0
+        }
+      ],
+      "transisi": {
+        "jenis": "geser",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-7",
+      "bagianNaskah": "cta",
+      "mulaiFrame": 2062,
+      "durasiFrame": 183,
+      "voiceover": "Jadi lu aman. Semut raksasa cuma ada di film. Mau fakta yang lebih aneh? Komen KURANG ANEH.",
+      "latar": "latar-rumah",
+      "elemen": [
+        {
+          "id": "orang-lega",
+          "aset": "orang",
+          "x": 330,
+          "y": 1220,
+          "skala": 1.0,
+          "rotasi": 0,
+          "lapisan": 3,
+          "cermin": false,
+          "masuk": {
+            "animasi": "geser-kiri",
+            "frame": 0,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "lengan-kanan",
+              "kecepatan": 1.5,
+              "kekuatan": 12
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "papan-film-cta",
+          "aset": "papan-film",
+          "x": 760,
+          "y": 980,
+          "skala": 0.75,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 32,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "tutup",
+              "kecepatan": 1.5,
+              "kekuatan": 15
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "LU AMAN",
+          "mulaiFrame": 2,
+          "durasiFrame": 30,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        },
+        {
+          "teks": "CUMA DI FILM",
+          "mulaiFrame": 36,
+          "durasiFrame": 61,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        },
+        {
+          "teks": "KOMEN \"KURANG ANEH\"",
+          "mulaiFrame": 100,
+          "durasiFrame": 83,
+          "posisi": {
+            "x": 540,
+            "y": 520
+          },
+          "gaya": "judul",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "klap.mp3",
+          "frame": 36
+        },
+        {
+          "file": "ding.mp3",
+          "frame": 100
+        }
+      ],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 10
+      }
+    }
+  ],
+  "subtitle": [
+    {
+      "teks": "Semut segede mobil?",
+      "mulaiFrame": 0,
+      "selesaiFrame": 49,
+      "kataKunci": [
+        "segede"
+      ]
+    },
+    {
+      "teks": "Dia bakal mati duluan.",
+      "mulaiFrame": 49,
+      "selesaiFrame": 97,
+      "kataKunci": [
+        "duluan"
+      ]
+    },
+    {
+      "teks": "Bayangin lu buka",
+      "mulaiFrame": 97,
+      "selesaiFrame": 132,
+      "kataKunci": [
+        "Bayangin"
+      ]
+    },
+    {
+      "teks": "pintu pagi-pagi,",
+      "mulaiFrame": 132,
+      "selesaiFrame": 167,
+      "kataKunci": [
+        "pagi-pagi"
+      ]
+    },
+    {
+      "teks": "terus ada semut segede",
+      "mulaiFrame": 167,
+      "selesaiFrame": 214,
+      "kataKunci": [
+        "segede"
+      ]
+    },
+    {
+      "teks": "mobil nongkrong di garasi.",
+      "mulaiFrame": 214,
+      "selesaiFrame": 270,
+      "kataKunci": [
+        "nongkrong"
+      ]
+    },
+    {
+      "teks": "Panik? Santai dulu.",
+      "mulaiFrame": 270,
+      "selesaiFrame": 310,
+      "kataKunci": [
+        "Panik"
+      ]
+    },
+    {
+      "teks": "Kata sains,",
+      "mulaiFrame": 310,
+      "selesaiFrame": 333,
+      "kataKunci": [
+        "sains"
+      ]
+    },
+    {
+      "teks": "dia yang bakal panik duluan.",
+      "mulaiFrame": 333,
+      "selesaiFrame": 390,
+      "kataKunci": [
+        "duluan"
+      ]
+    },
+    {
+      "teks": "Semut biasa panjangnya cuma",
+      "mulaiFrame": 390,
+      "selesaiFrame": 440,
+      "kataKunci": [
+        "panjangnya"
+      ]
+    },
+    {
+      "teks": "sekitar lima milimeter.",
+      "mulaiFrame": 440,
+      "selesaiFrame": 483,
+      "kataKunci": [
+        "milimeter"
+      ]
+    },
+    {
+      "teks": "Biar segede mobil, badannya",
+      "mulaiFrame": 483,
+      "selesaiFrame": 532,
+      "kataKunci": [
+        "badannya"
+      ]
+    },
+    {
+      "teks": "harus digedein kira-kira",
+      "mulaiFrame": 532,
+      "selesaiFrame": 577,
+      "kataKunci": [
+        "kira-kira"
+      ]
+    },
+    {
+      "teks": "sembilan ratus kali.",
+      "mulaiFrame": 577,
+      "selesaiFrame": 614,
+      "kataKunci": [
+        "sembilan"
+      ]
+    },
+    {
+      "teks": "Masalahnya, berat itu naik jauh",
+      "mulaiFrame": 614,
+      "selesaiFrame": 676,
+      "kataKunci": [
+        "Masalahnya"
+      ]
+    },
+    {
+      "teks": "lebih cepet daripada tenaga.",
+      "mulaiFrame": 676,
+      "selesaiFrame": 732,
+      "kataKunci": [
+        "daripada"
+      ]
+    },
+    {
+      "teks": "Kakinya cuma makin kuat",
+      "mulaiFrame": 732,
+      "selesaiFrame": 774,
+      "kataKunci": [
+        "Kakinya"
+      ]
+    },
+    {
+      "teks": "delapan ratus ribu kali,",
+      "mulaiFrame": 774,
+      "selesaiFrame": 818,
+      "kataKunci": [
+        "delapan"
+      ]
+    },
+    {
+      "teks": "tapi beratnya naik tujuh",
+      "mulaiFrame": 818,
+      "selesaiFrame": 875,
+      "kataKunci": [
+        "beratnya"
+      ]
+    },
+    {
+      "teks": "ratus juta kali.",
+      "mulaiFrame": 875,
+      "selesaiFrame": 913,
+      "kataKunci": [
+        "juta"
+      ]
+    },
+    {
+      "teks": "Ya udah, ambruk.",
+      "mulaiFrame": 913,
+      "selesaiFrame": 938,
+      "kataKunci": [
+        "ambruk"
+      ]
+    },
+    {
+      "teks": "Terus, semut tuh",
+      "mulaiFrame": 938,
+      "selesaiFrame": 975,
+      "kataKunci": [
+        "Terus"
+      ]
+    },
+    {
+      "teks": "nggak punya paru-paru.",
+      "mulaiFrame": 975,
+      "selesaiFrame": 1025,
+      "kataKunci": [
+        "paru-paru"
+      ]
+    },
+    {
+      "teks": "Dia napas lewat lubang",
+      "mulaiFrame": 1025,
+      "selesaiFrame": 1063,
+      "kataKunci": [
+        "lubang"
+      ]
+    },
+    {
+      "teks": "kecil di badannya,",
+      "mulaiFrame": 1063,
+      "selesaiFrame": 1094,
+      "kataKunci": [
+        "badannya"
+      ]
+    },
+    {
+      "teks": "oksigen jalan sendiri",
+      "mulaiFrame": 1094,
+      "selesaiFrame": 1133,
+      "kataKunci": [
+        "oksigen"
+      ]
+    },
+    {
+      "teks": "lewat pipa-pipa halus.",
+      "mulaiFrame": 1133,
+      "selesaiFrame": 1174,
+      "kataKunci": [
+        "pipa-pipa"
+      ]
+    },
+    {
+      "teks": "Di badan mungil, lancar.",
+      "mulaiFrame": 1174,
+      "selesaiFrame": 1228,
+      "kataKunci": [
+        "mungil"
+      ]
+    },
+    {
+      "teks": "Di badan segede mobil,",
+      "mulaiFrame": 1228,
+      "selesaiFrame": 1267,
+      "kataKunci": [
+        "segede"
+      ]
+    },
+    {
+      "teks": "oksigennya nyasar",
+      "mulaiFrame": 1267,
+      "selesaiFrame": 1298,
+      "kataKunci": [
+        "oksigennya"
+      ]
+    },
+    {
+      "teks": "sebelum nyampe.",
+      "mulaiFrame": 1298,
+      "selesaiFrame": 1325,
+      "kataKunci": [
+        "sebelum"
+      ]
+    },
+    {
+      "teks": "Ngos-ngosan, padahal",
+      "mulaiFrame": 1325,
+      "selesaiFrame": 1363,
+      "kataKunci": [
+        "Ngos-ngosan"
+      ]
+    },
+    {
+      "teks": "belum ngapa-ngapain.",
+      "mulaiFrame": 1363,
+      "selesaiFrame": 1401,
+      "kataKunci": [
+        "ngapa-ngapain"
+      ]
+    },
+    {
+      "teks": "Belum lagi cangkangnya.",
+      "mulaiFrame": 1401,
+      "selesaiFrame": 1442,
+      "kataKunci": [
+        "cangkangnya"
+      ]
+    },
+    {
+      "teks": "Tulang semut ada di luar,",
+      "mulaiFrame": 1442,
+      "selesaiFrame": 1489,
+      "kataKunci": [
+        "Tulang"
+      ]
+    },
+    {
+      "teks": "kayak baju zirah.",
+      "mulaiFrame": 1489,
+      "selesaiFrame": 1521,
+      "kataKunci": [
+        "zirah"
+      ]
+    },
+    {
+      "teks": "Biar kuat,",
+      "mulaiFrame": 1521,
+      "selesaiFrame": 1545,
+      "kataKunci": [
+        "kuat"
+      ]
+    },
+    {
+      "teks": "zirahnya harus tebel.",
+      "mulaiFrame": 1545,
+      "selesaiFrame": 1587,
+      "kataKunci": [
+        "zirahnya"
+      ]
+    },
+    {
+      "teks": "Makin tebel,",
+      "mulaiFrame": 1587,
+      "selesaiFrame": 1612,
+      "kataKunci": [
+        "tebel"
+      ]
+    },
+    {
+      "teks": "makin berat.",
+      "mulaiFrame": 1612,
+      "selesaiFrame": 1636,
+      "kataKunci": [
+        "berat"
+      ]
+    },
+    {
+      "teks": "Makin berat,",
+      "mulaiFrame": 1636,
+      "selesaiFrame": 1660,
+      "kataKunci": [
+        "berat"
+      ]
+    },
+    {
+      "teks": "makin harus tebel.",
+      "mulaiFrame": 1660,
+      "selesaiFrame": 1696,
+      "kataKunci": [
+        "tebel"
+      ]
+    },
+    {
+      "teks": "Muter terus kayak cicilan.",
+      "mulaiFrame": 1696,
+      "selesaiFrame": 1759,
+      "kataKunci": [
+        "cicilan"
+      ]
+    },
+    {
+      "teks": "Tapi dulu,",
+      "mulaiFrame": 1759,
+      "selesaiFrame": 1779,
+      "kataKunci": [
+        "dulu"
+      ]
+    },
+    {
+      "teks": "sekitar tiga ratus",
+      "mulaiFrame": 1779,
+      "selesaiFrame": 1815,
+      "kataKunci": [
+        "ratus"
+      ]
+    },
+    {
+      "teks": "juta tahun lalu,",
+      "mulaiFrame": 1815,
+      "selesaiFrame": 1847,
+      "kataKunci": [
+        "tahun"
+      ]
+    },
+    {
+      "teks": "pernah ada capung yang sayapnya",
+      "mulaiFrame": 1847,
+      "selesaiFrame": 1900,
+      "kataKunci": [
+        "sayapnya"
+      ]
+    },
+    {
+      "teks": "hampir tujuh puluh senti.",
+      "mulaiFrame": 1900,
+      "selesaiFrame": 1943,
+      "kataKunci": [
+        "senti"
+      ]
+    },
+    {
+      "teks": "Rahasianya, oksigen di udara",
+      "mulaiFrame": 1943,
+      "selesaiFrame": 1995,
+      "kataKunci": [
+        "Rahasianya"
+      ]
+    },
+    {
+      "teks": "waktu itu lebih banyak",
+      "mulaiFrame": 1995,
+      "selesaiFrame": 2036,
+      "kataKunci": [
+        "banyak"
+      ]
+    },
+    {
+      "teks": "dari sekarang.",
+      "mulaiFrame": 2036,
+      "selesaiFrame": 2062,
+      "kataKunci": [
+        "sekarang"
+      ]
+    },
+    {
+      "teks": "Jadi lu aman.",
+      "mulaiFrame": 2062,
+      "selesaiFrame": 2096,
+      "kataKunci": [
+        "aman"
+      ]
+    },
+    {
+      "teks": "Semut raksasa cuma",
+      "mulaiFrame": 2096,
+      "selesaiFrame": 2133,
+      "kataKunci": [
+        "raksasa"
+      ]
+    },
+    {
+      "teks": "ada di film.",
+      "mulaiFrame": 2133,
+      "selesaiFrame": 2158,
+      "kataKunci": [
+        "film"
+      ]
+    },
+    {
+      "teks": "Mau fakta yang lebih aneh?",
+      "mulaiFrame": 2158,
+      "selesaiFrame": 2197,
+      "kataKunci": [
+        "fakta"
+      ]
+    },
+    {
+      "teks": "Komen KURANG ANEH.",
+      "mulaiFrame": 2197,
+      "selesaiFrame": 2245,
+      "kataKunci": [
+        "KURANG"
+      ]
+    }
+  ]
+}

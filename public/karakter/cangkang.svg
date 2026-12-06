@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<g id="cangkang"><path d="M256 64 Q400 90 430 170 Q440 330 256 460 Q72 330 82 170 Q112 90 256 64 Z" fill="#b5482c" stroke="#1b1b2f" stroke-width="12" stroke-linejoin="round"/>
+<path d="M256 110 Q370 130 392 186 Q396 310 256 410 Q116 310 120 186 Q142 130 256 110 Z" fill="none" stroke="#1b1b2f" stroke-width="7" stroke-opacity="0.5"/>
+<path d="M100 220 Q256 250 412 220 M110 300 Q256 330 402 300" fill="none" stroke="#1b1b2f" stroke-width="8"/>
+<path d="M160 140 Q190 118 230 112" fill="none" stroke="#fff6e5" stroke-opacity="0.5" stroke-width="14" stroke-linecap="round"/></g>
+<g id="retak"><path d="M300 90 L280 150 L318 190 L270 250 L300 300" fill="none" stroke="#1b1b2f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>
