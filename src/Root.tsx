@@ -6,6 +6,7 @@ import propsEsTeh from "../props/remotion-props-es-teh.json";
 import propsRindu from "../props/remotion-props-es-teh-rindu.json";
 import propsNegara from "../props/remotion-props-negara-perut.json";
 import propsMotor from "../props/remotion-props-motor-emas.json";
+import propsKota from "../props/remotion-props-kota-jenius.json";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -54,6 +55,15 @@ export const RemotionRoot: React.FC = () => {
         width={propsMotor.meta.lebar}
         height={propsMotor.meta.tinggi}
         defaultProps={propsMotor as unknown as VideoProps}
+      />
+      <Composition
+        id="KotaJenius"
+        component={Video}
+        durationInFrames={propsKota.meta.durasiFrame}
+        fps={propsKota.meta.fps}
+        width={propsKota.meta.lebar}
+        height={propsKota.meta.tinggi}
+        defaultProps={propsKota as unknown as VideoProps}
       />
     </>
   );
