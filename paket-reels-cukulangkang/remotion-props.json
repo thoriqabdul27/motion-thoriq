@@ -1,0 +1,1620 @@
+{
+  "meta": {
+    "judul": "Negara Cukulangkang",
+    "folder": "paket-reels-cukulangkang",
+    "akun": "@freaknfact",
+    "bahasa": "id",
+    "gayaVisual": "Penampang × cara kerja",
+    "font": "Anton",
+    "pengisiSuara": "Wyman",
+    "fps": 30,
+    "lebar": 1080,
+    "tinggi": 1920,
+    "durasiDetik": 85.7,
+    "durasiFrame": 2571
+  },
+  "palet": {
+    "latar": "#0e1626",
+    "utama": "#2fb3a3",
+    "aksen": "#ffc93c",
+    "bahaya": "#e5484d",
+    "gelap": "#070b14",
+    "terang": "#eef1f5"
+  },
+  "audio": {
+    "voiceover": "paket-reels-cukulangkang/voiceover-wyman.mp3",
+    "musik": null,
+    "volumeMusik": 0.15
+  },
+  "aset": [
+    {
+      "id": "latar-penampang",
+      "file": "paket-reels-cukulangkang/karakter/latar-penampang.svg",
+      "jenis": "latar",
+      "bagian": [
+        "latar-penampang-grid"
+      ]
+    },
+    {
+      "id": "negara-mesin",
+      "file": "paket-reels-cukulangkang/karakter/negara-mesin.svg",
+      "jenis": "properti",
+      "bagian": [
+        "negara-mesin-asap",
+        "negara-mesin-lampu",
+        "negara-mesin-pipa",
+        "negara-mesin-roda"
+      ]
+    },
+    {
+      "id": "penguasa",
+      "file": "paket-reels-cukulangkang/karakter/penguasa.svg",
+      "jenis": "karakter",
+      "bagian": [
+        "penguasa-tangan",
+        "penguasa-mata"
+      ]
+    },
+    {
+      "id": "warga-cerdas",
+      "file": "paket-reels-cukulangkang/karakter/warga-cerdas.svg",
+      "jenis": "karakter",
+      "bagian": [
+        "warga-cerdas-tangan",
+        "warga-cerdas-lampu"
+      ]
+    },
+    {
+      "id": "warga-pergi",
+      "file": "paket-reels-cukulangkang/karakter/warga-pergi.svg",
+      "jenis": "karakter",
+      "bagian": [
+        "warga-pergi-kaki",
+        "warga-pergi-koper"
+      ]
+    },
+    {
+      "id": "pipa-pajak",
+      "file": "paket-reels-cukulangkang/karakter/pipa-pajak.svg",
+      "jenis": "properti",
+      "bagian": [
+        "pipa-pajak-koin",
+        "pipa-pajak-bocor"
+      ]
+    },
+    {
+      "id": "gudang-koin",
+      "file": "paket-reels-cukulangkang/karakter/gudang-koin.svg",
+      "jenis": "properti",
+      "bagian": [
+        "gudang-koin-isi",
+        "gudang-koin-pintu"
+      ]
+    },
+    {
+      "id": "tuas",
+      "file": "paket-reels-cukulangkang/karakter/tuas.svg",
+      "jenis": "properti",
+      "bagian": [
+        "tuas-gagang",
+        "tuas-tombol"
+      ]
+    },
+    {
+      "id": "jalan-tambal",
+      "file": "paket-reels-cukulangkang/karakter/jalan-tambal.svg",
+      "jenis": "properti",
+      "bagian": [
+        "jalan-tambal-tambalan",
+        "jalan-tambal-sekop"
+      ]
+    },
+    {
+      "id": "pipa-cadangan",
+      "file": "paket-reels-cukulangkang/karakter/pipa-cadangan.svg",
+      "jenis": "properti",
+      "bagian": [
+        "pipa-cadangan-aliran",
+        "pipa-cadangan-sambungan"
+      ]
+    },
+    {
+      "id": "pengukur",
+      "file": "paket-reels-cukulangkang/karakter/pengukur.svg",
+      "jenis": "properti",
+      "bagian": [
+        "pengukur-jarum",
+        "pengukur-asap"
+      ]
+    },
+    {
+      "id": "bendera-cukulangkang",
+      "file": "paket-reels-cukulangkang/karakter/bendera-cukulangkang.svg",
+      "jenis": "properti",
+      "bagian": [
+        "bendera-cukulangkang-kain"
+      ]
+    },
+    {
+      "id": "jempol",
+      "file": "paket-reels-cukulangkang/karakter/jempol.svg",
+      "jenis": "properti",
+      "bagian": [
+        "jempol-kilau"
+      ]
+    },
+    {
+      "id": "gelembung-komen",
+      "file": "paket-reels-cukulangkang/karakter/gelembung-komen.svg",
+      "jenis": "properti",
+      "bagian": [
+        "gelembung-komen-titik"
+      ]
+    }
+  ],
+  "adegan": [
+    {
+      "id": "adegan-1",
+      "bagianNaskah": "hook",
+      "mulaiFrame": 0,
+      "durasiFrame": 158,
+      "voiceover": "Rakyatnya jenius, pemimpinnya serakah dan bodoh. Jadinya apa?",
+      "latar": "latar-penampang",
+      "elemen": [
+        {
+          "id": "mesin",
+          "aset": "negara-mesin",
+          "x": 540,
+          "y": 1000,
+          "skala": 1.6,
+          "rotasi": 0,
+          "lapisan": 1,
+          "cermin": false,
+          "masuk": {
+            "animasi": "zoom-in",
+            "frame": 0,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "putar",
+              "bagian": "negara-mesin-roda",
+              "kecepatan": 0.4,
+              "kekuatan": 1
+            },
+            {
+              "animasi": "melayang",
+              "bagian": "negara-mesin-asap",
+              "kecepatan": 1,
+              "kekuatan": 8
+            },
+            {
+              "animasi": "kedip",
+              "bagian": "negara-mesin-lampu",
+              "kecepatan": 2,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "JENIUS VS SERAKAH",
+          "mulaiFrame": 6,
+          "durasiFrame": 145,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "zoom",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-2",
+      "bagianNaskah": "ajakan",
+      "mulaiFrame": 158,
+      "durasiFrame": 178,
+      "voiceover": "Yang mau ikut bongkar negara Cukulangkang, follow dan like dulu. Oke, lanjut.",
+      "latar": "latar-penampang",
+      "elemen": [
+        {
+          "id": "bendera",
+          "aset": "bendera-cukulangkang",
+          "x": 400,
+          "y": 900,
+          "skala": 1.1,
+          "rotasi": 0,
+          "lapisan": 1,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 0,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "bendera-cukulangkang-kain",
+              "kecepatan": 1,
+              "kekuatan": 5
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "jempol-1",
+          "aset": "jempol",
+          "x": 790,
+          "y": 1080,
+          "skala": 0.8,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 9,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "denyut",
+              "bagian": null,
+              "kecepatan": 1,
+              "kekuatan": 5
+            },
+            {
+              "animasi": "bersinar",
+              "bagian": "jempol-kilau",
+              "kecepatan": 1.5,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": {
+            "animasi": "hilang",
+            "frame": 157,
+            "durasi": 10
+          }
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "FOLLOW + LIKE",
+          "mulaiFrame": 6,
+          "durasiFrame": 159,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        },
+        {
+          "teks": "CUKULANGKANG",
+          "mulaiFrame": 22,
+          "durasiFrame": 141,
+          "posisi": {
+            "x": 540,
+            "y": 1420
+          },
+          "gaya": "judul",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "potong",
+        "durasiFrame": 0
+      }
+    },
+    {
+      "id": "adegan-3",
+      "bagianNaskah": "bukti",
+      "mulaiFrame": 336,
+      "durasiFrame": 111,
+      "voiceover": "Kita belah negaranya kayak mesin, biar kelihatan isinya.",
+      "latar": "latar-penampang",
+      "elemen": [
+        {
+          "id": "mesin",
+          "aset": "negara-mesin",
+          "x": 540,
+          "y": 1000,
+          "skala": 1.6,
+          "rotasi": 0,
+          "lapisan": 1,
+          "cermin": false,
+          "masuk": {
+            "animasi": "muncul",
+            "frame": 0,
+            "durasi": 8
+          },
+          "gerak": [
+            {
+              "animasi": "putar",
+              "bagian": "negara-mesin-roda",
+              "kecepatan": 0.4,
+              "kekuatan": 1
+            },
+            {
+              "animasi": "melayang",
+              "bagian": "negara-mesin-asap",
+              "kecepatan": 1,
+              "kekuatan": 8
+            },
+            {
+              "animasi": "kedip",
+              "bagian": "negara-mesin-lampu",
+              "kecepatan": 2,
+              "kekuatan": 1
+            },
+            {
+              "animasi": "bersinar",
+              "bagian": "negara-mesin-pipa",
+              "kecepatan": 1,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "KITA BELAH JADI MESIN",
+          "mulaiFrame": 4,
+          "durasiFrame": 105,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "zoom",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-4",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 447,
+      "durasiFrame": 364,
+      "voiceover": "Awalnya, di lantai bawah ada rakyat Cukulangkang. Petani bikin bibit unggul, insinyur bikin mesin, guru bikin murid pintar. Semua hasilnya naik ke atas lewat pipa pajak.",
+      "latar": "latar-penampang",
+      "elemen": [
+        {
+          "id": "mesin",
+          "aset": "negara-mesin",
+          "x": 540,
+          "y": 820,
+          "skala": 1.2,
+          "rotasi": 0,
+          "lapisan": 1,
+          "cermin": false,
+          "masuk": {
+            "animasi": "muncul",
+            "frame": 0,
+            "durasi": 8
+          },
+          "gerak": [
+            {
+              "animasi": "putar",
+              "bagian": "negara-mesin-roda",
+              "kecepatan": 0.4,
+              "kekuatan": 1
+            },
+            {
+              "animasi": "melayang",
+              "bagian": "negara-mesin-asap",
+              "kecepatan": 1,
+              "kekuatan": 8
+            },
+            {
+              "animasi": "kedip",
+              "bagian": "negara-mesin-lampu",
+              "kecepatan": 2,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "warga",
+          "aset": "warga-cerdas",
+          "x": 300,
+          "y": 1300,
+          "skala": 0.8,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "geser-kiri",
+            "frame": 11,
+            "durasi": 15
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "warga-cerdas-tangan",
+              "kecepatan": 1,
+              "kekuatan": 10
+            },
+            {
+              "animasi": "bersinar",
+              "bagian": "warga-cerdas-lampu",
+              "kecepatan": 1,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "pipa",
+          "aset": "pipa-pajak",
+          "x": 790,
+          "y": 1280,
+          "skala": 0.7,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 234,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "melayang",
+              "bagian": "pipa-pajak-koin",
+              "kecepatan": 1.5,
+              "kekuatan": 10
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "PETANI • INSINYUR • GURU",
+          "mulaiFrame": 32,
+          "durasiFrame": 188,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        },
+        {
+          "teks": "HASIL → PIPA PAJAK",
+          "mulaiFrame": 234,
+          "durasiFrame": 128,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "geser",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-5",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 811,
+      "durasiFrame": 370,
+      "voiceover": "Ternyata, di ruang kendali paling atas, operatornya serakah dan nggak ngerti mesin. Pipanya dibelokin ke gudang pribadi. Tuas penting ditarik asal, cuma karena tombolnya mengilap.",
+      "latar": "latar-penampang",
+      "elemen": [
+        {
+          "id": "penguasa",
+          "aset": "penguasa",
+          "x": 330,
+          "y": 1000,
+          "skala": 1.1,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 0,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "penguasa-tangan",
+              "kecepatan": 1,
+              "kekuatan": 12
+            },
+            {
+              "animasi": "kedip",
+              "bagian": "penguasa-mata",
+              "kecepatan": 0.8,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "gudang",
+          "aset": "gudang-koin",
+          "x": 780,
+          "y": 700,
+          "skala": 0.6,
+          "rotasi": 0,
+          "lapisan": 1,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 117,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "denyut",
+              "bagian": "gudang-koin-isi",
+              "kecepatan": 1,
+              "kekuatan": 3
+            },
+            {
+              "animasi": "putar",
+              "bagian": "gudang-koin-pintu",
+              "kecepatan": 0.2,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "tuas",
+          "aset": "tuas",
+          "x": 770,
+          "y": 1180,
+          "skala": 0.75,
+          "rotasi": 0,
+          "lapisan": 1,
+          "cermin": false,
+          "masuk": {
+            "animasi": "geser-kanan",
+            "frame": 240,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "tuas-gagang",
+              "kecepatan": 0.8,
+              "kekuatan": 20
+            },
+            {
+              "animasi": "bersinar",
+              "bagian": "tuas-tombol",
+              "kecepatan": 2,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "OPERATORNYA NGACO",
+          "mulaiFrame": 5,
+          "durasiFrame": 105,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        },
+        {
+          "teks": "PIPA → GUDANG PRIBADI",
+          "mulaiFrame": 117,
+          "durasiFrame": 124,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        },
+        {
+          "teks": "TOMBOLNYA MENGILAP",
+          "mulaiFrame": 248,
+          "durasiFrame": 120,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-6",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 1181,
+      "durasiFrame": 353,
+      "voiceover": "Tapi rakyat cerdas nggak diam. Jalan rusak, mereka tambal sendiri. Pipa bocor, mereka bikin pipa cadangan. Namanya koperasi dan gotong royong. Mesinnya tetap jalan.",
+      "latar": "latar-penampang",
+      "elemen": [
+        {
+          "id": "warga",
+          "aset": "warga-cerdas",
+          "x": 290,
+          "y": 1260,
+          "skala": 0.8,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "geser-kiri",
+            "frame": 0,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "warga-cerdas-tangan",
+              "kecepatan": 1.2,
+              "kekuatan": 14
+            },
+            {
+              "animasi": "bersinar",
+              "bagian": "warga-cerdas-lampu",
+              "kecepatan": 1,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "jalan",
+          "aset": "jalan-tambal",
+          "x": 770,
+          "y": 820,
+          "skala": 0.8,
+          "rotasi": 0,
+          "lapisan": 1,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 53,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "denyut",
+              "bagian": "jalan-tambal-tambalan",
+              "kecepatan": 1,
+              "kekuatan": 3
+            },
+            {
+              "animasi": "goyang",
+              "bagian": "jalan-tambal-sekop",
+              "kecepatan": 1.5,
+              "kekuatan": 10
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "cadangan",
+          "aset": "pipa-cadangan",
+          "x": 770,
+          "y": 1280,
+          "skala": 0.75,
+          "rotasi": 0,
+          "lapisan": 1,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 162,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "melayang",
+              "bagian": "pipa-cadangan-aliran",
+              "kecepatan": 1,
+              "kekuatan": 6
+            },
+            {
+              "animasi": "denyut",
+              "bagian": "pipa-cadangan-sambungan",
+              "kecepatan": 1,
+              "kekuatan": 3
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "RAKYAT NGGAK DIAM",
+          "mulaiFrame": 6,
+          "durasiFrame": 53,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        },
+        {
+          "teks": "TAMBAL SENDIRI",
+          "mulaiFrame": 60,
+          "durasiFrame": 102,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        },
+        {
+          "teks": "KOPERASI + GOTONG ROYONG",
+          "mulaiFrame": 167,
+          "durasiFrame": 183,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "geser",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-7",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 1534,
+      "durasiFrame": 246,
+      "voiceover": "Masalahnya, tenaga buat maju habis buat nambal. Dan yang paling pintar? Pelan-pelan pindah ke mesin negara lain.",
+      "latar": "latar-penampang",
+      "elemen": [
+        {
+          "id": "jalan",
+          "aset": "jalan-tambal",
+          "x": 540,
+          "y": 700,
+          "skala": 0.75,
+          "rotasi": 0,
+          "lapisan": 1,
+          "cermin": false,
+          "masuk": {
+            "animasi": "muncul",
+            "frame": 0,
+            "durasi": 8
+          },
+          "gerak": [
+            {
+              "animasi": "getar",
+              "bagian": "jalan-tambal-tambalan",
+              "kecepatan": 1,
+              "kekuatan": 4
+            },
+            {
+              "animasi": "goyang",
+              "bagian": "jalan-tambal-sekop",
+              "kecepatan": 2,
+              "kekuatan": 14
+            }
+          ],
+          "pindah": null,
+          "keluar": {
+            "animasi": "hilang",
+            "frame": 115,
+            "durasi": 10
+          }
+        },
+        {
+          "id": "pergi",
+          "aset": "warga-pergi",
+          "x": 360,
+          "y": 1150,
+          "skala": 0.9,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "geser-kiri",
+            "frame": 127,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "warga-pergi-kaki",
+              "kecepatan": 1.5,
+              "kekuatan": 14
+            },
+            {
+              "animasi": "goyang",
+              "bagian": "warga-pergi-koper",
+              "kecepatan": 1.5,
+              "kekuatan": 5
+            }
+          ],
+          "pindah": [
+            {
+              "frame": 145,
+              "x": 360,
+              "y": 1150
+            },
+            {
+              "frame": 227,
+              "x": 760,
+              "y": 1150
+            }
+          ],
+          "keluar": {
+            "animasi": "hilang",
+            "frame": 227,
+            "durasi": 14
+          }
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "TENAGA HABIS BUAT NAMBAL",
+          "mulaiFrame": 5,
+          "durasiFrame": 117,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        },
+        {
+          "teks": "YANG PINTAR PINDAH",
+          "mulaiFrame": 130,
+          "durasiFrame": 114,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-8",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 1780,
+      "durasiFrame": 385,
+      "voiceover": "Jadinya, Cukulangkang nggak langsung runtuh. Cuma jalan setengah tenaga, panas, dan bocor di mana-mana. Ekonom nyebutnya lembaga ekstraktif: aturan yang menyedot, bukan menumbuhkan.",
+      "latar": "latar-penampang",
+      "elemen": [
+        {
+          "id": "mesin",
+          "aset": "negara-mesin",
+          "x": 540,
+          "y": 900,
+          "skala": 1.3,
+          "rotasi": 0,
+          "lapisan": 1,
+          "cermin": false,
+          "masuk": {
+            "animasi": "muncul",
+            "frame": 0,
+            "durasi": 8
+          },
+          "gerak": [
+            {
+              "animasi": "getar",
+              "bagian": null,
+              "kecepatan": 1,
+              "kekuatan": 3
+            },
+            {
+              "animasi": "melayang",
+              "bagian": "negara-mesin-asap",
+              "kecepatan": 2,
+              "kekuatan": 12
+            },
+            {
+              "animasi": "kedip",
+              "bagian": "negara-mesin-lampu",
+              "kecepatan": 3,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "pengukur",
+          "aset": "pengukur",
+          "x": 830,
+          "y": 1330,
+          "skala": 0.6,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 62,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "pengukur-jarum",
+              "kecepatan": 1.5,
+              "kekuatan": 12
+            },
+            {
+              "animasi": "melayang",
+              "bagian": "pengukur-asap",
+              "kecepatan": 1.5,
+              "kekuatan": 10
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "NGGAK RUNTUH, TAPI SETENGAH TENAGA",
+          "mulaiFrame": 6,
+          "durasiFrame": 211,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        },
+        {
+          "teks": "LEMBAGA EKSTRAKTIF",
+          "mulaiFrame": 225,
+          "durasiFrame": 157,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "zoom",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-9",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 2165,
+      "durasiFrame": 269,
+      "voiceover": "Pelajarannya, rakyat pintar itu bahan bakar terbaik. Tapi mesin sebagus apa pun tetap butuh pengendali yang ngerti cara kerjanya.",
+      "latar": "latar-penampang",
+      "elemen": [
+        {
+          "id": "mesin",
+          "aset": "negara-mesin",
+          "x": 540,
+          "y": 880,
+          "skala": 1.3,
+          "rotasi": 0,
+          "lapisan": 1,
+          "cermin": false,
+          "masuk": {
+            "animasi": "muncul",
+            "frame": 0,
+            "durasi": 8
+          },
+          "gerak": [
+            {
+              "animasi": "putar",
+              "bagian": "negara-mesin-roda",
+              "kecepatan": 0.4,
+              "kekuatan": 1
+            },
+            {
+              "animasi": "melayang",
+              "bagian": "negara-mesin-asap",
+              "kecepatan": 1,
+              "kekuatan": 8
+            },
+            {
+              "animasi": "kedip",
+              "bagian": "negara-mesin-lampu",
+              "kecepatan": 2,
+              "kekuatan": 1
+            },
+            {
+              "animasi": "bersinar",
+              "bagian": "negara-mesin-pipa",
+              "kecepatan": 1,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "warga",
+          "aset": "warga-cerdas",
+          "x": 290,
+          "y": 1340,
+          "skala": 0.7,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 14,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "bersinar",
+              "bagian": "warga-cerdas-lampu",
+              "kecepatan": 1.5,
+              "kekuatan": 1
+            },
+            {
+              "animasi": "goyang",
+              "bagian": "warga-cerdas-tangan",
+              "kecepatan": 1,
+              "kekuatan": 8
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "RAKYAT PINTAR = BAHAN BAKAR",
+          "mulaiFrame": 5,
+          "durasiFrame": 139,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        },
+        {
+          "teks": "BUTUH PENGENDALI YANG NGERTI",
+          "mulaiFrame": 145,
+          "durasiFrame": 122,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-10",
+      "bagianNaskah": "cta",
+      "mulaiFrame": 2434,
+      "durasiFrame": 137,
+      "voiceover": "Komen KURANG ANEH kalau mau aku bongkar negara khayalan berikutnya.",
+      "latar": "latar-penampang",
+      "elemen": [
+        {
+          "id": "warga",
+          "aset": "warga-cerdas",
+          "x": 360,
+          "y": 1150,
+          "skala": 1.0,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 0,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "warga-cerdas-tangan",
+              "kecepatan": 1.5,
+              "kekuatan": 14
+            },
+            {
+              "animasi": "bersinar",
+              "bagian": "warga-cerdas-lampu",
+              "kecepatan": 1,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "komen",
+          "aset": "gelembung-komen",
+          "x": 770,
+          "y": 820,
+          "skala": 0.8,
+          "rotasi": 0,
+          "lapisan": 1,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 9,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "kedip",
+              "bagian": "gelembung-komen-titik",
+              "kecepatan": 2,
+              "kekuatan": 1
+            },
+            {
+              "animasi": "melayang",
+              "bagian": null,
+              "kecepatan": 1,
+              "kekuatan": 8
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "KOMEN KURANG ANEH",
+          "mulaiFrame": 4,
+          "durasiFrame": 129,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "potong",
+        "durasiFrame": 0
+      }
+    }
+  ],
+  "subtitle": [
+    {
+      "teks": "Rakyatnya jenius",
+      "mulaiFrame": 0,
+      "selesaiFrame": 43,
+      "kataKunci": [
+        "Rakyatnya"
+      ]
+    },
+    {
+      "teks": "pemimpinnya serakah dan bodoh",
+      "mulaiFrame": 43,
+      "selesaiFrame": 113,
+      "kataKunci": [
+        "pemimpinnya"
+      ]
+    },
+    {
+      "teks": "Jadinya apa?",
+      "mulaiFrame": 113,
+      "selesaiFrame": 158,
+      "kataKunci": [
+        "Jadinya"
+      ]
+    },
+    {
+      "teks": "Yang mau ikut",
+      "mulaiFrame": 158,
+      "selesaiFrame": 181,
+      "kataKunci": [
+        "ikut"
+      ]
+    },
+    {
+      "teks": "bongkar negara Cukulangkang",
+      "mulaiFrame": 181,
+      "selesaiFrame": 232,
+      "kataKunci": [
+        "Cukulangkang"
+      ]
+    },
+    {
+      "teks": "follow dan like dulu",
+      "mulaiFrame": 232,
+      "selesaiFrame": 284,
+      "kataKunci": [
+        "follow"
+      ]
+    },
+    {
+      "teks": "Oke, lanjut",
+      "mulaiFrame": 284,
+      "selesaiFrame": 336,
+      "kataKunci": [
+        "lanjut"
+      ]
+    },
+    {
+      "teks": "Kita belah negaranya",
+      "mulaiFrame": 336,
+      "selesaiFrame": 371,
+      "kataKunci": [
+        "negaranya"
+      ]
+    },
+    {
+      "teks": "kayak mesin",
+      "mulaiFrame": 371,
+      "selesaiFrame": 395,
+      "kataKunci": [
+        "mesin"
+      ]
+    },
+    {
+      "teks": "biar kelihatan isinya",
+      "mulaiFrame": 395,
+      "selesaiFrame": 447,
+      "kataKunci": [
+        "kelihatan"
+      ]
+    },
+    {
+      "teks": "Awalnya, di lantai bawah",
+      "mulaiFrame": 447,
+      "selesaiFrame": 494,
+      "kataKunci": [
+        "Awalnya"
+      ]
+    },
+    {
+      "teks": "ada rakyat Cukulangkang",
+      "mulaiFrame": 494,
+      "selesaiFrame": 550,
+      "kataKunci": [
+        "Cukulangkang"
+      ]
+    },
+    {
+      "teks": "Petani bikin bibit unggul",
+      "mulaiFrame": 550,
+      "selesaiFrame": 607,
+      "kataKunci": [
+        "Petani"
+      ]
+    },
+    {
+      "teks": "insinyur bikin mesin",
+      "mulaiFrame": 607,
+      "selesaiFrame": 653,
+      "kataKunci": [
+        "insinyur"
+      ]
+    },
+    {
+      "teks": "guru bikin murid pintar",
+      "mulaiFrame": 653,
+      "selesaiFrame": 709,
+      "kataKunci": [
+        "pintar"
+      ]
+    },
+    {
+      "teks": "Semua hasilnya naik ke atas",
+      "mulaiFrame": 709,
+      "selesaiFrame": 767,
+      "kataKunci": [
+        "hasilnya"
+      ]
+    },
+    {
+      "teks": "lewat pipa pajak",
+      "mulaiFrame": 767,
+      "selesaiFrame": 811,
+      "kataKunci": [
+        "pajak"
+      ]
+    },
+    {
+      "teks": "Ternyata, di ruang",
+      "mulaiFrame": 811,
+      "selesaiFrame": 851,
+      "kataKunci": [
+        "Ternyata"
+      ]
+    },
+    {
+      "teks": "kendali paling atas",
+      "mulaiFrame": 851,
+      "selesaiFrame": 897,
+      "kataKunci": [
+        "kendali"
+      ]
+    },
+    {
+      "teks": "operatornya serakah dan",
+      "mulaiFrame": 897,
+      "selesaiFrame": 939,
+      "kataKunci": [
+        "operatornya"
+      ]
+    },
+    {
+      "teks": "nggak ngerti mesin",
+      "mulaiFrame": 939,
+      "selesaiFrame": 981,
+      "kataKunci": [
+        "ngerti"
+      ]
+    },
+    {
+      "teks": "Pipanya dibelokin ke",
+      "mulaiFrame": 981,
+      "selesaiFrame": 1024,
+      "kataKunci": [
+        "dibelokin"
+      ]
+    },
+    {
+      "teks": "gudang pribadi",
+      "mulaiFrame": 1024,
+      "selesaiFrame": 1064,
+      "kataKunci": [
+        "pribadi"
+      ]
+    },
+    {
+      "teks": "Tuas penting ditarik asal",
+      "mulaiFrame": 1064,
+      "selesaiFrame": 1118,
+      "kataKunci": [
+        "penting"
+      ]
+    },
+    {
+      "teks": "cuma karena tombolnya mengilap",
+      "mulaiFrame": 1118,
+      "selesaiFrame": 1181,
+      "kataKunci": [
+        "tombolnya"
+      ]
+    },
+    {
+      "teks": "Tapi rakyat cerdas nggak diam",
+      "mulaiFrame": 1181,
+      "selesaiFrame": 1250,
+      "kataKunci": [
+        "rakyat"
+      ]
+    },
+    {
+      "teks": "Jalan rusak",
+      "mulaiFrame": 1250,
+      "selesaiFrame": 1283,
+      "kataKunci": [
+        "Jalan"
+      ]
+    },
+    {
+      "teks": "mereka tambal sendiri",
+      "mulaiFrame": 1283,
+      "selesaiFrame": 1328,
+      "kataKunci": [
+        "sendiri"
+      ]
+    },
+    {
+      "teks": "Pipa bocor",
+      "mulaiFrame": 1328,
+      "selesaiFrame": 1357,
+      "kataKunci": [
+        "bocor"
+      ]
+    },
+    {
+      "teks": "mereka bikin pipa cadangan",
+      "mulaiFrame": 1357,
+      "selesaiFrame": 1410,
+      "kataKunci": [
+        "cadangan"
+      ]
+    },
+    {
+      "teks": "Namanya koperasi dan",
+      "mulaiFrame": 1410,
+      "selesaiFrame": 1451,
+      "kataKunci": [
+        "koperasi"
+      ]
+    },
+    {
+      "teks": "gotong royong",
+      "mulaiFrame": 1451,
+      "selesaiFrame": 1481,
+      "kataKunci": [
+        "gotong"
+      ]
+    },
+    {
+      "teks": "Mesinnya tetap jalan",
+      "mulaiFrame": 1481,
+      "selesaiFrame": 1534,
+      "kataKunci": [
+        "Mesinnya"
+      ]
+    },
+    {
+      "teks": "Masalahnya, tenaga buat maju",
+      "mulaiFrame": 1534,
+      "selesaiFrame": 1601,
+      "kataKunci": [
+        "Masalahnya"
+      ]
+    },
+    {
+      "teks": "habis buat nambal",
+      "mulaiFrame": 1601,
+      "selesaiFrame": 1649,
+      "kataKunci": [
+        "nambal"
+      ]
+    },
+    {
+      "teks": "Dan yang paling pintar?",
+      "mulaiFrame": 1649,
+      "selesaiFrame": 1695,
+      "kataKunci": [
+        "paling"
+      ]
+    },
+    {
+      "teks": "Pelan-pelan pindah ke",
+      "mulaiFrame": 1695,
+      "selesaiFrame": 1744,
+      "kataKunci": [
+        "Pelan-pelan"
+      ]
+    },
+    {
+      "teks": "mesin negara lain",
+      "mulaiFrame": 1744,
+      "selesaiFrame": 1780,
+      "kataKunci": [
+        "negara"
+      ]
+    },
+    {
+      "teks": "Jadinya, Cukulangkang nggak",
+      "mulaiFrame": 1780,
+      "selesaiFrame": 1835,
+      "kataKunci": [
+        "Cukulangkang"
+      ]
+    },
+    {
+      "teks": "langsung runtuh",
+      "mulaiFrame": 1835,
+      "selesaiFrame": 1873,
+      "kataKunci": [
+        "langsung"
+      ]
+    },
+    {
+      "teks": "Cuma jalan setengah tenaga",
+      "mulaiFrame": 1873,
+      "selesaiFrame": 1934,
+      "kataKunci": [
+        "setengah"
+      ]
+    },
+    {
+      "teks": "panas, dan bocor di mana-mana",
+      "mulaiFrame": 1934,
+      "selesaiFrame": 2004,
+      "kataKunci": [
+        "mana-mana"
+      ]
+    },
+    {
+      "teks": "Ekonom nyebutnya",
+      "mulaiFrame": 2004,
+      "selesaiFrame": 2038,
+      "kataKunci": [
+        "nyebutnya"
+      ]
+    },
+    {
+      "teks": "lembaga ekstraktif",
+      "mulaiFrame": 2038,
+      "selesaiFrame": 2088,
+      "kataKunci": [
+        "ekstraktif"
+      ]
+    },
+    {
+      "teks": "aturan yang menyedot",
+      "mulaiFrame": 2088,
+      "selesaiFrame": 2121,
+      "kataKunci": [
+        "menyedot"
+      ]
+    },
+    {
+      "teks": "bukan menumbuhkan",
+      "mulaiFrame": 2121,
+      "selesaiFrame": 2165,
+      "kataKunci": [
+        "menumbuhkan"
+      ]
+    },
+    {
+      "teks": "Pelajarannya, rakyat pintar itu",
+      "mulaiFrame": 2165,
+      "selesaiFrame": 2239,
+      "kataKunci": [
+        "Pelajarannya"
+      ]
+    },
+    {
+      "teks": "bahan bakar terbaik",
+      "mulaiFrame": 2239,
+      "selesaiFrame": 2285,
+      "kataKunci": [
+        "terbaik"
+      ]
+    },
+    {
+      "teks": "Tapi mesin sebagus apa pun",
+      "mulaiFrame": 2285,
+      "selesaiFrame": 2339,
+      "kataKunci": [
+        "sebagus"
+      ]
+    },
+    {
+      "teks": "tetap butuh pengendali",
+      "mulaiFrame": 2339,
+      "selesaiFrame": 2373,
+      "kataKunci": [
+        "pengendali"
+      ]
+    },
+    {
+      "teks": "yang ngerti cara kerjanya",
+      "mulaiFrame": 2373,
+      "selesaiFrame": 2434,
+      "kataKunci": [
+        "kerjanya"
+      ]
+    },
+    {
+      "teks": "Komen KURANG ANEH",
+      "mulaiFrame": 2434,
+      "selesaiFrame": 2469,
+      "kataKunci": [
+        "KURANG"
+      ]
+    },
+    {
+      "teks": "kalau mau aku bongkar",
+      "mulaiFrame": 2469,
+      "selesaiFrame": 2505,
+      "kataKunci": [
+        "bongkar"
+      ]
+    },
+    {
+      "teks": "negara khayalan berikutnya",
+      "mulaiFrame": 2505,
+      "selesaiFrame": 2556,
+      "kataKunci": [
+        "berikutnya"
+      ]
+    }
+  ]
+}
