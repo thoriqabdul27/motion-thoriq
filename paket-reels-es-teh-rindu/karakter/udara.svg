@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-<g id="awan"><circle cx="170" cy="130" r="70" fill="#ffffff" stroke="#7a6585" stroke-width="4"/><circle cx="256" cy="100" r="80" fill="#ffffff" stroke="#7a6585" stroke-width="4"/><circle cx="346" cy="132" r="68" fill="#ffffff" stroke="#7a6585" stroke-width="4"/><rect x="170" y="130" width="176" height="70" fill="#ffffff"/></g>
-<g id="panah" data-poros="256 340"><path d="M170 230 V380" stroke="#e8a094" stroke-width="22" stroke-linecap="round"/><path d="M140 370 L170 420 L200 370 Z" fill="#e8a094"/><path d="M256 230 V400" stroke="#e8a094" stroke-width="22" stroke-linecap="round"/><path d="M226 390 L256 440 L286 390 Z" fill="#e8a094"/><path d="M342 230 V380" stroke="#e8a094" stroke-width="22" stroke-linecap="round"/><path d="M312 370 L342 420 L372 370 Z" fill="#e8a094"/></g>
-</svg>

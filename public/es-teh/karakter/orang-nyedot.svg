@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-<g id="badan"><path d="M140 512 V372 Q140 306 256 306 Q372 306 372 372 V512 Z" fill="#c8561e"/></g>
-<g id="lengan-kiri" data-poros="172 340"><path d="M172 340 L100 420" stroke="#c8561e" stroke-width="42" stroke-linecap="round" fill="none"/><circle cx="96" cy="426" r="22" fill="#ffb703"/></g>
-<g id="lengan-kanan" data-poros="340 340"><path d="M340 340 L412 420" stroke="#c8561e" stroke-width="42" stroke-linecap="round" fill="none"/><circle cx="416" cy="426" r="22" fill="#ffb703"/></g>
-<g id="kepala"><circle cx="256" cy="212" r="92" fill="#ffb703"/><path d="M164 208 Q164 116 256 116 Q348 116 348 208 Q304 158 256 166 Q208 158 164 208 Z" fill="#1d2b3a"/><ellipse cx="196" cy="250" rx="20" ry="11" fill="#c8561e"/><ellipse cx="316" cy="250" rx="20" ry="11" fill="#c8561e"/></g>
-<g id="mata"><path d="M206 217 Q222 204 238 217" stroke="#1d2b3a" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M274 217 Q290 204 306 217" stroke="#1d2b3a" stroke-width="7" fill="none" stroke-linecap="round"/></g>
-<g id="mulut"><circle cx="256" cy="256" r="11" fill="#1d2b3a"/></g>
-<g id="sedotan-mulut"><rect x="256" y="249" width="240" height="14" rx="7" fill="#8ecae6"/></g>
-</svg>

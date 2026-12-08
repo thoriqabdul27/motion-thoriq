@@ -1,0 +1,1556 @@
+{
+  "meta": {
+    "judul": "Nimba laut pakai ember",
+    "folder": "paket-reels-nimba-laut",
+    "akun": "@freaknfact",
+    "bahasa": "id",
+    "gayaVisual": "Penampang × cara kerja",
+    "font": "Anton",
+    "pengisiSuara": "Tigor",
+    "fps": 30,
+    "lebar": 1080,
+    "tinggi": 1920,
+    "durasiDetik": 72.76666666666667,
+    "durasiFrame": 2183
+  },
+  "palet": {
+    "latar": "#0b1a2c",
+    "pasir": "#c48a4a",
+    "utama": "#2e9be6",
+    "aksen": "#ffcf3a",
+    "gelap": "#07101c",
+    "terang": "#eef4f6"
+  },
+  "audio": {
+    "voiceover": "paket-reels-nimba-laut/voiceover.mp3",
+    "musik": null,
+    "volumeMusik": 0.15
+  },
+  "aset": [
+    {
+      "id": "latar-laut",
+      "file": "paket-reels-nimba-laut/karakter/latar-laut.svg",
+      "jenis": "latar",
+      "bagian": [
+        "latar-laut-grid",
+        "latar-laut-ukur"
+      ]
+    },
+    {
+      "id": "laut-penampang",
+      "file": "paket-reels-nimba-laut/karakter/laut-penampang.svg",
+      "jenis": "properti",
+      "bagian": [
+        "laut-penampang-air",
+        "laut-penampang-ikan",
+        "laut-penampang-ombak",
+        "laut-penampang-penggaris"
+      ]
+    },
+    {
+      "id": "ember",
+      "file": "paket-reels-nimba-laut/karakter/ember.svg",
+      "jenis": "properti",
+      "bagian": [
+        "ember-gagang",
+        "ember-isi",
+        "ember-percik"
+      ]
+    },
+    {
+      "id": "ember-garam",
+      "file": "paket-reels-nimba-laut/karakter/ember-garam.svg",
+      "jenis": "properti",
+      "bagian": [
+        "ember-garam-gagang",
+        "ember-garam-tumpuk",
+        "ember-garam-kilau"
+      ]
+    },
+    {
+      "id": "warga",
+      "file": "paket-reels-nimba-laut/karakter/warga.svg",
+      "jenis": "karakter",
+      "bagian": [
+        "warga-tangan",
+        "warga-mata",
+        "warga-keringat"
+      ]
+    },
+    {
+      "id": "bumi-orang",
+      "file": "paket-reels-nimba-laut/karakter/bumi-orang.svg",
+      "jenis": "properti",
+      "bagian": [
+        "bumi-orang-titik",
+        "bumi-orang-bola"
+      ]
+    },
+    {
+      "id": "rambut",
+      "file": "paket-reels-nimba-laut/karakter/rambut.svg",
+      "jenis": "properti",
+      "bagian": [
+        "rambut-helai",
+        "rambut-garis",
+        "rambut-lup"
+      ]
+    },
+    {
+      "id": "kubus-air",
+      "file": "paket-reels-nimba-laut/karakter/kubus-air.svg",
+      "jenis": "properti",
+      "bagian": [
+        "kubus-air-isi",
+        "kubus-air-kilau"
+      ]
+    },
+    {
+      "id": "jam-pasir",
+      "file": "paket-reels-nimba-laut/karakter/jam-pasir.svg",
+      "jenis": "properti",
+      "bagian": [
+        "jam-pasir-atas",
+        "jam-pasir-aliran",
+        "jam-pasir-bawah"
+      ]
+    },
+    {
+      "id": "rumah-ember",
+      "file": "paket-reels-nimba-laut/karakter/rumah-ember.svg",
+      "jenis": "properti",
+      "bagian": [
+        "rumah-ember-atap",
+        "rumah-ember-tumpuk",
+        "rumah-ember-retak"
+      ]
+    },
+    {
+      "id": "siklus-air",
+      "file": "paket-reels-nimba-laut/karakter/siklus-air.svg",
+      "jenis": "properti",
+      "bagian": [
+        "siklus-air-matahari",
+        "siklus-air-awan",
+        "siklus-air-hujan",
+        "siklus-air-uap"
+      ]
+    },
+    {
+      "id": "lonceng",
+      "file": "paket-reels-nimba-laut/karakter/lonceng.svg",
+      "jenis": "properti",
+      "bagian": [
+        "lonceng-gelombang",
+        "lonceng-badan"
+      ]
+    }
+  ],
+  "adegan": [
+    {
+      "id": "adegan-1",
+      "bagianNaskah": "hook",
+      "mulaiFrame": 0,
+      "durasiFrame": 96,
+      "voiceover": "Kalau semua orang nimba laut, kapan habisnya?",
+      "latar": "latar-laut",
+      "elemen": [
+        {
+          "id": "laut",
+          "aset": "laut-penampang",
+          "x": 540,
+          "y": 1080,
+          "skala": 1.5,
+          "rotasi": 0,
+          "lapisan": 1,
+          "cermin": false,
+          "masuk": {
+            "animasi": "zoom-in",
+            "frame": 0,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "melayang",
+              "bagian": "laut-penampang-ombak",
+              "kecepatan": 1.5,
+              "kekuatan": 6
+            },
+            {
+              "animasi": "melayang",
+              "bagian": "laut-penampang-ikan",
+              "kecepatan": 1,
+              "kekuatan": 8
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "ember-1",
+          "aset": "ember",
+          "x": 850,
+          "y": 760,
+          "skala": 0.6,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 14,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": null,
+              "kecepatan": 2,
+              "kekuatan": 10
+            },
+            {
+              "animasi": "melayang",
+              "bagian": "ember-percik",
+              "kecepatan": 2,
+              "kekuatan": 8
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "NIMBA LAUT SAMPAI HABIS?!",
+          "mulaiFrame": 4,
+          "durasiFrame": 92,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "zoom",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-2",
+      "bagianNaskah": "bukti",
+      "mulaiFrame": 96,
+      "durasiFrame": 215,
+      "voiceover": "Oke, kita coba beneran. Delapan miliar orang, masing-masing bawa ember sepuluh liter. Siap? Ciduk!",
+      "latar": "latar-laut",
+      "elemen": [
+        {
+          "id": "bumi",
+          "aset": "bumi-orang",
+          "x": 540,
+          "y": 900,
+          "skala": 1.2,
+          "rotasi": 0,
+          "lapisan": 1,
+          "cermin": false,
+          "masuk": {
+            "animasi": "tumbuh",
+            "frame": 0,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "kedip",
+              "bagian": "bumi-orang-titik",
+              "kecepatan": 2,
+              "kekuatan": 8
+            },
+            {
+              "animasi": "denyut",
+              "bagian": "bumi-orang-bola",
+              "kecepatan": 1,
+              "kekuatan": 2
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "ember-1",
+          "aset": "ember",
+          "x": 540,
+          "y": 1360,
+          "skala": 0.55,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 97,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "ember-gagang",
+              "kecepatan": 1.5,
+              "kekuatan": 10
+            },
+            {
+              "animasi": "denyut",
+              "bagian": "ember-isi",
+              "kecepatan": 1,
+              "kekuatan": 4
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "8 MILIAR ORANG",
+          "mulaiFrame": 17,
+          "durasiFrame": 80,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        },
+        {
+          "teks": "1 EMBER = 10 LITER",
+          "mulaiFrame": 97,
+          "durasiFrame": 79,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        },
+        {
+          "teks": "CIDUK!",
+          "mulaiFrame": 176,
+          "durasiFrame": 39,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-3",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 311,
+      "durasiFrame": 220,
+      "voiceover": "Hasilnya? Laut cuma turun ratusan kali lebih tipis dari sehelai rambut. Nggak kerasa sama sekali!",
+      "latar": "latar-laut",
+      "elemen": [
+        {
+          "id": "laut",
+          "aset": "laut-penampang",
+          "x": 540,
+          "y": 900,
+          "skala": 1.4,
+          "rotasi": 0,
+          "lapisan": 1,
+          "cermin": false,
+          "masuk": {
+            "animasi": "muncul",
+            "frame": 0,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "melayang",
+              "bagian": "laut-penampang-ombak",
+              "kecepatan": 1,
+              "kekuatan": 4
+            },
+            {
+              "animasi": "bersinar",
+              "bagian": "laut-penampang-penggaris",
+              "kecepatan": 2,
+              "kekuatan": 8
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "rambut",
+          "aset": "rambut",
+          "x": 540,
+          "y": 1380,
+          "skala": 0.6,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 77,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "rambut-lup",
+              "kecepatan": 1,
+              "kekuatan": 6
+            },
+            {
+              "animasi": "kedip",
+              "bagian": "rambut-garis",
+              "kecepatan": 2,
+              "kekuatan": 8
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "LAUT TURUN SEGINI DOANG",
+          "mulaiFrame": 7,
+          "durasiFrame": 102,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        },
+        {
+          "teks": "±0,0002 MM",
+          "mulaiFrame": 109,
+          "durasiFrame": 111,
+          "posisi": "atas",
+          "gaya": "angka",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "geser",
+        "durasiFrame": 10
+      }
+    },
+    {
+      "id": "adegan-4",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 531,
+      "durasiFrame": 263,
+      "voiceover": "Soalnya laut itu gede banget. Isinya sekitar satu koma tiga miliar kilometer kubik. Satu kilometer kubik aja udah satu triliun liter!",
+      "latar": "latar-laut",
+      "elemen": [
+        {
+          "id": "kubus",
+          "aset": "kubus-air",
+          "x": 540,
+          "y": 1000,
+          "skala": 1.3,
+          "rotasi": 0,
+          "lapisan": 1,
+          "cermin": false,
+          "masuk": {
+            "animasi": "tumbuh",
+            "frame": 0,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "denyut",
+              "bagian": "kubus-air-isi",
+              "kecepatan": 1,
+              "kekuatan": 3
+            },
+            {
+              "animasi": "kedip",
+              "bagian": "kubus-air-kilau",
+              "kecepatan": 1.5,
+              "kekuatan": 8
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "±1,3 MILIAR KM³",
+          "mulaiFrame": 53,
+          "durasiFrame": 104,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        },
+        {
+          "teks": "1 KM³ = 1 TRILIUN LITER",
+          "mulaiFrame": 157,
+          "durasiFrame": 106,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "zoom",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-5",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 794,
+      "durasiFrame": 281,
+      "voiceover": "Oke, kita ngebut. Semua orang nyiduk satu ember tiap detik, nonstop, nggak tidur, nggak makan. Laut baru habis sekitar lima ratus tahun lagi!",
+      "latar": "latar-laut",
+      "elemen": [
+        {
+          "id": "warga",
+          "aset": "warga",
+          "x": 300,
+          "y": 1000,
+          "skala": 0.9,
+          "rotasi": 0,
+          "lapisan": 1,
+          "cermin": false,
+          "masuk": {
+            "animasi": "geser-kiri",
+            "frame": 0,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "warga-tangan",
+              "kecepatan": 3,
+              "kekuatan": 14
+            },
+            {
+              "animasi": "melayang",
+              "bagian": "warga-keringat",
+              "kecepatan": 3,
+              "kekuatan": 8
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "jam",
+          "aset": "jam-pasir",
+          "x": 790,
+          "y": 950,
+          "skala": 0.8,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 174,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "kedip",
+              "bagian": "jam-pasir-aliran",
+              "kecepatan": 4,
+              "kekuatan": 8
+            },
+            {
+              "animasi": "denyut",
+              "bagian": "jam-pasir-bawah",
+              "kecepatan": 1,
+              "kekuatan": 4
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "1 EMBER / DETIK",
+          "mulaiFrame": 9,
+          "durasiFrame": 104,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        },
+        {
+          "teks": "NONSTOP!",
+          "mulaiFrame": 113,
+          "durasiFrame": 73,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        },
+        {
+          "teks": "±500 TAHUN",
+          "mulaiFrame": 186,
+          "durasiFrame": 95,
+          "posisi": "atas",
+          "gaya": "angka",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-6",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 1075,
+      "durasiFrame": 220,
+      "voiceover": "Kalau santai, sehari sekali? Empat puluh lima juta tahun! Cucu dari cucu dari cucu kamu masih nimba.",
+      "latar": "latar-laut",
+      "elemen": [
+        {
+          "id": "jam",
+          "aset": "jam-pasir",
+          "x": 540,
+          "y": 880,
+          "skala": 0.9,
+          "rotasi": 0,
+          "lapisan": 1,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 0,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "kedip",
+              "bagian": "jam-pasir-aliran",
+              "kecepatan": 1,
+              "kekuatan": 8
+            },
+            {
+              "animasi": "denyut",
+              "bagian": "jam-pasir-bawah",
+              "kecepatan": 0.5,
+              "kekuatan": 3
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "cucu-1",
+          "aset": "warga",
+          "x": 250,
+          "y": 1370,
+          "skala": 0.42,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 121,
+            "durasi": 8
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "warga-tangan",
+              "kecepatan": 2,
+              "kekuatan": 12
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "cucu-2",
+          "aset": "warga",
+          "x": 540,
+          "y": 1370,
+          "skala": 0.42,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 143,
+            "durasi": 8
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "warga-tangan",
+              "kecepatan": 2,
+              "kekuatan": 12
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "cucu-3",
+          "aset": "warga",
+          "x": 830,
+          "y": 1370,
+          "skala": 0.42,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 164,
+            "durasi": 8
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "warga-tangan",
+              "kecepatan": 2,
+              "kekuatan": 12
+            },
+            {
+              "animasi": "melayang",
+              "bagian": "warga-keringat",
+              "kecepatan": 3,
+              "kekuatan": 8
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "SEHARI SEKALI?",
+          "mulaiFrame": 6,
+          "durasiFrame": 60,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        },
+        {
+          "teks": "±45 JUTA TAHUN",
+          "mulaiFrame": 66,
+          "durasiFrame": 154,
+          "posisi": "atas",
+          "gaya": "angka",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "geser",
+        "durasiFrame": 10
+      }
+    },
+    {
+      "id": "adegan-7",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 1295,
+      "durasiFrame": 226,
+      "voiceover": "Terus airnya ditaruh mana? Tiap orang harus nyimpen enam belas miliar ember. Rumah kamu auto jadi gudang ember!",
+      "latar": "latar-laut",
+      "elemen": [
+        {
+          "id": "rumah",
+          "aset": "rumah-ember",
+          "x": 540,
+          "y": 1000,
+          "skala": 1.3,
+          "rotasi": 0,
+          "lapisan": 1,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 0,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "getar",
+              "bagian": "rumah-ember-tumpuk",
+              "kecepatan": 1,
+              "kekuatan": 4
+            },
+            {
+              "animasi": "kedip",
+              "bagian": "rumah-ember-retak",
+              "kecepatan": 2,
+              "kekuatan": 8
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "DITARUH MANA?",
+          "mulaiFrame": 7,
+          "durasiFrame": 61,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        },
+        {
+          "teks": "16 MILIAR EMBER / ORANG",
+          "mulaiFrame": 68,
+          "durasiFrame": 90,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        },
+        {
+          "teks": "RUMAH = GUDANG EMBER",
+          "mulaiFrame": 158,
+          "durasiFrame": 68,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "zoom",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-8",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 1521,
+      "durasiFrame": 306,
+      "voiceover": "Nah, ini plot twist-nya. Air di ember kena matahari, menguap, jadi awan, terus hujan, balik lagi ke laut. Yang tersisa di ember cuma garam!",
+      "latar": "latar-laut",
+      "elemen": [
+        {
+          "id": "siklus",
+          "aset": "siklus-air",
+          "x": 540,
+          "y": 950,
+          "skala": 1.4,
+          "rotasi": 0,
+          "lapisan": 1,
+          "cermin": false,
+          "masuk": {
+            "animasi": "zoom-in",
+            "frame": 0,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "putar",
+              "bagian": "siklus-air-matahari",
+              "kecepatan": 0.3,
+              "kekuatan": 8
+            },
+            {
+              "animasi": "melayang",
+              "bagian": "siklus-air-uap",
+              "kecepatan": 2,
+              "kekuatan": 10
+            },
+            {
+              "animasi": "melayang",
+              "bagian": "siklus-air-hujan",
+              "kecepatan": 3,
+              "kekuatan": 10
+            },
+            {
+              "animasi": "melayang",
+              "bagian": "siklus-air-awan",
+              "kecepatan": 0.5,
+              "kekuatan": 6
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "garam",
+          "aset": "ember-garam",
+          "x": 820,
+          "y": 1400,
+          "skala": 0.5,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 239,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "kedip",
+              "bagian": "ember-garam-kilau",
+              "kecepatan": 2,
+              "kekuatan": 8
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "PLOT TWIST!",
+          "mulaiFrame": 6,
+          "durasiFrame": 55,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        },
+        {
+          "teks": "MENGUAP → AWAN → HUJAN",
+          "mulaiFrame": 61,
+          "durasiFrame": 168,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        },
+        {
+          "teks": "SISANYA: GARAM",
+          "mulaiFrame": 239,
+          "durasiFrame": 67,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-9",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 1827,
+      "durasiFrame": 142,
+      "voiceover": "Jadi laut nggak bakal habis. Yang habis duluan ya kesabaran kamu.",
+      "latar": "latar-laut",
+      "elemen": [
+        {
+          "id": "laut",
+          "aset": "laut-penampang",
+          "x": 540,
+          "y": 1050,
+          "skala": 1.4,
+          "rotasi": 0,
+          "lapisan": 1,
+          "cermin": false,
+          "masuk": {
+            "animasi": "muncul",
+            "frame": 0,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "melayang",
+              "bagian": "laut-penampang-ombak",
+              "kecepatan": 1,
+              "kekuatan": 6
+            },
+            {
+              "animasi": "melayang",
+              "bagian": "laut-penampang-ikan",
+              "kecepatan": 1,
+              "kekuatan": 10
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "warga",
+          "aset": "warga",
+          "x": 820,
+          "y": 620,
+          "skala": 0.6,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 64,
+            "durasi": 8
+          },
+          "gerak": [
+            {
+              "animasi": "getar",
+              "bagian": null,
+              "kecepatan": 1,
+              "kekuatan": 3
+            },
+            {
+              "animasi": "melayang",
+              "bagian": "warga-keringat",
+              "kecepatan": 3,
+              "kekuatan": 10
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "LAUT: AMAN",
+          "mulaiFrame": 4,
+          "durasiFrame": 60,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        },
+        {
+          "teks": "KESABARANMU: HABIS",
+          "mulaiFrame": 64,
+          "durasiFrame": 78,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-10",
+      "bagianNaskah": "cta",
+      "mulaiFrame": 1969,
+      "durasiFrame": 214,
+      "voiceover": "Follow biar nggak ketinggalan fakta aneh lainnya. Komen KURANG ANEH kalau mau aku hitung nguras Danau Toba!",
+      "latar": "latar-laut",
+      "elemen": [
+        {
+          "id": "lonceng",
+          "aset": "lonceng",
+          "x": 540,
+          "y": 640,
+          "skala": 0.6,
+          "rotasi": 0,
+          "lapisan": 1,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 0,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "lonceng-badan",
+              "kecepatan": 2,
+              "kekuatan": 12
+            },
+            {
+              "animasi": "kedip",
+              "bagian": "lonceng-gelombang",
+              "kecepatan": 3,
+              "kekuatan": 8
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "warga",
+          "aset": "warga",
+          "x": 380,
+          "y": 1120,
+          "skala": 0.85,
+          "rotasi": 0,
+          "lapisan": 1,
+          "cermin": false,
+          "masuk": {
+            "animasi": "geser-kiri",
+            "frame": 0,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "warga-tangan",
+              "kecepatan": 2,
+              "kekuatan": 12
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "ember-1",
+          "aset": "ember",
+          "x": 760,
+          "y": 1220,
+          "skala": 0.55,
+          "rotasi": 0,
+          "lapisan": 1,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 21,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": null,
+              "kecepatan": 1.5,
+              "kekuatan": 8
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "FOLLOW",
+          "mulaiFrame": 4,
+          "durasiFrame": 82,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        },
+        {
+          "teks": "KOMEN KURANG ANEH",
+          "mulaiFrame": 86,
+          "durasiFrame": 128,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "potong",
+        "durasiFrame": 0
+      }
+    }
+  ],
+  "subtitle": [
+    {
+      "teks": "Kalau semua orang nimba",
+      "mulaiFrame": 0,
+      "selesaiFrame": 31,
+      "kataKunci": [
+        "nimba"
+      ]
+    },
+    {
+      "teks": "laut, kapan habisnya?",
+      "mulaiFrame": 31,
+      "selesaiFrame": 89,
+      "kataKunci": [
+        "habisnya"
+      ]
+    },
+    {
+      "teks": "Oke, kita coba beneran",
+      "mulaiFrame": 96,
+      "selesaiFrame": 145,
+      "kataKunci": [
+        "beneran"
+      ]
+    },
+    {
+      "teks": "Delapan miliar orang",
+      "mulaiFrame": 145,
+      "selesaiFrame": 190,
+      "kataKunci": [
+        "miliar"
+      ]
+    },
+    {
+      "teks": "masing-masing bawa ember",
+      "mulaiFrame": 190,
+      "selesaiFrame": 222,
+      "kataKunci": [
+        "ember"
+      ]
+    },
+    {
+      "teks": "sepuluh liter",
+      "mulaiFrame": 222,
+      "selesaiFrame": 248,
+      "kataKunci": [
+        "sepuluh"
+      ]
+    },
+    {
+      "teks": "Siap?",
+      "mulaiFrame": 248,
+      "selesaiFrame": 272,
+      "kataKunci": [
+        "Siap"
+      ]
+    },
+    {
+      "teks": "Ciduk",
+      "mulaiFrame": 278,
+      "selesaiFrame": 311,
+      "kataKunci": [
+        "Ciduk"
+      ]
+    },
+    {
+      "teks": "Hasilnya?",
+      "mulaiFrame": 311,
+      "selesaiFrame": 352,
+      "kataKunci": [
+        "Hasilnya"
+      ]
+    },
+    {
+      "teks": "Laut cuma turun",
+      "mulaiFrame": 352,
+      "selesaiFrame": 396,
+      "kataKunci": [
+        "Laut"
+      ]
+    },
+    {
+      "teks": "ratusan kali lebih tipis",
+      "mulaiFrame": 396,
+      "selesaiFrame": 435,
+      "kataKunci": [
+        "tipis"
+      ]
+    },
+    {
+      "teks": "dari sehelai rambut",
+      "mulaiFrame": 435,
+      "selesaiFrame": 472,
+      "kataKunci": [
+        "rambut"
+      ]
+    },
+    {
+      "teks": "Nggak kerasa sama sekali",
+      "mulaiFrame": 472,
+      "selesaiFrame": 531,
+      "kataKunci": [
+        "kerasa"
+      ]
+    },
+    {
+      "teks": "Soalnya laut itu gede banget",
+      "mulaiFrame": 531,
+      "selesaiFrame": 599,
+      "kataKunci": [
+        "gede"
+      ]
+    },
+    {
+      "teks": "Isinya sekitar satu koma",
+      "mulaiFrame": 599,
+      "selesaiFrame": 644,
+      "kataKunci": [
+        "sekitar"
+      ]
+    },
+    {
+      "teks": "tiga miliar kilometer kubik",
+      "mulaiFrame": 644,
+      "selesaiFrame": 698,
+      "kataKunci": [
+        "miliar"
+      ]
+    },
+    {
+      "teks": "Satu kilometer kubik aja",
+      "mulaiFrame": 698,
+      "selesaiFrame": 747,
+      "kataKunci": [
+        "kubik"
+      ]
+    },
+    {
+      "teks": "udah satu triliun liter",
+      "mulaiFrame": 747,
+      "selesaiFrame": 788,
+      "kataKunci": [
+        "triliun"
+      ]
+    },
+    {
+      "teks": "Oke, kita ngebut",
+      "mulaiFrame": 794,
+      "selesaiFrame": 835,
+      "kataKunci": [
+        "ngebut"
+      ]
+    },
+    {
+      "teks": "Semua orang nyiduk satu",
+      "mulaiFrame": 835,
+      "selesaiFrame": 877,
+      "kataKunci": [
+        "nyiduk"
+      ]
+    },
+    {
+      "teks": "ember tiap detik",
+      "mulaiFrame": 877,
+      "selesaiFrame": 912,
+      "kataKunci": [
+        "ember"
+      ]
+    },
+    {
+      "teks": "nonstop",
+      "mulaiFrame": 912,
+      "selesaiFrame": 936,
+      "kataKunci": [
+        "nonstop"
+      ]
+    },
+    {
+      "teks": "nggak tidur",
+      "mulaiFrame": 936,
+      "selesaiFrame": 956,
+      "kataKunci": [
+        "tidur"
+      ]
+    },
+    {
+      "teks": "nggak makan",
+      "mulaiFrame": 956,
+      "selesaiFrame": 990,
+      "kataKunci": [
+        "makan"
+      ]
+    },
+    {
+      "teks": "Laut baru habis",
+      "mulaiFrame": 990,
+      "selesaiFrame": 1020,
+      "kataKunci": [
+        "habis"
+      ]
+    },
+    {
+      "teks": "sekitar lima ratus tahun lagi",
+      "mulaiFrame": 1020,
+      "selesaiFrame": 1075,
+      "kataKunci": [
+        "ratus"
+      ]
+    },
+    {
+      "teks": "Kalau santai",
+      "mulaiFrame": 1075,
+      "selesaiFrame": 1107,
+      "kataKunci": [
+        "santai"
+      ]
+    },
+    {
+      "teks": "sehari sekali?",
+      "mulaiFrame": 1107,
+      "selesaiFrame": 1137,
+      "kataKunci": [
+        "sekali"
+      ]
+    },
+    {
+      "teks": "Empat puluh lima juta tahun",
+      "mulaiFrame": 1137,
+      "selesaiFrame": 1201,
+      "kataKunci": [
+        "juta"
+      ]
+    },
+    {
+      "teks": "Cucu dari cucu",
+      "mulaiFrame": 1201,
+      "selesaiFrame": 1229,
+      "kataKunci": [
+        "Cucu"
+      ]
+    },
+    {
+      "teks": "dari cucu kamu",
+      "mulaiFrame": 1229,
+      "selesaiFrame": 1262,
+      "kataKunci": [
+        "cucu"
+      ]
+    },
+    {
+      "teks": "masih nimba",
+      "mulaiFrame": 1262,
+      "selesaiFrame": 1295,
+      "kataKunci": [
+        "nimba"
+      ]
+    },
+    {
+      "teks": "Terus airnya ditaruh mana?",
+      "mulaiFrame": 1295,
+      "selesaiFrame": 1345,
+      "kataKunci": [
+        "mana"
+      ]
+    },
+    {
+      "teks": "Tiap orang harus nyimpen",
+      "mulaiFrame": 1345,
+      "selesaiFrame": 1392,
+      "kataKunci": [
+        "nyimpen"
+      ]
+    },
+    {
+      "teks": "enam belas miliar ember",
+      "mulaiFrame": 1392,
+      "selesaiFrame": 1440,
+      "kataKunci": [
+        "miliar"
+      ]
+    },
+    {
+      "teks": "Rumah kamu auto",
+      "mulaiFrame": 1440,
+      "selesaiFrame": 1477,
+      "kataKunci": [
+        "Rumah"
+      ]
+    },
+    {
+      "teks": "jadi gudang ember",
+      "mulaiFrame": 1477,
+      "selesaiFrame": 1521,
+      "kataKunci": [
+        "ember"
+      ]
+    },
+    {
+      "teks": "Nah, ini plot twist-nya",
+      "mulaiFrame": 1521,
+      "selesaiFrame": 1574,
+      "kataKunci": [
+        "twist-nya"
+      ]
+    },
+    {
+      "teks": "Air di ember kena matahari",
+      "mulaiFrame": 1574,
+      "selesaiFrame": 1632,
+      "kataKunci": [
+        "ember"
+      ]
+    },
+    {
+      "teks": "menguap",
+      "mulaiFrame": 1632,
+      "selesaiFrame": 1659,
+      "kataKunci": [
+        "menguap"
+      ]
+    },
+    {
+      "teks": "jadi awan",
+      "mulaiFrame": 1659,
+      "selesaiFrame": 1684,
+      "kataKunci": [
+        "awan"
+      ]
+    },
+    {
+      "teks": "terus hujan",
+      "mulaiFrame": 1684,
+      "selesaiFrame": 1712,
+      "kataKunci": [
+        "hujan"
+      ]
+    },
+    {
+      "teks": "balik lagi ke laut",
+      "mulaiFrame": 1712,
+      "selesaiFrame": 1747,
+      "kataKunci": [
+        "laut"
+      ]
+    },
+    {
+      "teks": "Yang tersisa di ember",
+      "mulaiFrame": 1747,
+      "selesaiFrame": 1792,
+      "kataKunci": [
+        "ember"
+      ]
+    },
+    {
+      "teks": "cuma garam",
+      "mulaiFrame": 1792,
+      "selesaiFrame": 1820,
+      "kataKunci": [
+        "garam"
+      ]
+    },
+    {
+      "teks": "Jadi laut nggak bakal habis",
+      "mulaiFrame": 1827,
+      "selesaiFrame": 1884,
+      "kataKunci": [
+        "habis"
+      ]
+    },
+    {
+      "teks": "Yang habis duluan",
+      "mulaiFrame": 1884,
+      "selesaiFrame": 1923,
+      "kataKunci": [
+        "habis"
+      ]
+    },
+    {
+      "teks": "ya kesabaran kamu",
+      "mulaiFrame": 1923,
+      "selesaiFrame": 1969,
+      "kataKunci": [
+        "kesabaran"
+      ]
+    },
+    {
+      "teks": "Follow biar nggak ketinggalan",
+      "mulaiFrame": 1969,
+      "selesaiFrame": 2014,
+      "kataKunci": [
+        "Follow"
+      ]
+    },
+    {
+      "teks": "fakta aneh lainnya",
+      "mulaiFrame": 2014,
+      "selesaiFrame": 2049,
+      "kataKunci": [
+        "lainnya"
+      ]
+    },
+    {
+      "teks": "Komen KURANG ANEH kalau mau",
+      "mulaiFrame": 2049,
+      "selesaiFrame": 2099,
+      "kataKunci": [
+        "KURANG"
+      ]
+    },
+    {
+      "teks": "aku hitung nguras Danau Toba",
+      "mulaiFrame": 2099,
+      "selesaiFrame": 2158,
+      "kataKunci": [
+        "Toba"
+      ]
+    }
+  ]
+}
