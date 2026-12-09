@@ -1,0 +1,1930 @@
+{
+  "meta": {
+    "judul": "Lompat ke lubang tembus Bumi",
+    "folder": "paket-reels-lubang-tembus-bumi",
+    "akun": "@freaknfact",
+    "bahasa": "id",
+    "gayaVisual": "Penampang × cara kerja",
+    "font": "Anton",
+    "pengisiSuara": "Bang Pateng",
+    "fps": 30,
+    "lebar": 1080,
+    "tinggi": 1920,
+    "durasiDetik": 75.47,
+    "durasiFrame": 2264
+  },
+  "palet": {
+    "latar": "#1b1b2f",
+    "utama": "#9c6b3f",
+    "aksen": "#ffc857",
+    "merah": "#e4572e",
+    "gelap": "#0d0d1a",
+    "terang": "#fff3d6"
+  },
+  "audio": {
+    "voiceover": "paket-reels-lubang-tembus-bumi/voiceover.mp3",
+    "musik": null,
+    "volumeMusik": 0.15
+  },
+  "aset": [
+    {
+      "id": "orang",
+      "file": "paket-reels-lubang-tembus-bumi/karakter/orang.svg",
+      "jenis": "karakter",
+      "bagian": [
+        "orang-lengan",
+        "orang-kaki"
+      ]
+    },
+    {
+      "id": "bumi",
+      "file": "paket-reels-lubang-tembus-bumi/karakter/bumi.svg",
+      "jenis": "properti",
+      "bagian": [
+        "bumi-arus",
+        "bumi-inti",
+        "bumi-lubang"
+      ]
+    },
+    {
+      "id": "panah",
+      "file": "paket-reels-lubang-tembus-bumi/karakter/panah.svg",
+      "jenis": "properti",
+      "bagian": [
+        "panah-gerak"
+      ]
+    },
+    {
+      "id": "meter",
+      "file": "paket-reels-lubang-tembus-bumi/karakter/meter.svg",
+      "jenis": "properti",
+      "bagian": [
+        "meter-jarum"
+      ]
+    },
+    {
+      "id": "jam",
+      "file": "paket-reels-lubang-tembus-bumi/karakter/jam.svg",
+      "jenis": "properti",
+      "bagian": [
+        "jam-jarum"
+      ]
+    },
+    {
+      "id": "putaran",
+      "file": "paket-reels-lubang-tembus-bumi/karakter/putaran.svg",
+      "jenis": "properti",
+      "bagian": [
+        "putaran-panah"
+      ]
+    },
+    {
+      "id": "jempol",
+      "file": "paket-reels-lubang-tembus-bumi/karakter/jempol.svg",
+      "jenis": "properti",
+      "bagian": [
+        "jempol-kilau"
+      ]
+    },
+    {
+      "id": "komentar",
+      "file": "paket-reels-lubang-tembus-bumi/karakter/komentar.svg",
+      "jenis": "properti",
+      "bagian": [
+        "komentar-titik"
+      ]
+    },
+    {
+      "id": "latar-lubang",
+      "file": "paket-reels-lubang-tembus-bumi/karakter/latar-lubang.svg",
+      "jenis": "latar",
+      "bagian": []
+    },
+    {
+      "id": "latar-ruang",
+      "file": "paket-reels-lubang-tembus-bumi/karakter/latar-ruang.svg",
+      "jenis": "latar",
+      "bagian": []
+    }
+  ],
+  "adegan": [
+    {
+      "id": "adegan-1",
+      "bagianNaskah": "hook",
+      "mulaiFrame": 0,
+      "durasiFrame": 87,
+      "voiceover": "Lompat ke lubang tembus Bumi, gimana jadinya?",
+      "latar": "latar-lubang",
+      "elemen": [
+        {
+          "id": "orang-1",
+          "aset": "orang",
+          "x": 380,
+          "y": 424,
+          "skala": 1.0,
+          "rotasi": 0,
+          "lapisan": 3,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 0,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "orang-lengan",
+              "kecepatan": 1.5,
+              "kekuatan": 8
+            }
+          ],
+          "pindah": [
+            {
+              "frame": 0,
+              "x": 380,
+              "y": 424
+            },
+            {
+              "frame": 43,
+              "x": 380,
+              "y": 424
+            },
+            {
+              "frame": 82,
+              "x": 540,
+              "y": 760
+            }
+          ],
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "TEMBUS BUMI?",
+          "mulaiFrame": 6,
+          "durasiFrame": 75,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-2",
+      "bagianNaskah": "ajakan",
+      "mulaiFrame": 87,
+      "durasiFrame": 111,
+      "voiceover": "Yang mau ikut lompat, follow dan like dulu. Oke, lanjut.",
+      "latar": "latar-lubang",
+      "elemen": [
+        {
+          "id": "orang-2",
+          "aset": "orang",
+          "x": 300,
+          "y": 430,
+          "skala": 1.0,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 0,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "orang-lengan",
+              "kecepatan": 1.2,
+              "kekuatan": 10
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "jempol-1",
+          "aset": "jempol",
+          "x": 760,
+          "y": 470,
+          "skala": 1.4,
+          "rotasi": 0,
+          "lapisan": 3,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 6,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "denyut",
+              "bagian": null,
+              "kecepatan": 1.2,
+              "kekuatan": 5
+            },
+            {
+              "animasi": "bersinar",
+              "bagian": "jempol-kilau",
+              "kecepatan": 1.5,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": {
+            "animasi": "hilang",
+            "frame": 100,
+            "durasi": 10
+          }
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "FOLLOW + LIKE",
+          "mulaiFrame": 4,
+          "durasiFrame": 99,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "potong",
+        "durasiFrame": 0
+      }
+    },
+    {
+      "id": "adegan-3",
+      "bagianNaskah": "bukti",
+      "mulaiFrame": 198,
+      "durasiFrame": 152,
+      "voiceover": "Bumi itu lebarnya sekitar dua belas ribu tujuh ratus kilometer. Mari kita bedah dari dalam.",
+      "latar": "latar-ruang",
+      "elemen": [
+        {
+          "id": "bumi-1",
+          "aset": "bumi",
+          "x": 540,
+          "y": 980,
+          "skala": 1.9,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "zoom-in",
+            "frame": 0,
+            "durasi": 16
+          },
+          "gerak": [
+            {
+              "animasi": "bersinar",
+              "bagian": "bumi-inti",
+              "kecepatan": 1.0,
+              "kekuatan": 1
+            },
+            {
+              "animasi": "melayang",
+              "bagian": "bumi-arus",
+              "kecepatan": 0.6,
+              "kekuatan": 8
+            },
+            {
+              "animasi": "bersinar",
+              "bagian": "bumi-lubang",
+              "kecepatan": 1.2,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "12.700 KM",
+          "mulaiFrame": 5,
+          "durasiFrame": 78,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        },
+        {
+          "teks": "BEDAH BUMI",
+          "mulaiFrame": 85,
+          "durasiFrame": 62,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-4",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 350,
+      "durasiFrame": 204,
+      "voiceover": "Pertama, kerak. Ini kulit tipis tempat kita hidup. Lubang terdalam buatan manusia cuma dua belas kilometer.",
+      "latar": "latar-lubang",
+      "elemen": [
+        {
+          "id": "orang-3",
+          "aset": "orang",
+          "x": 540,
+          "y": 560,
+          "skala": 0.8,
+          "rotasi": 0,
+          "lapisan": 3,
+          "cermin": false,
+          "masuk": null,
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "orang-lengan",
+              "kecepatan": 2.5,
+              "kekuatan": 12
+            },
+            {
+              "animasi": "goyang",
+              "bagian": "orang-kaki",
+              "kecepatan": 2.5,
+              "kekuatan": 8
+            }
+          ],
+          "pindah": [
+            {
+              "frame": 0,
+              "x": 540,
+              "y": 560
+            },
+            {
+              "frame": 193,
+              "x": 540,
+              "y": 800
+            }
+          ],
+          "keluar": null
+        },
+        {
+          "id": "panah-1",
+          "aset": "panah",
+          "x": 800,
+          "y": 720,
+          "skala": 0.5,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 9,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "melayang",
+              "bagian": "panah-gerak",
+              "kecepatan": 1.5,
+              "kekuatan": 10
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "KERAK",
+          "mulaiFrame": 7,
+          "durasiFrame": 190,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        },
+        {
+          "teks": "REKOR BOR: 12 KM",
+          "mulaiFrame": 102,
+          "durasiFrame": 95,
+          "posisi": {
+            "x": 540,
+            "y": 1460
+          },
+          "gaya": "label",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-5",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 554,
+      "durasiFrame": 219,
+      "voiceover": "Lalu mantel, batuan panas yang pelan-pelan mengalir. Selama kamu masih turun, gravitasi terus menambah kecepatanmu.",
+      "latar": "latar-lubang",
+      "elemen": [
+        {
+          "id": "orang-4",
+          "aset": "orang",
+          "x": 540,
+          "y": 880,
+          "skala": 0.8,
+          "rotasi": 0,
+          "lapisan": 3,
+          "cermin": false,
+          "masuk": null,
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "orang-lengan",
+              "kecepatan": 3,
+              "kekuatan": 12
+            },
+            {
+              "animasi": "goyang",
+              "bagian": "orang-kaki",
+              "kecepatan": 3,
+              "kekuatan": 8
+            }
+          ],
+          "pindah": [
+            {
+              "frame": 0,
+              "x": 540,
+              "y": 880
+            },
+            {
+              "frame": 208,
+              "x": 540,
+              "y": 1110
+            }
+          ],
+          "keluar": null
+        },
+        {
+          "id": "panah-2",
+          "aset": "panah",
+          "x": 800,
+          "y": 1000,
+          "skala": 0.8,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 10,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "melayang",
+              "bagian": "panah-gerak",
+              "kecepatan": 2,
+              "kekuatan": 14
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "MANTEL",
+          "mulaiFrame": 8,
+          "durasiFrame": 203,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        },
+        {
+          "teks": "MAKIN NGEBUT",
+          "mulaiFrame": 110,
+          "durasiFrame": 101,
+          "posisi": {
+            "x": 540,
+            "y": 1460
+          },
+          "gaya": "label",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-6",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 773,
+      "durasiFrame": 194,
+      "voiceover": "Inti luar isinya logam cair, suhunya ribuan derajat. Anggap saja lubangmu ajaib dan tahan panas.",
+      "latar": "latar-lubang",
+      "elemen": [
+        {
+          "id": "orang-5",
+          "aset": "orang",
+          "x": 540,
+          "y": 1170,
+          "skala": 0.8,
+          "rotasi": 0,
+          "lapisan": 3,
+          "cermin": false,
+          "masuk": null,
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "orang-lengan",
+              "kecepatan": 3.5,
+              "kekuatan": 12
+            },
+            {
+              "animasi": "goyang",
+              "bagian": "orang-kaki",
+              "kecepatan": 3.5,
+              "kekuatan": 8
+            }
+          ],
+          "pindah": [
+            {
+              "frame": 0,
+              "x": 540,
+              "y": 1170
+            },
+            {
+              "frame": 184,
+              "x": 540,
+              "y": 1330
+            }
+          ],
+          "keluar": null
+        },
+        {
+          "id": "panah-3",
+          "aset": "panah",
+          "x": 800,
+          "y": 1260,
+          "skala": 1.0,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 9,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "melayang",
+              "bagian": "panah-gerak",
+              "kecepatan": 2.5,
+              "kekuatan": 16
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "INTI LUAR",
+          "mulaiFrame": 7,
+          "durasiFrame": 180,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        },
+        {
+          "teks": "RIBUAN DERAJAT",
+          "mulaiFrame": 97,
+          "durasiFrame": 90,
+          "posisi": {
+            "x": 540,
+            "y": 1460
+          },
+          "gaya": "label",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-7",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 967,
+      "durasiFrame": 152,
+      "voiceover": "Di pusat Bumi, kecepatanmu paling tinggi, sekitar dua puluh delapan ribu kilometer per jam.",
+      "latar": "latar-lubang",
+      "elemen": [
+        {
+          "id": "orang-6",
+          "aset": "orang",
+          "x": 540,
+          "y": 1370,
+          "skala": 0.8,
+          "rotasi": 0,
+          "lapisan": 3,
+          "cermin": false,
+          "masuk": null,
+          "gerak": [
+            {
+              "animasi": "getar",
+              "bagian": "orang-lengan",
+              "kecepatan": 4,
+              "kekuatan": 10
+            },
+            {
+              "animasi": "getar",
+              "bagian": "orang-kaki",
+              "kecepatan": 4,
+              "kekuatan": 8
+            }
+          ],
+          "pindah": [
+            {
+              "frame": 0,
+              "x": 540,
+              "y": 1370
+            },
+            {
+              "frame": 144,
+              "x": 540,
+              "y": 1490
+            }
+          ],
+          "keluar": null
+        },
+        {
+          "id": "meter-1",
+          "aset": "meter",
+          "x": 830,
+          "y": 1220,
+          "skala": 1.1,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 6,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "getar",
+              "bagian": "meter-jarum",
+              "kecepatan": 1.2,
+              "kekuatan": 5
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "PUSAT BUMI",
+          "mulaiFrame": 6,
+          "durasiFrame": 140,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        },
+        {
+          "teks": "28.000 KM/JAM",
+          "mulaiFrame": 76,
+          "durasiFrame": 70,
+          "posisi": {
+            "x": 540,
+            "y": 1060
+          },
+          "gaya": "label",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-8",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 1119,
+      "durasiFrame": 179,
+      "voiceover": "Anehnya, di titik itu kamu melayang. Tarikan gravitasi dari segala arah saling meniadakan.",
+      "latar": "latar-ruang",
+      "elemen": [
+        {
+          "id": "bumi-8",
+          "aset": "bumi",
+          "x": 540,
+          "y": 960,
+          "skala": 1.9,
+          "rotasi": 0,
+          "lapisan": 1,
+          "cermin": false,
+          "masuk": {
+            "animasi": "muncul",
+            "frame": 0,
+            "durasi": 8
+          },
+          "gerak": [
+            {
+              "animasi": "bersinar",
+              "bagian": "bumi-inti",
+              "kecepatan": 1.0,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "orang-7",
+          "aset": "orang",
+          "x": 540,
+          "y": 960,
+          "skala": 0.42,
+          "rotasi": 14,
+          "lapisan": 4,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 5,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "melayang",
+              "bagian": null,
+              "kecepatan": 0.8,
+              "kekuatan": 10
+            },
+            {
+              "animasi": "goyang",
+              "bagian": "orang-lengan",
+              "kecepatan": 0.8,
+              "kekuatan": 10
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "pa-atas",
+          "aset": "panah",
+          "x": 540,
+          "y": 830,
+          "skala": 0.3,
+          "rotasi": 0,
+          "lapisan": 3,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 9,
+            "durasi": 8
+          },
+          "gerak": [
+            {
+              "animasi": "denyut",
+              "bagian": null,
+              "kecepatan": 2,
+              "kekuatan": 4
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "pa-bawah",
+          "aset": "panah",
+          "x": 540,
+          "y": 1090,
+          "skala": 0.3,
+          "rotasi": 180,
+          "lapisan": 3,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 9,
+            "durasi": 8
+          },
+          "gerak": [
+            {
+              "animasi": "denyut",
+              "bagian": null,
+              "kecepatan": 2,
+              "kekuatan": 4
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "pa-kiri",
+          "aset": "panah",
+          "x": 410,
+          "y": 960,
+          "skala": 0.3,
+          "rotasi": -90,
+          "lapisan": 3,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 9,
+            "durasi": 8
+          },
+          "gerak": [
+            {
+              "animasi": "denyut",
+              "bagian": null,
+              "kecepatan": 2,
+              "kekuatan": 4
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "pa-kanan",
+          "aset": "panah",
+          "x": 670,
+          "y": 960,
+          "skala": 0.3,
+          "rotasi": 90,
+          "lapisan": 3,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 9,
+            "durasi": 8
+          },
+          "gerak": [
+            {
+              "animasi": "denyut",
+              "bagian": null,
+              "kecepatan": 2,
+              "kekuatan": 4
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "MELAYANG",
+          "mulaiFrame": 7,
+          "durasiFrame": 165,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        },
+        {
+          "teks": "TARIKAN SALING BATAL",
+          "mulaiFrame": 79,
+          "durasiFrame": 93,
+          "posisi": {
+            "x": 540,
+            "y": 1470
+          },
+          "gaya": "label",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-9",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 1298,
+      "durasiFrame": 164,
+      "voiceover": "Setelah lewat pusat, gravitasi menarik ke belakang. Kamu mulai melambat, pelan-pelan.",
+      "latar": "latar-ruang",
+      "elemen": [
+        {
+          "id": "bumi-9",
+          "aset": "bumi",
+          "x": 540,
+          "y": 960,
+          "skala": 1.9,
+          "rotasi": 0,
+          "lapisan": 1,
+          "cermin": false,
+          "masuk": null,
+          "gerak": [
+            {
+              "animasi": "bersinar",
+              "bagian": "bumi-inti",
+              "kecepatan": 1.0,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "orang-8",
+          "aset": "orang",
+          "x": 540,
+          "y": 960,
+          "skala": 0.42,
+          "rotasi": 0,
+          "lapisan": 4,
+          "cermin": false,
+          "masuk": null,
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "orang-lengan",
+              "kecepatan": 1.0,
+              "kekuatan": 8
+            }
+          ],
+          "pindah": [
+            {
+              "frame": 0,
+              "x": 540,
+              "y": 960
+            },
+            {
+              "frame": 155,
+              "x": 540,
+              "y": 1230
+            }
+          ],
+          "keluar": null
+        },
+        {
+          "id": "pa-balik",
+          "aset": "panah",
+          "x": 540,
+          "y": 1320,
+          "skala": 0.45,
+          "rotasi": 180,
+          "lapisan": 3,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 13,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "melayang",
+              "bagian": "panah-gerak",
+              "kecepatan": 1.2,
+              "kekuatan": 8
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "MULAI MELAMBAT",
+          "mulaiFrame": 8,
+          "durasiFrame": 148,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        },
+        {
+          "teks": "GRAVITASI NARIK BALIK",
+          "mulaiFrame": 82,
+          "durasiFrame": 74,
+          "posisi": {
+            "x": 540,
+            "y": 1470
+          },
+          "gaya": "label",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-10",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 1462,
+      "durasiFrame": 189,
+      "voiceover": "Sekitar empat puluh dua menit kemudian, kamu sampai di sisi lain, dan berhenti tepat di bibir lubang.",
+      "latar": "latar-ruang",
+      "elemen": [
+        {
+          "id": "bumi-10",
+          "aset": "bumi",
+          "x": 540,
+          "y": 960,
+          "skala": 1.9,
+          "rotasi": 0,
+          "lapisan": 1,
+          "cermin": false,
+          "masuk": null,
+          "gerak": [
+            {
+              "animasi": "bersinar",
+              "bagian": "bumi-inti",
+              "kecepatan": 1.0,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "orang-9",
+          "aset": "orang",
+          "x": 540,
+          "y": 1230,
+          "skala": 0.42,
+          "rotasi": 0,
+          "lapisan": 4,
+          "cermin": false,
+          "masuk": null,
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "orang-lengan",
+              "kecepatan": 0.8,
+              "kekuatan": 6
+            }
+          ],
+          "pindah": [
+            {
+              "frame": 0,
+              "x": 540,
+              "y": 1230
+            },
+            {
+              "frame": 131,
+              "x": 540,
+              "y": 1385
+            },
+            {
+              "frame": 179,
+              "x": 540,
+              "y": 1385
+            }
+          ],
+          "keluar": null
+        },
+        {
+          "id": "jam-1",
+          "aset": "jam",
+          "x": 830,
+          "y": 640,
+          "skala": 0.9,
+          "rotasi": 0,
+          "lapisan": 3,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 6,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "putar",
+              "bagian": "jam-jarum",
+              "kecepatan": 0.35,
+              "kekuatan": 0
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "42 MENIT",
+          "mulaiFrame": 6,
+          "durasiFrame": 177,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        },
+        {
+          "teks": "BERHENTI DI BIBIR LUBANG",
+          "mulaiFrame": 94,
+          "durasiFrame": 89,
+          "posisi": {
+            "x": 540,
+            "y": 1470
+          },
+          "gaya": "label",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-11",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 1651,
+      "durasiFrame": 179,
+      "voiceover": "Tapi di dunia nyata, udara bikin kamu melambat, dan putaran Bumi bikin kamu menabrak dinding.",
+      "latar": "latar-ruang",
+      "elemen": [
+        {
+          "id": "bumi-11",
+          "aset": "bumi",
+          "x": 540,
+          "y": 1000,
+          "skala": 1.7,
+          "rotasi": 0,
+          "lapisan": 1,
+          "cermin": false,
+          "masuk": null,
+          "gerak": [
+            {
+              "animasi": "bersinar",
+              "bagian": "bumi-inti",
+              "kecepatan": 1.0,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "putaran-1",
+          "aset": "putaran",
+          "x": 540,
+          "y": 1000,
+          "skala": 1.9,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "muncul",
+            "frame": 0,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "putar",
+              "bagian": "putaran-panah",
+              "kecepatan": 0.2,
+              "kekuatan": 0
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "orang-10",
+          "aset": "orang",
+          "x": 600,
+          "y": 1220,
+          "skala": 0.42,
+          "rotasi": 28,
+          "lapisan": 4,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 6,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "getar",
+              "bagian": null,
+              "kecepatan": 1,
+              "kekuatan": 8
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "DUNIA NYATA",
+          "mulaiFrame": 6,
+          "durasiFrame": 167,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        },
+        {
+          "teks": "UDARA + PUTARAN BUMI",
+          "mulaiFrame": 80,
+          "durasiFrame": 93,
+          "posisi": {
+            "x": 540,
+            "y": 1470
+          },
+          "gaya": "label",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-12",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 1830,
+      "durasiFrame": 148,
+      "voiceover": "Kalau tanpa udara, kamu bakal bolak-balik terus, kayak ayunan raksasa.",
+      "latar": "latar-ruang",
+      "elemen": [
+        {
+          "id": "bumi-12",
+          "aset": "bumi",
+          "x": 540,
+          "y": 960,
+          "skala": 1.9,
+          "rotasi": 0,
+          "lapisan": 1,
+          "cermin": false,
+          "masuk": null,
+          "gerak": [
+            {
+              "animasi": "bersinar",
+              "bagian": "bumi-inti",
+              "kecepatan": 1.0,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "orang-11",
+          "aset": "orang",
+          "x": 540,
+          "y": 1385,
+          "skala": 0.42,
+          "rotasi": 0,
+          "lapisan": 4,
+          "cermin": false,
+          "masuk": null,
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "orang-lengan",
+              "kecepatan": 1.0,
+              "kekuatan": 8
+            }
+          ],
+          "pindah": [
+            {
+              "frame": 0,
+              "x": 540,
+              "y": 1385
+            },
+            {
+              "frame": 37,
+              "x": 540,
+              "y": 540
+            },
+            {
+              "frame": 74,
+              "x": 540,
+              "y": 1385
+            },
+            {
+              "frame": 111,
+              "x": 540,
+              "y": 540
+            },
+            {
+              "frame": 143,
+              "x": 540,
+              "y": 1385
+            }
+          ],
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "BOLAK-BALIK TERUS",
+          "mulaiFrame": 8,
+          "durasiFrame": 132,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        },
+        {
+          "teks": "KAYAK AYUNAN RAKSASA",
+          "mulaiFrame": 74,
+          "durasiFrame": 66,
+          "posisi": {
+            "x": 540,
+            "y": 1470
+          },
+          "gaya": "label",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-13",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 1978,
+      "durasiFrame": 170,
+      "voiceover": "Jadi lubang tembus Bumi itu cuma ada di imajinasi. Tapi fisikanya nyata banget.",
+      "latar": "latar-ruang",
+      "elemen": [
+        {
+          "id": "bumi-13",
+          "aset": "bumi",
+          "x": 540,
+          "y": 1000,
+          "skala": 1.8,
+          "rotasi": 0,
+          "lapisan": 1,
+          "cermin": false,
+          "masuk": {
+            "animasi": "zoom-in",
+            "frame": 0,
+            "durasi": 14
+          },
+          "gerak": [
+            {
+              "animasi": "bersinar",
+              "bagian": "bumi-inti",
+              "kecepatan": 1.2,
+              "kekuatan": 1
+            },
+            {
+              "animasi": "melayang",
+              "bagian": "bumi-arus",
+              "kecepatan": 0.6,
+              "kekuatan": 8
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "FISIKANYA NYATA",
+          "mulaiFrame": 7,
+          "durasiFrame": 156,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-14",
+      "bagianNaskah": "cta",
+      "mulaiFrame": 2148,
+      "durasiFrame": 116,
+      "voiceover": "Komen KURANG ANEH kalau mau bahas lubang di planet lain.",
+      "latar": "latar-lubang",
+      "elemen": [
+        {
+          "id": "komentar-1",
+          "aset": "komentar",
+          "x": 540,
+          "y": 900,
+          "skala": 1.7,
+          "rotasi": 0,
+          "lapisan": 3,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 0,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "denyut",
+              "bagian": "komentar-titik",
+              "kecepatan": 1.4,
+              "kekuatan": 5
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "orang-12",
+          "aset": "orang",
+          "x": 300,
+          "y": 1280,
+          "skala": 1.1,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 8,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "orang-lengan",
+              "kecepatan": 1.2,
+              "kekuatan": 10
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "KOMEN KURANG ANEH",
+          "mulaiFrame": 4,
+          "durasiFrame": 108,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "potong",
+        "durasiFrame": 0
+      }
+    }
+  ],
+  "subtitle": [
+    {
+      "teks": "Lompat ke lubang tembus",
+      "mulaiFrame": 0,
+      "selesaiFrame": 34,
+      "kataKunci": [
+        "lubang"
+      ]
+    },
+    {
+      "teks": "Bumi, gimana jadinya?",
+      "mulaiFrame": 34,
+      "selesaiFrame": 87,
+      "kataKunci": [
+        "jadinya"
+      ]
+    },
+    {
+      "teks": "Yang mau ikut lompat,",
+      "mulaiFrame": 87,
+      "selesaiFrame": 121,
+      "kataKunci": [
+        "lompat"
+      ]
+    },
+    {
+      "teks": "follow dan like dulu.",
+      "mulaiFrame": 121,
+      "selesaiFrame": 163,
+      "kataKunci": [
+        "follow"
+      ]
+    },
+    {
+      "teks": "Oke, lanjut.",
+      "mulaiFrame": 163,
+      "selesaiFrame": 198,
+      "kataKunci": [
+        "lanjut"
+      ]
+    },
+    {
+      "teks": "Bumi itu lebarnya sekitar",
+      "mulaiFrame": 198,
+      "selesaiFrame": 241,
+      "kataKunci": [
+        "lebarnya"
+      ]
+    },
+    {
+      "teks": "dua belas ribu tujuh",
+      "mulaiFrame": 241,
+      "selesaiFrame": 270,
+      "kataKunci": [
+        "belas"
+      ]
+    },
+    {
+      "teks": "ratus kilometer.",
+      "mulaiFrame": 270,
+      "selesaiFrame": 306,
+      "kataKunci": [
+        "kilometer"
+      ]
+    },
+    {
+      "teks": "Mari kita bedah dari dalam.",
+      "mulaiFrame": 306,
+      "selesaiFrame": 350,
+      "kataKunci": [
+        "bedah"
+      ]
+    },
+    {
+      "teks": "Pertama, kerak.",
+      "mulaiFrame": 350,
+      "selesaiFrame": 393,
+      "kataKunci": [
+        "kerak"
+      ]
+    },
+    {
+      "teks": "Ini kulit tipis tempat",
+      "mulaiFrame": 393,
+      "selesaiFrame": 428,
+      "kataKunci": [
+        "tempat"
+      ]
+    },
+    {
+      "teks": "kita hidup.",
+      "mulaiFrame": 428,
+      "selesaiFrame": 449,
+      "kataKunci": [
+        "hidup"
+      ]
+    },
+    {
+      "teks": "Lubang terdalam buatan manusia",
+      "mulaiFrame": 449,
+      "selesaiFrame": 503,
+      "kataKunci": [
+        "terdalam"
+      ]
+    },
+    {
+      "teks": "cuma dua belas kilometer.",
+      "mulaiFrame": 503,
+      "selesaiFrame": 554,
+      "kataKunci": [
+        "kilometer"
+      ]
+    },
+    {
+      "teks": "Lalu mantel,",
+      "mulaiFrame": 554,
+      "selesaiFrame": 586,
+      "kataKunci": [
+        "mantel"
+      ]
+    },
+    {
+      "teks": "batuan panas yang pelan-pelan",
+      "mulaiFrame": 586,
+      "selesaiFrame": 635,
+      "kataKunci": [
+        "pelan-pelan"
+      ]
+    },
+    {
+      "teks": "mengalir. Selama kamu masih",
+      "mulaiFrame": 635,
+      "selesaiFrame": 688,
+      "kataKunci": [
+        "mengalir"
+      ]
+    },
+    {
+      "teks": "turun, gravitasi terus",
+      "mulaiFrame": 688,
+      "selesaiFrame": 728,
+      "kataKunci": [
+        "gravitasi"
+      ]
+    },
+    {
+      "teks": "menambah kecepatanmu.",
+      "mulaiFrame": 728,
+      "selesaiFrame": 773,
+      "kataKunci": [
+        "kecepatanmu"
+      ]
+    },
+    {
+      "teks": "Inti luar isinya logam",
+      "mulaiFrame": 773,
+      "selesaiFrame": 816,
+      "kataKunci": [
+        "isinya"
+      ]
+    },
+    {
+      "teks": "cair, suhunya ribuan derajat.",
+      "mulaiFrame": 816,
+      "selesaiFrame": 879,
+      "kataKunci": [
+        "ribuan"
+      ]
+    },
+    {
+      "teks": "Anggap saja lubangmu ajaib",
+      "mulaiFrame": 879,
+      "selesaiFrame": 930,
+      "kataKunci": [
+        "lubangmu"
+      ]
+    },
+    {
+      "teks": "dan tahan panas.",
+      "mulaiFrame": 930,
+      "selesaiFrame": 967,
+      "kataKunci": [
+        "tahan"
+      ]
+    },
+    {
+      "teks": "Di pusat Bumi,",
+      "mulaiFrame": 967,
+      "selesaiFrame": 994,
+      "kataKunci": [
+        "pusat"
+      ]
+    },
+    {
+      "teks": "kecepatanmu paling tinggi,",
+      "mulaiFrame": 994,
+      "selesaiFrame": 1038,
+      "kataKunci": [
+        "kecepatanmu"
+      ]
+    },
+    {
+      "teks": "sekitar dua puluh delapan",
+      "mulaiFrame": 1038,
+      "selesaiFrame": 1072,
+      "kataKunci": [
+        "sekitar"
+      ]
+    },
+    {
+      "teks": "ribu kilometer per jam.",
+      "mulaiFrame": 1072,
+      "selesaiFrame": 1119,
+      "kataKunci": [
+        "kilometer"
+      ]
+    },
+    {
+      "teks": "Anehnya, di titik itu",
+      "mulaiFrame": 1119,
+      "selesaiFrame": 1164,
+      "kataKunci": [
+        "Anehnya"
+      ]
+    },
+    {
+      "teks": "kamu melayang.",
+      "mulaiFrame": 1164,
+      "selesaiFrame": 1199,
+      "kataKunci": [
+        "melayang"
+      ]
+    },
+    {
+      "teks": "Tarikan gravitasi dari segala",
+      "mulaiFrame": 1199,
+      "selesaiFrame": 1248,
+      "kataKunci": [
+        "gravitasi"
+      ]
+    },
+    {
+      "teks": "arah saling meniadakan.",
+      "mulaiFrame": 1248,
+      "selesaiFrame": 1298,
+      "kataKunci": [
+        "meniadakan"
+      ]
+    },
+    {
+      "teks": "Setelah lewat pusat,",
+      "mulaiFrame": 1298,
+      "selesaiFrame": 1335,
+      "kataKunci": [
+        "Setelah"
+      ]
+    },
+    {
+      "teks": "gravitasi menarik ke belakang.",
+      "mulaiFrame": 1335,
+      "selesaiFrame": 1389,
+      "kataKunci": [
+        "gravitasi"
+      ]
+    },
+    {
+      "teks": "Kamu mulai",
+      "mulaiFrame": 1389,
+      "selesaiFrame": 1414,
+      "kataKunci": [
+        "mulai"
+      ]
+    },
+    {
+      "teks": "melambat, pelan-pelan.",
+      "mulaiFrame": 1414,
+      "selesaiFrame": 1462,
+      "kataKunci": [
+        "melambat"
+      ]
+    },
+    {
+      "teks": "Sekitar empat puluh dua",
+      "mulaiFrame": 1462,
+      "selesaiFrame": 1501,
+      "kataKunci": [
+        "Sekitar"
+      ]
+    },
+    {
+      "teks": "menit kemudian,",
+      "mulaiFrame": 1501,
+      "selesaiFrame": 1530,
+      "kataKunci": [
+        "menit"
+      ]
+    },
+    {
+      "teks": "kamu sampai di sisi",
+      "mulaiFrame": 1530,
+      "selesaiFrame": 1566,
+      "kataKunci": [
+        "sampai"
+      ]
+    },
+    {
+      "teks": "lain, dan berhenti tepat",
+      "mulaiFrame": 1566,
+      "selesaiFrame": 1619,
+      "kataKunci": [
+        "berhenti"
+      ]
+    },
+    {
+      "teks": "di bibir lubang.",
+      "mulaiFrame": 1619,
+      "selesaiFrame": 1651,
+      "kataKunci": [
+        "lubang"
+      ]
+    },
+    {
+      "teks": "Tapi di dunia nyata,",
+      "mulaiFrame": 1651,
+      "selesaiFrame": 1695,
+      "kataKunci": [
+        "dunia"
+      ]
+    },
+    {
+      "teks": "udara bikin kamu melambat,",
+      "mulaiFrame": 1695,
+      "selesaiFrame": 1748,
+      "kataKunci": [
+        "melambat"
+      ]
+    },
+    {
+      "teks": "dan putaran Bumi bikin",
+      "mulaiFrame": 1748,
+      "selesaiFrame": 1787,
+      "kataKunci": [
+        "putaran"
+      ]
+    },
+    {
+      "teks": "kamu menabrak dinding.",
+      "mulaiFrame": 1787,
+      "selesaiFrame": 1830,
+      "kataKunci": [
+        "dinding"
+      ]
+    },
+    {
+      "teks": "Kalau tanpa udara,",
+      "mulaiFrame": 1830,
+      "selesaiFrame": 1873,
+      "kataKunci": [
+        "Kalau"
+      ]
+    },
+    {
+      "teks": "kamu bakal bolak-balik terus,",
+      "mulaiFrame": 1873,
+      "selesaiFrame": 1923,
+      "kataKunci": [
+        "bolak-balik"
+      ]
+    },
+    {
+      "teks": "kayak ayunan raksasa.",
+      "mulaiFrame": 1923,
+      "selesaiFrame": 1971,
+      "kataKunci": [
+        "raksasa"
+      ]
+    },
+    {
+      "teks": "Jadi lubang tembus Bumi",
+      "mulaiFrame": 1978,
+      "selesaiFrame": 2021,
+      "kataKunci": [
+        "lubang"
+      ]
+    },
+    {
+      "teks": "itu cuma ada di",
+      "mulaiFrame": 2021,
+      "selesaiFrame": 2053,
+      "kataKunci": [
+        "cuma"
+      ]
+    },
+    {
+      "teks": "imajinasi. Tapi fisikanya",
+      "mulaiFrame": 2053,
+      "selesaiFrame": 2115,
+      "kataKunci": [
+        "fisikanya"
+      ]
+    },
+    {
+      "teks": "nyata banget.",
+      "mulaiFrame": 2115,
+      "selesaiFrame": 2148,
+      "kataKunci": [
+        "banget"
+      ]
+    },
+    {
+      "teks": "Komen KURANG ANEH kalau",
+      "mulaiFrame": 2148,
+      "selesaiFrame": 2190,
+      "kataKunci": [
+        "KURANG"
+      ]
+    },
+    {
+      "teks": "mau bahas lubang di",
+      "mulaiFrame": 2190,
+      "selesaiFrame": 2221,
+      "kataKunci": [
+        "lubang"
+      ]
+    },
+    {
+      "teks": "planet lain.",
+      "mulaiFrame": 2221,
+      "selesaiFrame": 2249,
+      "kataKunci": [
+        "planet"
+      ]
+    }
+  ]
+}
