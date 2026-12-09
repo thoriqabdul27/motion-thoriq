@@ -4,6 +4,7 @@ import { Video, type VideoProps } from "./Video";
 import propsLaut from "../props/remotion-props-nimba-laut.json";
 import propsCuku from "../props/remotion-props-cukulangkang.json";
 import propsSemut from "../props/remotion-props-semut-mogok.json";
+import propsSakit from "../props/remotion-props-tanpa-rasa-sakit.json";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -34,6 +35,15 @@ export const RemotionRoot: React.FC = () => {
         width={propsSemut.meta.lebar}
         height={propsSemut.meta.tinggi}
         defaultProps={propsSemut as unknown as VideoProps}
+      />
+      <Composition
+        id="TanpaRasaSakit"
+        component={Video}
+        durationInFrames={propsSakit.meta.durasiFrame}
+        fps={propsSakit.meta.fps}
+        width={propsSakit.meta.lebar}
+        height={propsSakit.meta.tinggi}
+        defaultProps={propsSakit as unknown as VideoProps}
       />
     </>
   );

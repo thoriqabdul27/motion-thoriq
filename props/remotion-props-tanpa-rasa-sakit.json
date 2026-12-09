@@ -1,0 +1,1779 @@
+{
+  "meta": {
+    "judul": "Kalau kamu nggak bisa ngerasain sakit",
+    "folder": "paket-reels-tanpa-rasa-sakit",
+    "akun": "@freaknfact",
+    "bahasa": "id",
+    "gayaVisual": "Penampang × cara kerja",
+    "font": "Anton",
+    "pengisiSuara": "Bang Pateng",
+    "fps": 30,
+    "lebar": 1080,
+    "tinggi": 1920,
+    "durasiDetik": 65.47,
+    "durasiFrame": 1964
+  },
+  "palet": {
+    "latar": "#2a1420",
+    "utama": "#e8a58f",
+    "aksen": "#ffd23f",
+    "merah": "#e63946",
+    "gelap": "#140a10",
+    "terang": "#fff1e6"
+  },
+  "audio": {
+    "voiceover": "paket-reels-tanpa-rasa-sakit/voiceover.mp3",
+    "musik": null,
+    "volumeMusik": 0.15
+  },
+  "aset": [
+    {
+      "id": "anak",
+      "file": "paket-reels-tanpa-rasa-sakit/karakter/anak.svg",
+      "jenis": "karakter",
+      "bagian": [
+        "anak-lengan"
+      ]
+    },
+    {
+      "id": "api",
+      "file": "paket-reels-tanpa-rasa-sakit/karakter/api.svg",
+      "jenis": "properti",
+      "bagian": [
+        "api-lidah",
+        "api-inti"
+      ]
+    },
+    {
+      "id": "jari",
+      "file": "paket-reels-tanpa-rasa-sakit/karakter/jari.svg",
+      "jenis": "properti",
+      "bagian": [
+        "jari-saraf"
+      ]
+    },
+    {
+      "id": "sinyal",
+      "file": "paket-reels-tanpa-rasa-sakit/karakter/sinyal.svg",
+      "jenis": "properti",
+      "bagian": [
+        "sinyal-bolt"
+      ]
+    },
+    {
+      "id": "sumsum",
+      "file": "paket-reels-tanpa-rasa-sakit/karakter/sumsum.svg",
+      "jenis": "properti",
+      "bagian": [
+        "sumsum-saraf"
+      ]
+    },
+    {
+      "id": "otak",
+      "file": "paket-reels-tanpa-rasa-sakit/karakter/otak.svg",
+      "jenis": "properti",
+      "bagian": [
+        "otak-pusat"
+      ]
+    },
+    {
+      "id": "gerbang",
+      "file": "paket-reels-tanpa-rasa-sakit/karakter/gerbang.svg",
+      "jenis": "properti",
+      "bagian": [
+        "gerbang-pintu-kiri",
+        "gerbang-pintu-kanan",
+        "gerbang-ion"
+      ]
+    },
+    {
+      "id": "gerbang-rusak",
+      "file": "paket-reels-tanpa-rasa-sakit/karakter/gerbang-rusak.svg",
+      "jenis": "properti",
+      "bagian": [
+        "gerbang-rusak-retak",
+        "gerbang-rusak-ion"
+      ]
+    },
+    {
+      "id": "mulut",
+      "file": "paket-reels-tanpa-rasa-sakit/karakter/mulut.svg",
+      "jenis": "properti",
+      "bagian": [
+        "mulut-rahang"
+      ]
+    },
+    {
+      "id": "tulang",
+      "file": "paket-reels-tanpa-rasa-sakit/karakter/tulang.svg",
+      "jenis": "properti",
+      "bagian": [
+        "tulang-retak"
+      ]
+    },
+    {
+      "id": "panci",
+      "file": "paket-reels-tanpa-rasa-sakit/karakter/panci.svg",
+      "jenis": "properti",
+      "bagian": [
+        "panci-api",
+        "panci-uap"
+      ]
+    },
+    {
+      "id": "perut",
+      "file": "paket-reels-tanpa-rasa-sakit/karakter/perut.svg",
+      "jenis": "properti",
+      "bagian": [
+        "perut-usus-buntu"
+      ]
+    },
+    {
+      "id": "kaca",
+      "file": "paket-reels-tanpa-rasa-sakit/karakter/kaca.svg",
+      "jenis": "properti",
+      "bagian": [
+        "kaca-lensa"
+      ]
+    },
+    {
+      "id": "lonceng",
+      "file": "paket-reels-tanpa-rasa-sakit/karakter/lonceng.svg",
+      "jenis": "properti",
+      "bagian": [
+        "lonceng-badan",
+        "lonceng-gema"
+      ]
+    },
+    {
+      "id": "jempol",
+      "file": "paket-reels-tanpa-rasa-sakit/karakter/jempol.svg",
+      "jenis": "properti",
+      "bagian": [
+        "jempol-kilau"
+      ]
+    },
+    {
+      "id": "komentar",
+      "file": "paket-reels-tanpa-rasa-sakit/karakter/komentar.svg",
+      "jenis": "properti",
+      "bagian": [
+        "komentar-titik"
+      ]
+    },
+    {
+      "id": "latar-penampang",
+      "file": "paket-reels-tanpa-rasa-sakit/karakter/latar-penampang.svg",
+      "jenis": "latar",
+      "bagian": []
+    },
+    {
+      "id": "latar-saraf",
+      "file": "paket-reels-tanpa-rasa-sakit/karakter/latar-saraf.svg",
+      "jenis": "latar",
+      "bagian": []
+    }
+  ],
+  "adegan": [
+    {
+      "id": "adegan-1",
+      "bagianNaskah": "hook",
+      "mulaiFrame": 0,
+      "durasiFrame": 74,
+      "voiceover": "Gimana kalau kamu nggak bisa ngerasain sakit?",
+      "latar": "latar-penampang",
+      "elemen": [
+        {
+          "id": "anak-utama",
+          "aset": "anak",
+          "x": 540,
+          "y": 1000,
+          "skala": 2.0,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 0,
+            "durasi": 14
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "anak-lengan",
+              "kecepatan": 1.0,
+              "kekuatan": 8
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "api-kecil",
+          "aset": "api",
+          "x": 860,
+          "y": 1280,
+          "skala": 0.9,
+          "rotasi": 0,
+          "lapisan": 3,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 9,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "api-lidah",
+              "kecepatan": 2,
+              "kekuatan": 6
+            },
+            {
+              "animasi": "denyut",
+              "bagian": "api-inti",
+              "kecepatan": 2.5,
+              "kekuatan": 3
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "TANPA RASA SAKIT?",
+          "mulaiFrame": 5,
+          "durasiFrame": 64,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-2",
+      "bagianNaskah": "ajakan",
+      "mulaiFrame": 74,
+      "durasiFrame": 104,
+      "voiceover": "Yang mau kebal sakit, follow dan like dulu. Oke, lanjut.",
+      "latar": "latar-penampang",
+      "elemen": [
+        {
+          "id": "anak-kecil",
+          "aset": "anak",
+          "x": 290,
+          "y": 1150,
+          "skala": 1.4,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 0,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "anak-lengan",
+              "kecepatan": 1.2,
+              "kekuatan": 10
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "jempol-1",
+          "aset": "jempol",
+          "x": 720,
+          "y": 1000,
+          "skala": 1.6,
+          "rotasi": 0,
+          "lapisan": 3,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 5,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "denyut",
+              "bagian": null,
+              "kecepatan": 1.2,
+              "kekuatan": 5
+            },
+            {
+              "animasi": "bersinar",
+              "bagian": "jempol-kilau",
+              "kecepatan": 1.5,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": {
+            "animasi": "hilang",
+            "frame": 94,
+            "durasi": 10
+          }
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "FOLLOW + LIKE",
+          "mulaiFrame": 3,
+          "durasiFrame": 94,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "potong",
+        "durasiFrame": 0
+      }
+    },
+    {
+      "id": "adegan-3",
+      "bagianNaskah": "bukti",
+      "mulaiFrame": 178,
+      "durasiFrame": 188,
+      "voiceover": "Kedengarannya kayak superpower, kan? Padahal ini kelainan langka, dan sakit itu alarm yang nyelametin nyawa.",
+      "latar": "latar-penampang",
+      "elemen": [
+        {
+          "id": "lonceng-1",
+          "aset": "lonceng",
+          "x": 540,
+          "y": 1020,
+          "skala": 2.0,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 0,
+            "durasi": 14
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "lonceng-badan",
+              "kecepatan": 2.2,
+              "kekuatan": 10
+            },
+            {
+              "animasi": "bersinar",
+              "bagian": "lonceng-gema",
+              "kecepatan": 2,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "SUPERPOWER?",
+          "mulaiFrame": 6,
+          "durasiFrame": 87,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        },
+        {
+          "teks": "SAKIT = ALARM",
+          "mulaiFrame": 96,
+          "durasiFrame": 86,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-4",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 366,
+      "durasiFrame": 165,
+      "voiceover": "Begini cara kerjanya. Jari kamu kena api, dan ujung saraf langsung kirim sinyal listrik.",
+      "latar": "latar-penampang",
+      "elemen": [
+        {
+          "id": "jari-1",
+          "aset": "jari",
+          "x": 330,
+          "y": 1180,
+          "skala": 1.5,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "tumbuh",
+            "frame": 0,
+            "durasi": 14
+          },
+          "gerak": [
+            {
+              "animasi": "bersinar",
+              "bagian": "jari-saraf",
+              "kecepatan": 2.0,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "api-1",
+          "aset": "api",
+          "x": 330,
+          "y": 630,
+          "skala": 1.0,
+          "rotasi": 0,
+          "lapisan": 3,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 8,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "api-lidah",
+              "kecepatan": 2.5,
+              "kekuatan": 7
+            },
+            {
+              "animasi": "denyut",
+              "bagian": "api-inti",
+              "kecepatan": 3,
+              "kekuatan": 3
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "sinyal-1",
+          "aset": "sinyal",
+          "x": 700,
+          "y": 1000,
+          "skala": 0.7,
+          "rotasi": 0,
+          "lapisan": 4,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 73,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "denyut",
+              "bagian": "sinyal-bolt",
+              "kecepatan": 3,
+              "kekuatan": 6
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "KENA API",
+          "mulaiFrame": 6,
+          "durasiFrame": 76,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        },
+        {
+          "teks": "SINYAL LISTRIK",
+          "mulaiFrame": 84,
+          "durasiFrame": 75,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-5",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 531,
+      "durasiFrame": 165,
+      "voiceover": "Sinyal itu lari ke sumsum tulang belakang, lalu ke otak. Tangan ditarik sebelum kamu sempat mikir.",
+      "latar": "latar-saraf",
+      "elemen": [
+        {
+          "id": "jari-2",
+          "aset": "jari",
+          "x": 270,
+          "y": 1290,
+          "skala": 1.0,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": null,
+          "gerak": [
+            {
+              "animasi": "bersinar",
+              "bagian": "jari-saraf",
+              "kecepatan": 2.0,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "sumsum-1",
+          "aset": "sumsum",
+          "x": 540,
+          "y": 930,
+          "skala": 1.0,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": null,
+          "gerak": [
+            {
+              "animasi": "bersinar",
+              "bagian": "sumsum-saraf",
+              "kecepatan": 1.2,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "otak-1",
+          "aset": "otak",
+          "x": 540,
+          "y": 490,
+          "skala": 1.0,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": null,
+          "gerak": [
+            {
+              "animasi": "bersinar",
+              "bagian": "otak-pusat",
+              "kecepatan": 1.4,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "sinyal-2",
+          "aset": "sinyal",
+          "x": 270,
+          "y": 1180,
+          "skala": 0.45,
+          "rotasi": 0,
+          "lapisan": 4,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 0,
+            "durasi": 8
+          },
+          "gerak": [
+            {
+              "animasi": "denyut",
+              "bagian": "sinyal-bolt",
+              "kecepatan": 3,
+              "kekuatan": 6
+            }
+          ],
+          "pindah": [
+            {
+              "frame": 19,
+              "x": 270,
+              "y": 1180
+            },
+            {
+              "frame": 57,
+              "x": 300,
+              "y": 1000
+            },
+            {
+              "frame": 94,
+              "x": 540,
+              "y": 930
+            },
+            {
+              "frame": 132,
+              "x": 540,
+              "y": 640
+            }
+          ],
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "REFLEKS",
+          "mulaiFrame": 90,
+          "durasiFrame": 70,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-6",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 696,
+      "durasiFrame": 135,
+      "voiceover": "Tapi sebagian orang lahir dengan gerbang saraf yang rusak, karena mutasi gen.",
+      "latar": "latar-penampang",
+      "elemen": [
+        {
+          "id": "gerbang-ok",
+          "aset": "gerbang",
+          "x": 540,
+          "y": 990,
+          "skala": 2.0,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": null,
+          "gerak": [
+            {
+              "animasi": "melayang",
+              "bagian": "gerbang-ion",
+              "kecepatan": 1.2,
+              "kekuatan": 18
+            },
+            {
+              "animasi": "goyang",
+              "bagian": "gerbang-pintu-kiri",
+              "kecepatan": 0.8,
+              "kekuatan": 6
+            },
+            {
+              "animasi": "goyang",
+              "bagian": "gerbang-pintu-kanan",
+              "kecepatan": 0.8,
+              "kekuatan": 6
+            }
+          ],
+          "pindah": null,
+          "keluar": {
+            "animasi": "hilang",
+            "frame": 60,
+            "durasi": 10
+          }
+        },
+        {
+          "id": "gerbang-bad",
+          "aset": "gerbang-rusak",
+          "x": 540,
+          "y": 990,
+          "skala": 2.0,
+          "rotasi": 0,
+          "lapisan": 3,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 60,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "getar",
+              "bagian": "gerbang-rusak-ion",
+              "kecepatan": 1,
+              "kekuatan": 6
+            },
+            {
+              "animasi": "kedip",
+              "bagian": "gerbang-rusak-retak",
+              "kecepatan": 1,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "GERBANG SARAF",
+          "mulaiFrame": 5,
+          "durasiFrame": 55,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        },
+        {
+          "teks": "RUSAK",
+          "mulaiFrame": 62,
+          "durasiFrame": 68,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-7",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 831,
+      "durasiFrame": 183,
+      "voiceover": "Sinyalnya mati di tengah jalan, jadi otak nggak pernah dikabari. Nggak ada alarm, nggak ada rasa sakit.",
+      "latar": "latar-saraf",
+      "elemen": [
+        {
+          "id": "jari-3",
+          "aset": "jari",
+          "x": 270,
+          "y": 1290,
+          "skala": 1.0,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": null,
+          "gerak": [
+            {
+              "animasi": "bersinar",
+              "bagian": "jari-saraf",
+              "kecepatan": 2.0,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "sumsum-2",
+          "aset": "sumsum",
+          "x": 540,
+          "y": 930,
+          "skala": 1.0,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": null,
+          "gerak": [],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "otak-2",
+          "aset": "otak",
+          "x": 540,
+          "y": 490,
+          "skala": 1.0,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": null,
+          "gerak": [],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "sinyal-3",
+          "aset": "sinyal",
+          "x": 270,
+          "y": 1180,
+          "skala": 0.45,
+          "rotasi": 0,
+          "lapisan": 4,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 0,
+            "durasi": 8
+          },
+          "gerak": [
+            {
+              "animasi": "getar",
+              "bagian": "sinyal-bolt",
+              "kecepatan": 1,
+              "kekuatan": 6
+            }
+          ],
+          "pindah": [
+            {
+              "frame": 18,
+              "x": 270,
+              "y": 1180
+            },
+            {
+              "frame": 82,
+              "x": 300,
+              "y": 1000
+            }
+          ],
+          "keluar": {
+            "animasi": "hilang",
+            "frame": 87,
+            "durasi": 10
+          }
+        },
+        {
+          "id": "blokir",
+          "aset": "gerbang-rusak",
+          "x": 300,
+          "y": 1000,
+          "skala": 0.4,
+          "rotasi": 0,
+          "lapisan": 5,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 82,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "getar",
+              "bagian": "gerbang-rusak-ion",
+              "kecepatan": 1,
+              "kekuatan": 4
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "SINYAL MATI",
+          "mulaiFrame": 5,
+          "durasiFrame": 87,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        },
+        {
+          "teks": "OTAK NGGAK TAHU",
+          "mulaiFrame": 93,
+          "durasiFrame": 85,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-8",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 1014,
+      "durasiFrame": 141,
+      "voiceover": "Anak-anak dengan kondisi ini bisa menggigit lidahnya sampai luka, tanpa sadar.",
+      "latar": "latar-penampang",
+      "elemen": [
+        {
+          "id": "mulut-1",
+          "aset": "mulut",
+          "x": 540,
+          "y": 1000,
+          "skala": 1.9,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 0,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "mulut-rahang",
+              "kecepatan": 1.5,
+              "kekuatan": 4
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "LIDAH TERGIGIT",
+          "mulaiFrame": 6,
+          "durasiFrame": 129,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-9",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 1155,
+      "durasiFrame": 64,
+      "voiceover": "Tulang patah pun bisa nggak ketahuan.",
+      "latar": "latar-penampang",
+      "elemen": [
+        {
+          "id": "tulang-1",
+          "aset": "tulang",
+          "x": 540,
+          "y": 1000,
+          "skala": 2.0,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 0,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "kedip",
+              "bagian": "tulang-retak",
+              "kecepatan": 1.2,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "TULANG PATAH",
+          "mulaiFrame": 5,
+          "durasiFrame": 54,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        },
+        {
+          "teks": "NGGAK TERASA",
+          "mulaiFrame": 22,
+          "durasiFrame": 37,
+          "posisi": {
+            "x": 540,
+            "y": 1480
+          },
+          "gaya": "label",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-10",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 1219,
+      "durasiFrame": 154,
+      "voiceover": "Pegang panci panas pun diam saja. Kulitnya bisa terluka parah, tanpa peringatan.",
+      "latar": "latar-penampang",
+      "elemen": [
+        {
+          "id": "panci-1",
+          "aset": "panci",
+          "x": 600,
+          "y": 1050,
+          "skala": 1.9,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 0,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "melayang",
+              "bagian": "panci-uap",
+              "kecepatan": 1.2,
+              "kekuatan": 14
+            },
+            {
+              "animasi": "denyut",
+              "bagian": "panci-api",
+              "kecepatan": 3,
+              "kekuatan": 5
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "anak-panci",
+          "aset": "anak",
+          "x": 220,
+          "y": 1200,
+          "skala": 1.2,
+          "rotasi": 0,
+          "lapisan": 3,
+          "cermin": false,
+          "masuk": {
+            "animasi": "geser-kiri",
+            "frame": 6,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "anak-lengan",
+              "kecepatan": 0.8,
+              "kekuatan": 6
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "PANCI PANAS",
+          "mulaiFrame": 6,
+          "durasiFrame": 78,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        },
+        {
+          "teks": "DIAM SAJA",
+          "mulaiFrame": 86,
+          "durasiFrame": 62,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-11",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 1373,
+      "durasiFrame": 161,
+      "voiceover": "Radang usus buntu juga nggak terasa. Padahal sakit itu cara tubuh teriak minta tolong.",
+      "latar": "latar-penampang",
+      "elemen": [
+        {
+          "id": "perut-1",
+          "aset": "perut",
+          "x": 540,
+          "y": 1020,
+          "skala": 2.0,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 0,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "bersinar",
+              "bagian": "perut-usus-buntu",
+              "kecepatan": 2.0,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "USUS BUNTU",
+          "mulaiFrame": 6,
+          "durasiFrame": 74,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        },
+        {
+          "teks": "NGGAK TERASA",
+          "mulaiFrame": 82,
+          "durasiFrame": 73,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-12",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 1534,
+      "durasiFrame": 156,
+      "voiceover": "Makanya mereka harus periksa seluruh tubuh tiap hari, kayak teknisi ngecek mesin.",
+      "latar": "latar-penampang",
+      "elemen": [
+        {
+          "id": "anak-cek",
+          "aset": "anak",
+          "x": 380,
+          "y": 1120,
+          "skala": 1.7,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "geser-kiri",
+            "frame": 0,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "anak-lengan",
+              "kecepatan": 1.0,
+              "kekuatan": 8
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "kaca-1",
+          "aset": "kaca",
+          "x": 760,
+          "y": 1000,
+          "skala": 1.4,
+          "rotasi": 0,
+          "lapisan": 3,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 8,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "kaca-lensa",
+              "kecepatan": 1.2,
+              "kekuatan": 6
+            }
+          ],
+          "pindah": [
+            {
+              "frame": 8,
+              "x": 800,
+              "y": 900
+            },
+            {
+              "frame": 78,
+              "x": 640,
+              "y": 1180
+            },
+            {
+              "frame": 148,
+              "x": 800,
+              "y": 1000
+            }
+          ],
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "CEK TIAP HARI",
+          "mulaiFrame": 6,
+          "durasiFrame": 144,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-13",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 1690,
+      "durasiFrame": 170,
+      "voiceover": "Jadi sakit itu bukan musuh. Dia alarm paling jujur yang kamu punya, jadi dengerin dia.",
+      "latar": "latar-penampang",
+      "elemen": [
+        {
+          "id": "lonceng-2",
+          "aset": "lonceng",
+          "x": 540,
+          "y": 1000,
+          "skala": 2.0,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 0,
+            "durasi": 14
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "lonceng-badan",
+              "kecepatan": 1.6,
+              "kekuatan": 8
+            },
+            {
+              "animasi": "bersinar",
+              "bagian": "lonceng-gema",
+              "kecepatan": 1.6,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "ALARM PALING JUJUR",
+          "mulaiFrame": 6,
+          "durasiFrame": 158,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-14",
+      "bagianNaskah": "cta",
+      "mulaiFrame": 1860,
+      "durasiFrame": 104,
+      "voiceover": "Komen KURANG ANEH kalau mau bahas kelainan langka lainnya.",
+      "latar": "latar-penampang",
+      "elemen": [
+        {
+          "id": "komentar-1",
+          "aset": "komentar",
+          "x": 540,
+          "y": 980,
+          "skala": 1.8,
+          "rotasi": 0,
+          "lapisan": 3,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 0,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "denyut",
+              "bagian": "komentar-titik",
+              "kecepatan": 1.4,
+              "kekuatan": 5
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "anak-cta",
+          "aset": "anak",
+          "x": 300,
+          "y": 1380,
+          "skala": 1.4,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 7,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "anak-lengan",
+              "kecepatan": 1.2,
+              "kekuatan": 10
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "KOMEN KURANG ANEH",
+          "mulaiFrame": 4,
+          "durasiFrame": 96,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "potong",
+        "durasiFrame": 0
+      }
+    }
+  ],
+  "subtitle": [
+    {
+      "teks": "Gimana kalau kamu nggak",
+      "mulaiFrame": 0,
+      "selesaiFrame": 32,
+      "kataKunci": [
+        "Gimana"
+      ]
+    },
+    {
+      "teks": "bisa ngerasain sakit?",
+      "mulaiFrame": 32,
+      "selesaiFrame": 74,
+      "kataKunci": [
+        "sakit"
+      ]
+    },
+    {
+      "teks": "Yang mau kebal sakit,",
+      "mulaiFrame": 74,
+      "selesaiFrame": 107,
+      "kataKunci": [
+        "kebal"
+      ]
+    },
+    {
+      "teks": "follow dan like dulu.",
+      "mulaiFrame": 107,
+      "selesaiFrame": 145,
+      "kataKunci": [
+        "follow"
+      ]
+    },
+    {
+      "teks": "Oke, lanjut.",
+      "mulaiFrame": 145,
+      "selesaiFrame": 178,
+      "kataKunci": [
+        "lanjut"
+      ]
+    },
+    {
+      "teks": "Kedengarannya kayak superpower,",
+      "mulaiFrame": 178,
+      "selesaiFrame": 224,
+      "kataKunci": [
+        "Kedengarannya"
+      ]
+    },
+    {
+      "teks": "kan? Padahal ini kelainan",
+      "mulaiFrame": 224,
+      "selesaiFrame": 265,
+      "kataKunci": [
+        "kelainan"
+      ]
+    },
+    {
+      "teks": "langka, dan sakit itu",
+      "mulaiFrame": 265,
+      "selesaiFrame": 312,
+      "kataKunci": [
+        "langka"
+      ]
+    },
+    {
+      "teks": "alarm yang nyelametin nyawa.",
+      "mulaiFrame": 312,
+      "selesaiFrame": 366,
+      "kataKunci": [
+        "alarm"
+      ]
+    },
+    {
+      "teks": "Begini cara kerjanya.",
+      "mulaiFrame": 366,
+      "selesaiFrame": 404,
+      "kataKunci": [
+        "kerjanya"
+      ]
+    },
+    {
+      "teks": "Jari kamu kena api,",
+      "mulaiFrame": 410,
+      "selesaiFrame": 454,
+      "kataKunci": [
+        "Jari"
+      ]
+    },
+    {
+      "teks": "dan ujung saraf langsung",
+      "mulaiFrame": 454,
+      "selesaiFrame": 493,
+      "kataKunci": [
+        "langsung"
+      ]
+    },
+    {
+      "teks": "kirim sinyal listrik.",
+      "mulaiFrame": 493,
+      "selesaiFrame": 531,
+      "kataKunci": [
+        "sinyal"
+      ]
+    },
+    {
+      "teks": "Sinyal itu lari ke",
+      "mulaiFrame": 531,
+      "selesaiFrame": 561,
+      "kataKunci": [
+        "Sinyal"
+      ]
+    },
+    {
+      "teks": "sumsum tulang belakang,",
+      "mulaiFrame": 561,
+      "selesaiFrame": 596,
+      "kataKunci": [
+        "belakang"
+      ]
+    },
+    {
+      "teks": "lalu ke otak.",
+      "mulaiFrame": 596,
+      "selesaiFrame": 626,
+      "kataKunci": [
+        "otak"
+      ]
+    },
+    {
+      "teks": "Tangan ditarik sebelum kamu",
+      "mulaiFrame": 626,
+      "selesaiFrame": 668,
+      "kataKunci": [
+        "ditarik"
+      ]
+    },
+    {
+      "teks": "sempat mikir.",
+      "mulaiFrame": 668,
+      "selesaiFrame": 696,
+      "kataKunci": [
+        "sempat"
+      ]
+    },
+    {
+      "teks": "Tapi sebagian orang lahir",
+      "mulaiFrame": 696,
+      "selesaiFrame": 745,
+      "kataKunci": [
+        "sebagian"
+      ]
+    },
+    {
+      "teks": "dengan gerbang saraf yang",
+      "mulaiFrame": 745,
+      "selesaiFrame": 777,
+      "kataKunci": [
+        "gerbang"
+      ]
+    },
+    {
+      "teks": "rusak, karena mutasi gen.",
+      "mulaiFrame": 777,
+      "selesaiFrame": 831,
+      "kataKunci": [
+        "rusak"
+      ]
+    },
+    {
+      "teks": "Sinyalnya mati di tengah",
+      "mulaiFrame": 831,
+      "selesaiFrame": 870,
+      "kataKunci": [
+        "Sinyalnya"
+      ]
+    },
+    {
+      "teks": "jalan, jadi otak nggak",
+      "mulaiFrame": 870,
+      "selesaiFrame": 914,
+      "kataKunci": [
+        "jalan"
+      ]
+    },
+    {
+      "teks": "pernah dikabari.",
+      "mulaiFrame": 914,
+      "selesaiFrame": 944,
+      "kataKunci": [
+        "dikabari"
+      ]
+    },
+    {
+      "teks": "Nggak ada alarm,",
+      "mulaiFrame": 944,
+      "selesaiFrame": 975,
+      "kataKunci": [
+        "Nggak"
+      ]
+    },
+    {
+      "teks": "nggak ada rasa sakit.",
+      "mulaiFrame": 975,
+      "selesaiFrame": 1014,
+      "kataKunci": [
+        "nggak"
+      ]
+    },
+    {
+      "teks": "Anak-anak dengan kondisi ini",
+      "mulaiFrame": 1014,
+      "selesaiFrame": 1063,
+      "kataKunci": [
+        "Anak-anak"
+      ]
+    },
+    {
+      "teks": "bisa menggigit lidahnya sampai",
+      "mulaiFrame": 1063,
+      "selesaiFrame": 1112,
+      "kataKunci": [
+        "lidahnya"
+      ]
+    },
+    {
+      "teks": "luka, tanpa sadar.",
+      "mulaiFrame": 1112,
+      "selesaiFrame": 1155,
+      "kataKunci": [
+        "tanpa"
+      ]
+    },
+    {
+      "teks": "Tulang patah pun bisa",
+      "mulaiFrame": 1155,
+      "selesaiFrame": 1193,
+      "kataKunci": [
+        "patah"
+      ]
+    },
+    {
+      "teks": "nggak ketahuan.",
+      "mulaiFrame": 1193,
+      "selesaiFrame": 1219,
+      "kataKunci": [
+        "ketahuan"
+      ]
+    },
+    {
+      "teks": "Pegang panci panas pun",
+      "mulaiFrame": 1219,
+      "selesaiFrame": 1261,
+      "kataKunci": [
+        "panas"
+      ]
+    },
+    {
+      "teks": "diam saja.",
+      "mulaiFrame": 1261,
+      "selesaiFrame": 1289,
+      "kataKunci": [
+        "diam"
+      ]
+    },
+    {
+      "teks": "Kulitnya bisa terluka parah,",
+      "mulaiFrame": 1289,
+      "selesaiFrame": 1336,
+      "kataKunci": [
+        "Kulitnya"
+      ]
+    },
+    {
+      "teks": "tanpa peringatan.",
+      "mulaiFrame": 1336,
+      "selesaiFrame": 1373,
+      "kataKunci": [
+        "peringatan"
+      ]
+    },
+    {
+      "teks": "Radang usus buntu juga",
+      "mulaiFrame": 1373,
+      "selesaiFrame": 1419,
+      "kataKunci": [
+        "usus"
+      ]
+    },
+    {
+      "teks": "nggak terasa.",
+      "mulaiFrame": 1419,
+      "selesaiFrame": 1450,
+      "kataKunci": [
+        "terasa"
+      ]
+    },
+    {
+      "teks": "Padahal sakit itu cara",
+      "mulaiFrame": 1450,
+      "selesaiFrame": 1489,
+      "kataKunci": [
+        "Padahal"
+      ]
+    },
+    {
+      "teks": "tubuh teriak minta tolong.",
+      "mulaiFrame": 1489,
+      "selesaiFrame": 1534,
+      "kataKunci": [
+        "teriak"
+      ]
+    },
+    {
+      "teks": "Makanya mereka harus periksa",
+      "mulaiFrame": 1534,
+      "selesaiFrame": 1588,
+      "kataKunci": [
+        "periksa"
+      ]
+    },
+    {
+      "teks": "seluruh tubuh tiap hari,",
+      "mulaiFrame": 1588,
+      "selesaiFrame": 1635,
+      "kataKunci": [
+        "seluruh"
+      ]
+    },
+    {
+      "teks": "kayak teknisi ngecek mesin.",
+      "mulaiFrame": 1635,
+      "selesaiFrame": 1690,
+      "kataKunci": [
+        "teknisi"
+      ]
+    },
+    {
+      "teks": "Jadi sakit itu bukan",
+      "mulaiFrame": 1690,
+      "selesaiFrame": 1729,
+      "kataKunci": [
+        "sakit"
+      ]
+    },
+    {
+      "teks": "musuh. Dia alarm paling",
+      "mulaiFrame": 1729,
+      "selesaiFrame": 1774,
+      "kataKunci": [
+        "paling"
+      ]
+    },
+    {
+      "teks": "jujur yang kamu punya,",
+      "mulaiFrame": 1774,
+      "selesaiFrame": 1815,
+      "kataKunci": [
+        "jujur"
+      ]
+    },
+    {
+      "teks": "jadi dengerin dia.",
+      "mulaiFrame": 1815,
+      "selesaiFrame": 1860,
+      "kataKunci": [
+        "dengerin"
+      ]
+    },
+    {
+      "teks": "Komen KURANG ANEH kalau",
+      "mulaiFrame": 1860,
+      "selesaiFrame": 1894,
+      "kataKunci": [
+        "KURANG"
+      ]
+    },
+    {
+      "teks": "mau bahas kelainan",
+      "mulaiFrame": 1894,
+      "selesaiFrame": 1921,
+      "kataKunci": [
+        "kelainan"
+      ]
+    },
+    {
+      "teks": "langka lainnya.",
+      "mulaiFrame": 1921,
+      "selesaiFrame": 1949,
+      "kataKunci": [
+        "lainnya"
+      ]
+    }
+  ]
+}
