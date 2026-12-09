@@ -3,6 +3,7 @@ import { Composition } from "remotion";
 import { Video, type VideoProps } from "./Video";
 import propsLaut from "../props/remotion-props-nimba-laut.json";
 import propsCuku from "../props/remotion-props-cukulangkang.json";
+import propsSemut from "../props/remotion-props-semut-mogok.json";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -24,6 +25,15 @@ export const RemotionRoot: React.FC = () => {
         width={propsCuku.meta.lebar}
         height={propsCuku.meta.tinggi}
         defaultProps={propsCuku as unknown as VideoProps}
+      />
+      <Composition
+        id="SemutMogok"
+        component={Video}
+        durationInFrames={propsSemut.meta.durasiFrame}
+        fps={propsSemut.meta.fps}
+        width={propsSemut.meta.lebar}
+        height={propsSemut.meta.tinggi}
+        defaultProps={propsSemut as unknown as VideoProps}
       />
     </>
   );

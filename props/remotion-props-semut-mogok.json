@@ -1,0 +1,1632 @@
+{
+  "meta": {
+    "judul": "Kalau semua semut mogok kerja",
+    "folder": "paket-reels-semut-mogok",
+    "akun": "@freaknfact",
+    "bahasa": "id",
+    "gayaVisual": "Penampang × cara kerja",
+    "font": "Anton",
+    "pengisiSuara": "Bang Pateng",
+    "fps": 30,
+    "lebar": 1080,
+    "tinggi": 1920,
+    "durasiDetik": 68.9,
+    "durasiFrame": 2067
+  },
+  "palet": {
+    "latar": "#2b1a0f",
+    "utama": "#8b5a2b",
+    "aksen": "#ff9f1c",
+    "hijau": "#6bbf59",
+    "gelap": "#140c06",
+    "terang": "#fff4e0"
+  },
+  "audio": {
+    "voiceover": "paket-reels-semut-mogok/voiceover.mp3",
+    "musik": null,
+    "volumeMusik": 0.15
+  },
+  "aset": [
+    {
+      "id": "semut",
+      "file": "paket-reels-semut-mogok/karakter/semut.svg",
+      "jenis": "karakter",
+      "bagian": [
+        "semut-kaki",
+        "semut-antena"
+      ]
+    },
+    {
+      "id": "semut-mogok",
+      "file": "paket-reels-semut-mogok/karakter/semut-mogok.svg",
+      "jenis": "karakter",
+      "bagian": [
+        "semut-mogok-kaki",
+        "semut-mogok-antena",
+        "semut-mogok-papan"
+      ]
+    },
+    {
+      "id": "sarang",
+      "file": "paket-reels-semut-mogok/karakter/sarang.svg",
+      "jenis": "properti",
+      "bagian": [
+        "sarang-terowongan",
+        "sarang-ruang",
+        "sarang-udara"
+      ]
+    },
+    {
+      "id": "blok-tanah",
+      "file": "paket-reels-semut-mogok/karakter/blok-tanah.svg",
+      "jenis": "properti",
+      "bagian": [
+        "blok-tanah-pori",
+        "blok-tanah-air"
+      ]
+    },
+    {
+      "id": "blok-tanah-padat",
+      "file": "paket-reels-semut-mogok/karakter/blok-tanah-padat.svg",
+      "jenis": "properti",
+      "bagian": [
+        "blok-tanah-padat-retak"
+      ]
+    },
+    {
+      "id": "sampah",
+      "file": "paket-reels-semut-mogok/karakter/sampah.svg",
+      "jenis": "properti",
+      "bagian": [
+        "sampah-tumpukan",
+        "sampah-lalat"
+      ]
+    },
+    {
+      "id": "biji",
+      "file": "paket-reels-semut-mogok/karakter/biji.svg",
+      "jenis": "properti",
+      "bagian": [
+        "biji-badan",
+        "biji-umbi"
+      ]
+    },
+    {
+      "id": "tanaman",
+      "file": "paket-reels-semut-mogok/karakter/tanaman.svg",
+      "jenis": "properti",
+      "bagian": [
+        "tanaman-akar",
+        "tanaman-daun"
+      ]
+    },
+    {
+      "id": "ulat",
+      "file": "paket-reels-semut-mogok/karakter/ulat.svg",
+      "jenis": "karakter",
+      "bagian": [
+        "ulat-daun",
+        "ulat-badan"
+      ]
+    },
+    {
+      "id": "burung",
+      "file": "paket-reels-semut-mogok/karakter/burung.svg",
+      "jenis": "karakter",
+      "bagian": [
+        "burung-sayap"
+      ]
+    },
+    {
+      "id": "manusia",
+      "file": "paket-reels-semut-mogok/karakter/manusia.svg",
+      "jenis": "karakter",
+      "bagian": [
+        "manusia-lengan"
+      ]
+    },
+    {
+      "id": "jempol",
+      "file": "paket-reels-semut-mogok/karakter/jempol.svg",
+      "jenis": "properti",
+      "bagian": [
+        "jempol-kilau"
+      ]
+    },
+    {
+      "id": "komentar",
+      "file": "paket-reels-semut-mogok/karakter/komentar.svg",
+      "jenis": "properti",
+      "bagian": [
+        "komentar-titik"
+      ]
+    },
+    {
+      "id": "latar-tanah",
+      "file": "paket-reels-semut-mogok/karakter/latar-tanah.svg",
+      "jenis": "latar",
+      "bagian": []
+    },
+    {
+      "id": "latar-permukaan",
+      "file": "paket-reels-semut-mogok/karakter/latar-permukaan.svg",
+      "jenis": "latar",
+      "bagian": []
+    }
+  ],
+  "adegan": [
+    {
+      "id": "adegan-1",
+      "bagianNaskah": "hook",
+      "mulaiFrame": 0,
+      "durasiFrame": 84,
+      "voiceover": "Semua semut mogok kerja. Dunia gimana?",
+      "latar": "latar-tanah",
+      "elemen": [
+        {
+          "id": "mogok-utama",
+          "aset": "semut-mogok",
+          "x": 540,
+          "y": 1000,
+          "skala": 1.9,
+          "rotasi": 0,
+          "lapisan": 3,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 0,
+            "durasi": 14
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "semut-mogok-papan",
+              "kecepatan": 1.4,
+              "kekuatan": 7
+            },
+            {
+              "animasi": "goyang",
+              "bagian": "semut-mogok-antena",
+              "kecepatan": 2,
+              "kekuatan": 9
+            },
+            {
+              "animasi": "getar",
+              "bagian": "semut-mogok-kaki",
+              "kecepatan": 1,
+              "kekuatan": 3
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "mogok-kiri",
+          "aset": "semut-mogok",
+          "x": 170,
+          "y": 1300,
+          "skala": 0.95,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 11,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "semut-mogok-papan",
+              "kecepatan": 1.2,
+              "kekuatan": 8
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "mogok-kanan",
+          "aset": "semut-mogok",
+          "x": 910,
+          "y": 1320,
+          "skala": 0.95,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": true,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 18,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "semut-mogok-papan",
+              "kecepatan": 1.6,
+              "kekuatan": 8
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "MOGOK MASSAL",
+          "mulaiFrame": 7,
+          "durasiFrame": 70,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-2",
+      "bagianNaskah": "ajakan",
+      "mulaiFrame": 84,
+      "durasiFrame": 132,
+      "voiceover": "Yang mau bujuk semut kerja lagi, follow dan like dulu. Oke, lanjut.",
+      "latar": "latar-tanah",
+      "elemen": [
+        {
+          "id": "mogok-kecil",
+          "aset": "semut-mogok",
+          "x": 300,
+          "y": 1150,
+          "skala": 1.3,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 0,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "semut-mogok-papan",
+              "kecepatan": 1.3,
+              "kekuatan": 6
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "jempol-1",
+          "aset": "jempol",
+          "x": 720,
+          "y": 1000,
+          "skala": 1.6,
+          "rotasi": 0,
+          "lapisan": 3,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 5,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "denyut",
+              "bagian": null,
+              "kecepatan": 1.2,
+              "kekuatan": 5
+            },
+            {
+              "animasi": "bersinar",
+              "bagian": "jempol-kilau",
+              "kecepatan": 1.5,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": {
+            "animasi": "hilang",
+            "frame": 121,
+            "durasi": 10
+          }
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "FOLLOW + LIKE",
+          "mulaiFrame": 4,
+          "durasiFrame": 121,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "potong",
+        "durasiFrame": 0
+      }
+    },
+    {
+      "id": "adegan-3",
+      "bagianNaskah": "bukti",
+      "mulaiFrame": 216,
+      "durasiFrame": 186,
+      "voiceover": "Ada sekitar dua puluh juta miliar semut di bumi. Diam-diam, mereka pekerja terbesar planet ini.",
+      "latar": "latar-tanah",
+      "elemen": [
+        {
+          "id": "sarang-1",
+          "aset": "sarang",
+          "x": 540,
+          "y": 1050,
+          "skala": 2.0,
+          "rotasi": 0,
+          "lapisan": 1,
+          "cermin": false,
+          "masuk": {
+            "animasi": "zoom-in",
+            "frame": 0,
+            "durasi": 16
+          },
+          "gerak": [
+            {
+              "animasi": "bersinar",
+              "bagian": "sarang-ruang",
+              "kecepatan": 0.7,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "semut-jalan",
+          "aset": "semut",
+          "x": 300,
+          "y": 545,
+          "skala": 0.8,
+          "rotasi": 0,
+          "lapisan": 3,
+          "cermin": false,
+          "masuk": {
+            "animasi": "muncul",
+            "frame": 0,
+            "durasi": 8
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "semut-antena",
+              "kecepatan": 3,
+              "kekuatan": 7
+            },
+            {
+              "animasi": "getar",
+              "bagian": "semut-kaki",
+              "kecepatan": 1,
+              "kekuatan": 4
+            }
+          ],
+          "pindah": [
+            {
+              "frame": 0,
+              "x": 260,
+              "y": 545
+            },
+            {
+              "frame": 176,
+              "x": 820,
+              "y": 545
+            }
+          ],
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "20 JUTA MILIAR SEMUT",
+          "mulaiFrame": 6,
+          "durasiFrame": 174,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-4",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 402,
+      "durasiFrame": 189,
+      "voiceover": "Hari pertama, nggak ada yang meledak. Semuanya kelihatan normal. Tapi di bawah tanah, semua galian berhenti.",
+      "latar": "latar-tanah",
+      "elemen": [
+        {
+          "id": "sarang-2",
+          "aset": "sarang",
+          "x": 540,
+          "y": 1080,
+          "skala": 1.9,
+          "rotasi": 0,
+          "lapisan": 1,
+          "cermin": false,
+          "masuk": null,
+          "gerak": [
+            {
+              "animasi": "bersinar",
+              "bagian": "sarang-ruang",
+              "kecepatan": 0.5,
+              "kekuatan": 1
+            },
+            {
+              "animasi": "melayang",
+              "bagian": "sarang-udara",
+              "kecepatan": 0.6,
+              "kekuatan": 6
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "mogok-rumput",
+          "aset": "semut-mogok",
+          "x": 820,
+          "y": 620,
+          "skala": 1.0,
+          "rotasi": 0,
+          "lapisan": 3,
+          "cermin": true,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 8,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "semut-mogok-papan",
+              "kecepatan": 1.2,
+              "kekuatan": 6
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "HARI 1",
+          "mulaiFrame": 6,
+          "durasiFrame": 177,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        },
+        {
+          "teks": "GALIAN BERHENTI",
+          "mulaiFrame": 104,
+          "durasiFrame": 79,
+          "posisi": "tengah",
+          "gaya": "label",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-5",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 591,
+      "durasiFrame": 225,
+      "voiceover": "Padahal terowongan semut itu cara tanah bernapas. Air dan udara masuk lewat situ. Tanpa galian, tanah memadat.",
+      "latar": "latar-tanah",
+      "elemen": [
+        {
+          "id": "tanah-gembur",
+          "aset": "blok-tanah",
+          "x": 540,
+          "y": 980,
+          "skala": 2.0,
+          "rotasi": 0,
+          "lapisan": 1,
+          "cermin": false,
+          "masuk": null,
+          "gerak": [
+            {
+              "animasi": "melayang",
+              "bagian": "blok-tanah-air",
+              "kecepatan": 0.8,
+              "kekuatan": 10
+            },
+            {
+              "animasi": "bersinar",
+              "bagian": "blok-tanah-pori",
+              "kecepatan": 0.8,
+              "kekuatan": 1
+            }
+          ],
+          "pindah": null,
+          "keluar": {
+            "animasi": "hilang",
+            "frame": 112,
+            "durasi": 10
+          }
+        },
+        {
+          "id": "tanah-padat",
+          "aset": "blok-tanah-padat",
+          "x": 540,
+          "y": 980,
+          "skala": 2.0,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "muncul",
+            "frame": 112,
+            "durasi": 10
+          },
+          "gerak": [],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "TANAH BERNAPAS",
+          "mulaiFrame": 6,
+          "durasiFrame": 106,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        },
+        {
+          "teks": "TANAH MEMADAT",
+          "mulaiFrame": 114,
+          "durasiFrame": 105,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-6",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 816,
+      "durasiFrame": 196,
+      "voiceover": "Minggu berikutnya, bangkai serangga dan remah makanan menumpuk. Semut itu petugas kebersihan yang nggak pernah libur.",
+      "latar": "latar-tanah",
+      "elemen": [
+        {
+          "id": "sampah-1",
+          "aset": "sampah",
+          "x": 540,
+          "y": 1060,
+          "skala": 2.0,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "tumbuh",
+            "frame": 0,
+            "durasi": 24
+          },
+          "gerak": [
+            {
+              "animasi": "getar",
+              "bagian": "sampah-lalat",
+              "kecepatan": 1,
+              "kekuatan": 10
+            },
+            {
+              "animasi": "denyut",
+              "bagian": "sampah-tumpukan",
+              "kecepatan": 0.6,
+              "kekuatan": 2
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "semut-bersih",
+          "aset": "semut",
+          "x": 230,
+          "y": 1400,
+          "skala": 1.0,
+          "rotasi": 0,
+          "lapisan": 3,
+          "cermin": false,
+          "masuk": {
+            "animasi": "geser-kiri",
+            "frame": 78,
+            "durasi": 14
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "semut-antena",
+              "kecepatan": 3,
+              "kekuatan": 7
+            }
+          ],
+          "pindah": [
+            {
+              "frame": 78,
+              "x": 230,
+              "y": 1400
+            },
+            {
+              "frame": 188,
+              "x": 420,
+              "y": 1400
+            }
+          ],
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "SAMPAH MENUMPUK",
+          "mulaiFrame": 6,
+          "durasiFrame": 184,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-7",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 1012,
+      "durasiFrame": 204,
+      "voiceover": "Banyak tanaman menitipkan bijinya ke semut. Dibawa ke sarang, dibuang di tanah subur. Tanpa semut, benih macet.",
+      "latar": "latar-tanah",
+      "elemen": [
+        {
+          "id": "tanaman-1",
+          "aset": "tanaman",
+          "x": 800,
+          "y": 1150,
+          "skala": 1.7,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": null,
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "tanaman-daun",
+              "kecepatan": 0.5,
+              "kekuatan": 3
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "semut-biji",
+          "aset": "semut",
+          "x": 160,
+          "y": 1050,
+          "skala": 1.2,
+          "rotasi": 0,
+          "lapisan": 3,
+          "cermin": false,
+          "masuk": {
+            "animasi": "geser-kiri",
+            "frame": 0,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "semut-antena",
+              "kecepatan": 3,
+              "kekuatan": 7
+            },
+            {
+              "animasi": "getar",
+              "bagian": "semut-kaki",
+              "kecepatan": 1,
+              "kekuatan": 4
+            }
+          ],
+          "pindah": [
+            {
+              "frame": 0,
+              "x": 160,
+              "y": 1050
+            },
+            {
+              "frame": 196,
+              "x": 620,
+              "y": 1050
+            }
+          ],
+          "keluar": null
+        },
+        {
+          "id": "biji-1",
+          "aset": "biji",
+          "x": 200,
+          "y": 930,
+          "skala": 0.55,
+          "rotasi": 0,
+          "lapisan": 4,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 4,
+            "durasi": 10
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "biji-umbi",
+              "kecepatan": 1.5,
+              "kekuatan": 10
+            }
+          ],
+          "pindah": [
+            {
+              "frame": 0,
+              "x": 200,
+              "y": 930
+            },
+            {
+              "frame": 196,
+              "x": 660,
+              "y": 930
+            }
+          ],
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "TITIP BIJI",
+          "mulaiFrame": 6,
+          "durasiFrame": 192,
+          "posisi": "atas",
+          "gaya": "label",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-8",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 1216,
+      "durasiFrame": 185,
+      "voiceover": "Hama juga nggak ada yang jaga. Ulat pemakan daun bisa meledak jumlahnya, dan kebun mulai gundul.",
+      "latar": "latar-permukaan",
+      "elemen": [
+        {
+          "id": "ulat-a",
+          "aset": "ulat",
+          "x": 270,
+          "y": 1000,
+          "skala": 1.2,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 4,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "melayang",
+              "bagian": "ulat-badan",
+              "kecepatan": 1.2,
+              "kekuatan": 10
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "ulat-b",
+          "aset": "ulat",
+          "x": 720,
+          "y": 1180,
+          "skala": 1.3,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": true,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 13,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "melayang",
+              "bagian": "ulat-badan",
+              "kecepatan": 1.0,
+              "kekuatan": 12
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "ulat-c",
+          "aset": "ulat",
+          "x": 350,
+          "y": 1380,
+          "skala": 1.0,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 22,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "melayang",
+              "bagian": "ulat-badan",
+              "kecepatan": 1.4,
+              "kekuatan": 9
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "ULAT MERAJALELA",
+          "mulaiFrame": 6,
+          "durasiFrame": 173,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-9",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 1401,
+      "durasiFrame": 189,
+      "voiceover": "Burung dan hewan lain yang makan semut ikut kelaparan. Satu mata rantai putus, yang lain ikut goyah.",
+      "latar": "latar-permukaan",
+      "elemen": [
+        {
+          "id": "burung-1",
+          "aset": "burung",
+          "x": 420,
+          "y": 950,
+          "skala": 1.8,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "geser-kiri",
+            "frame": 0,
+            "durasi": 16
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "burung-sayap",
+              "kecepatan": 1.6,
+              "kekuatan": 16
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "semut-mangsa",
+          "aset": "semut",
+          "x": 700,
+          "y": 1350,
+          "skala": 1.2,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": true,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 11,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "semut-antena",
+              "kecepatan": 2,
+              "kekuatan": 7
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "MATA RANTAI PUTUS",
+          "mulaiFrame": 5,
+          "durasiFrame": 179,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-10",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 1590,
+      "durasiFrame": 189,
+      "voiceover": "Setahun kemudian, bumi nggak langsung mati. Tapi tanahnya keras, hutannya jarang, makanan menipis.",
+      "latar": "latar-permukaan",
+      "elemen": [
+        {
+          "id": "tanaman-layu",
+          "aset": "tanaman",
+          "x": 540,
+          "y": 1050,
+          "skala": 1.9,
+          "rotasi": 4,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "muncul",
+            "frame": 0,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "tanaman-daun",
+              "kecepatan": 0.3,
+              "kekuatan": 2
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "SETAHUN KEMUDIAN",
+          "mulaiFrame": 7,
+          "durasiFrame": 175,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-11",
+      "bagianNaskah": "isi",
+      "mulaiFrame": 1779,
+      "durasiFrame": 180,
+      "voiceover": "Kalau manusia yang hilang, alam mungkin malah lega. Tapi kalau semut yang hilang, alam kewalahan.",
+      "latar": "latar-permukaan",
+      "elemen": [
+        {
+          "id": "manusia-1",
+          "aset": "manusia",
+          "x": 290,
+          "y": 1150,
+          "skala": 1.7,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "geser-kiri",
+            "frame": 0,
+            "durasi": 14
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "manusia-lengan",
+              "kecepatan": 1.0,
+              "kekuatan": 10
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "semut-akhir",
+          "aset": "semut-mogok",
+          "x": 790,
+          "y": 1300,
+          "skala": 1.4,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": true,
+          "masuk": {
+            "animasi": "geser-kanan",
+            "frame": 6,
+            "durasi": 14
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "semut-mogok-papan",
+              "kecepatan": 1.1,
+              "kekuatan": 6
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "SIAPA BUTUH SIAPA?",
+          "mulaiFrame": 6,
+          "durasiFrame": 168,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "fade",
+        "durasiFrame": 8
+      }
+    },
+    {
+      "id": "adegan-12",
+      "bagianNaskah": "cta",
+      "mulaiFrame": 1959,
+      "durasiFrame": 108,
+      "voiceover": "Komen KURANG ANEH kalau mau bahas hewan kecil lainnya.",
+      "latar": "latar-tanah",
+      "elemen": [
+        {
+          "id": "komentar-1",
+          "aset": "komentar",
+          "x": 540,
+          "y": 980,
+          "skala": 1.8,
+          "rotasi": 0,
+          "lapisan": 3,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 0,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "denyut",
+              "bagian": "komentar-titik",
+              "kecepatan": 1.4,
+              "kekuatan": 5
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "semut-cta",
+          "aset": "semut",
+          "x": 300,
+          "y": 1380,
+          "skala": 1.3,
+          "rotasi": 0,
+          "lapisan": 2,
+          "cermin": false,
+          "masuk": {
+            "animasi": "pop",
+            "frame": 8,
+            "durasi": 12
+          },
+          "gerak": [
+            {
+              "animasi": "goyang",
+              "bagian": "semut-antena",
+              "kecepatan": 2,
+              "kekuatan": 7
+            }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        {
+          "teks": "KOMEN KURANG ANEH",
+          "mulaiFrame": 4,
+          "durasiFrame": 100,
+          "posisi": "atas",
+          "gaya": "judul",
+          "animasi": "pop"
+        }
+      ],
+      "sfx": [],
+      "transisi": {
+        "jenis": "potong",
+        "durasiFrame": 0
+      }
+    }
+  ],
+  "subtitle": [
+    {
+      "teks": "Semua semut mogok kerja.",
+      "mulaiFrame": 0,
+      "selesaiFrame": 45,
+      "kataKunci": [
+        "mogok"
+      ]
+    },
+    {
+      "teks": "Dunia gimana?",
+      "mulaiFrame": 45,
+      "selesaiFrame": 84,
+      "kataKunci": [
+        "gimana"
+      ]
+    },
+    {
+      "teks": "Yang mau bujuk semut",
+      "mulaiFrame": 84,
+      "selesaiFrame": 114,
+      "kataKunci": [
+        "bujuk"
+      ]
+    },
+    {
+      "teks": "kerja lagi,",
+      "mulaiFrame": 114,
+      "selesaiFrame": 138,
+      "kataKunci": [
+        "kerja"
+      ]
+    },
+    {
+      "teks": "follow dan like dulu.",
+      "mulaiFrame": 138,
+      "selesaiFrame": 181,
+      "kataKunci": [
+        "follow"
+      ]
+    },
+    {
+      "teks": "Oke, lanjut.",
+      "mulaiFrame": 181,
+      "selesaiFrame": 216,
+      "kataKunci": [
+        "lanjut"
+      ]
+    },
+    {
+      "teks": "Ada sekitar dua puluh",
+      "mulaiFrame": 216,
+      "selesaiFrame": 253,
+      "kataKunci": [
+        "sekitar"
+      ]
+    },
+    {
+      "teks": "juta miliar semut di",
+      "mulaiFrame": 253,
+      "selesaiFrame": 289,
+      "kataKunci": [
+        "miliar"
+      ]
+    },
+    {
+      "teks": "bumi. Diam-diam,",
+      "mulaiFrame": 289,
+      "selesaiFrame": 332,
+      "kataKunci": [
+        "Diam-diam"
+      ]
+    },
+    {
+      "teks": "mereka pekerja terbesar",
+      "mulaiFrame": 332,
+      "selesaiFrame": 371,
+      "kataKunci": [
+        "terbesar"
+      ]
+    },
+    {
+      "teks": "planet ini.",
+      "mulaiFrame": 371,
+      "selesaiFrame": 402,
+      "kataKunci": [
+        "planet"
+      ]
+    },
+    {
+      "teks": "Hari pertama,",
+      "mulaiFrame": 402,
+      "selesaiFrame": 428,
+      "kataKunci": [
+        "pertama"
+      ]
+    },
+    {
+      "teks": "nggak ada yang meledak.",
+      "mulaiFrame": 428,
+      "selesaiFrame": 461,
+      "kataKunci": [
+        "meledak"
+      ]
+    },
+    {
+      "teks": "Semuanya kelihatan normal.",
+      "mulaiFrame": 461,
+      "selesaiFrame": 513,
+      "kataKunci": [
+        "kelihatan"
+      ]
+    },
+    {
+      "teks": "Tapi di bawah tanah,",
+      "mulaiFrame": 513,
+      "selesaiFrame": 551,
+      "kataKunci": [
+        "bawah"
+      ]
+    },
+    {
+      "teks": "semua galian berhenti.",
+      "mulaiFrame": 551,
+      "selesaiFrame": 591,
+      "kataKunci": [
+        "galian"
+      ]
+    },
+    {
+      "teks": "Padahal terowongan semut itu",
+      "mulaiFrame": 591,
+      "selesaiFrame": 642,
+      "kataKunci": [
+        "terowongan"
+      ]
+    },
+    {
+      "teks": "cara tanah bernapas.",
+      "mulaiFrame": 642,
+      "selesaiFrame": 683,
+      "kataKunci": [
+        "bernapas"
+      ]
+    },
+    {
+      "teks": "Air dan udara masuk",
+      "mulaiFrame": 683,
+      "selesaiFrame": 726,
+      "kataKunci": [
+        "udara"
+      ]
+    },
+    {
+      "teks": "lewat situ.",
+      "mulaiFrame": 726,
+      "selesaiFrame": 749,
+      "kataKunci": [
+        "lewat"
+      ]
+    },
+    {
+      "teks": "Tanpa galian,",
+      "mulaiFrame": 749,
+      "selesaiFrame": 779,
+      "kataKunci": [
+        "galian"
+      ]
+    },
+    {
+      "teks": "tanah memadat.",
+      "mulaiFrame": 779,
+      "selesaiFrame": 816,
+      "kataKunci": [
+        "memadat"
+      ]
+    },
+    {
+      "teks": "Minggu berikutnya,",
+      "mulaiFrame": 816,
+      "selesaiFrame": 851,
+      "kataKunci": [
+        "berikutnya"
+      ]
+    },
+    {
+      "teks": "bangkai serangga dan remah",
+      "mulaiFrame": 851,
+      "selesaiFrame": 889,
+      "kataKunci": [
+        "serangga"
+      ]
+    },
+    {
+      "teks": "makanan menumpuk.",
+      "mulaiFrame": 889,
+      "selesaiFrame": 922,
+      "kataKunci": [
+        "menumpuk"
+      ]
+    },
+    {
+      "teks": "Semut itu petugas kebersihan",
+      "mulaiFrame": 922,
+      "selesaiFrame": 975,
+      "kataKunci": [
+        "kebersihan"
+      ]
+    },
+    {
+      "teks": "yang nggak pernah libur.",
+      "mulaiFrame": 975,
+      "selesaiFrame": 1012,
+      "kataKunci": [
+        "pernah"
+      ]
+    },
+    {
+      "teks": "Banyak tanaman menitipkan",
+      "mulaiFrame": 1012,
+      "selesaiFrame": 1057,
+      "kataKunci": [
+        "menitipkan"
+      ]
+    },
+    {
+      "teks": "bijinya ke semut.",
+      "mulaiFrame": 1057,
+      "selesaiFrame": 1089,
+      "kataKunci": [
+        "bijinya"
+      ]
+    },
+    {
+      "teks": "Dibawa ke sarang,",
+      "mulaiFrame": 1089,
+      "selesaiFrame": 1119,
+      "kataKunci": [
+        "Dibawa"
+      ]
+    },
+    {
+      "teks": "dibuang di tanah subur.",
+      "mulaiFrame": 1119,
+      "selesaiFrame": 1159,
+      "kataKunci": [
+        "dibuang"
+      ]
+    },
+    {
+      "teks": "Tanpa semut,",
+      "mulaiFrame": 1159,
+      "selesaiFrame": 1187,
+      "kataKunci": [
+        "Tanpa"
+      ]
+    },
+    {
+      "teks": "benih macet.",
+      "mulaiFrame": 1187,
+      "selesaiFrame": 1216,
+      "kataKunci": [
+        "macet"
+      ]
+    },
+    {
+      "teks": "Hama juga nggak ada",
+      "mulaiFrame": 1216,
+      "selesaiFrame": 1251,
+      "kataKunci": [
+        "nggak"
+      ]
+    },
+    {
+      "teks": "yang jaga.",
+      "mulaiFrame": 1251,
+      "selesaiFrame": 1275,
+      "kataKunci": [
+        "yang"
+      ]
+    },
+    {
+      "teks": "Ulat pemakan daun bisa",
+      "mulaiFrame": 1275,
+      "selesaiFrame": 1316,
+      "kataKunci": [
+        "pemakan"
+      ]
+    },
+    {
+      "teks": "meledak jumlahnya,",
+      "mulaiFrame": 1316,
+      "selesaiFrame": 1354,
+      "kataKunci": [
+        "jumlahnya"
+      ]
+    },
+    {
+      "teks": "dan kebun mulai gundul.",
+      "mulaiFrame": 1354,
+      "selesaiFrame": 1401,
+      "kataKunci": [
+        "gundul"
+      ]
+    },
+    {
+      "teks": "Burung dan hewan lain",
+      "mulaiFrame": 1401,
+      "selesaiFrame": 1440,
+      "kataKunci": [
+        "Burung"
+      ]
+    },
+    {
+      "teks": "yang makan semut ikut",
+      "mulaiFrame": 1440,
+      "selesaiFrame": 1477,
+      "kataKunci": [
+        "makan"
+      ]
+    },
+    {
+      "teks": "kelaparan. Satu mata rantai",
+      "mulaiFrame": 1477,
+      "selesaiFrame": 1533,
+      "kataKunci": [
+        "kelaparan"
+      ]
+    },
+    {
+      "teks": "putus, yang lain ikut goyah.",
+      "mulaiFrame": 1533,
+      "selesaiFrame": 1590,
+      "kataKunci": [
+        "putus"
+      ]
+    },
+    {
+      "teks": "Setahun kemudian,",
+      "mulaiFrame": 1590,
+      "selesaiFrame": 1626,
+      "kataKunci": [
+        "Setahun"
+      ]
+    },
+    {
+      "teks": "bumi nggak langsung mati.",
+      "mulaiFrame": 1626,
+      "selesaiFrame": 1668,
+      "kataKunci": [
+        "langsung"
+      ]
+    },
+    {
+      "teks": "Tapi tanahnya keras,",
+      "mulaiFrame": 1668,
+      "selesaiFrame": 1715,
+      "kataKunci": [
+        "tanahnya"
+      ]
+    },
+    {
+      "teks": "hutannya jarang,",
+      "mulaiFrame": 1715,
+      "selesaiFrame": 1746,
+      "kataKunci": [
+        "hutannya"
+      ]
+    },
+    {
+      "teks": "makanan menipis.",
+      "mulaiFrame": 1746,
+      "selesaiFrame": 1779,
+      "kataKunci": [
+        "makanan"
+      ]
+    },
+    {
+      "teks": "Kalau manusia yang hilang,",
+      "mulaiFrame": 1779,
+      "selesaiFrame": 1824,
+      "kataKunci": [
+        "manusia"
+      ]
+    },
+    {
+      "teks": "alam mungkin malah lega.",
+      "mulaiFrame": 1824,
+      "selesaiFrame": 1869,
+      "kataKunci": [
+        "mungkin"
+      ]
+    },
+    {
+      "teks": "Tapi kalau semut yang",
+      "mulaiFrame": 1869,
+      "selesaiFrame": 1907,
+      "kataKunci": [
+        "kalau"
+      ]
+    },
+    {
+      "teks": "hilang, alam kewalahan.",
+      "mulaiFrame": 1907,
+      "selesaiFrame": 1959,
+      "kataKunci": [
+        "kewalahan"
+      ]
+    },
+    {
+      "teks": "Komen KURANG ANEH kalau",
+      "mulaiFrame": 1959,
+      "selesaiFrame": 2000,
+      "kataKunci": [
+        "KURANG"
+      ]
+    },
+    {
+      "teks": "mau bahas hewan kecil lainnya.",
+      "mulaiFrame": 2000,
+      "selesaiFrame": 2052,
+      "kataKunci": [
+        "lainnya"
+      ]
+    }
+  ]
+}
