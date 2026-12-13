@@ -16,7 +16,7 @@ import { Audio } from "@remotion/media";
 import type { CSSProperties } from "react";
 import { loadFont } from "@remotion/google-fonts/Nunito";
 import { loadFont as loadAnton } from "@remotion/google-fonts/Anton";
-import { Globe, type GlobeSpec } from "./Globe";
+import { Globe, type GlobeSpec } from "./komponen/globe";
 
 const { fontFamily: ANTON } = loadAnton("normal", { weights: ["400"], subsets: ["latin"] });
 const { fontFamily: SOFT_FONT } = loadFont("normal", { weights: ["600", "700", "800"], subsets: ["latin"] });
@@ -42,7 +42,7 @@ type Adegan = {
 type Subtitle = { teks: string; mulaiFrame: number; selesaiFrame: number; kataKunci: string[] };
 type Aset = { id: string; file: string };
 export type VideoProps = {
-  meta: { lebar: number; tinggi: number; tema?: string };
+  meta: { lebar: number; tinggi: number; tema?: string; gayaVisual?: string };
   palet: Record<string, string>;
   audio: { voiceover: string | null; musik: string | null; volumeMusik: number };
   aset: Aset[];
@@ -288,7 +288,7 @@ const TeksKartun: React.FC<{ tx: Teks; local: number; fps: number }> = ({ tx, lo
 const SceneView: React.FC<{ scene: Adegan }> = ({ scene }) => {
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
-  const { aset, palet } = useProps();
+  const { aset, palet, meta } = useProps();
   const soft = useSoft();
   const bg = aset.find((a) => a.id === scene.latar);
   const cssBg = !bg && (scene.latar.startsWith("#") || scene.latar.startsWith("linear-gradient")) ? scene.latar : undefined;
@@ -308,7 +308,7 @@ const SceneView: React.FC<{ scene: Adegan }> = ({ scene }) => {
       {cssBg && <AbsoluteFill style={{ background: cssBg }} />}
       {bg && <BgImage file={bg.file} w={width} h={height} />}
       {soft && <Ambient frame={frame} total={total} />}
-      {scene.globe && <Globe spec={scene.globe} palet={palet} font={ANTON} />}
+      {scene.globe && <Globe spec={scene.globe} palet={palet} font={ANTON} gayaVisual={meta.gayaVisual} />}
       {scene.elemen.map((el) => (
         <Item key={el.id} el={el} frame={frame} fps={fps} />
       ))}
