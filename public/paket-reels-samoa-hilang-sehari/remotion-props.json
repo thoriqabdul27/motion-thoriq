@@ -1,0 +1,2090 @@
+{
+ "meta": {
+  "judul": "Samoa menghapus satu hari",
+  "folder": "paket-reels-samoa-hilang-sehari",
+  "akun": "@freaknfact",
+  "bahasa": "id",
+  "tema": "kartun",
+  "gayaVisual": "Kartun sejarah × globe",
+  "font": "Anton",
+  "pengisiSuara": "Bang Pateng",
+  "fps": 30,
+  "lebar": 1080,
+  "tinggi": 1920,
+  "durasiDetik": 73.07,
+  "durasiFrame": 2192
+ },
+ "palet": {
+  "latar": "#201c45",
+  "utama": "#2f8fd6",
+  "aksen": "#ffd93b",
+  "gelap": "#23203a",
+  "terang": "#ffffff"
+ },
+ "audio": {
+  "voiceover": "paket-reels-samoa-hilang-sehari/voiceover.mp3",
+  "musik": null,
+  "volumeMusik": 0.15
+ },
+ "aset": [
+  {
+   "id": "gaji",
+   "file": "paket-reels-samoa-hilang-sehari/karakter/gaji.svg",
+   "jenis": "properti",
+   "bagian": [
+    "gaji-amplop",
+    "gaji-koin"
+   ]
+  },
+  {
+   "id": "jempol",
+   "file": "paket-reels-samoa-hilang-sehari/karakter/jempol.svg",
+   "jenis": "properti",
+   "bagian": [
+    "jempol-tangan",
+    "jempol-hati"
+   ]
+  },
+  {
+   "id": "kalender-30",
+   "file": "paket-reels-samoa-hilang-sehari/karakter/kalender-30.svg",
+   "jenis": "properti",
+   "bagian": [
+    "kalender-30-kertas",
+    "kalender-30-silang"
+   ]
+  },
+  {
+   "id": "kalender-31",
+   "file": "paket-reels-samoa-hilang-sehari/karakter/kalender-31.svg",
+   "jenis": "properti",
+   "bagian": [
+    "kalender-31-kertas"
+   ]
+  },
+  {
+   "id": "kalender-4",
+   "file": "paket-reels-samoa-hilang-sehari/karakter/kalender-4.svg",
+   "jenis": "properti",
+   "bagian": [
+    "kalender-4-kertas"
+   ]
+  },
+  {
+   "id": "kapal",
+   "file": "paket-reels-samoa-hilang-sehari/karakter/kapal.svg",
+   "jenis": "properti",
+   "bagian": [
+    "kapal-badan",
+    "kapal-ombak"
+   ]
+  },
+  {
+   "id": "kasur",
+   "file": "paket-reels-samoa-hilang-sehari/karakter/kasur.svg",
+   "jenis": "properti",
+   "bagian": [
+    "kasur-kepala",
+    "kasur-selimut"
+   ]
+  },
+  {
+   "id": "kilau",
+   "file": "paket-reels-samoa-hilang-sehari/karakter/kilau.svg",
+   "jenis": "properti",
+   "bagian": [
+    "kilau-a",
+    "kilau-b",
+    "kilau-c"
+   ]
+  },
+  {
+   "id": "komentar",
+   "file": "paket-reels-samoa-hilang-sehari/karakter/komentar.svg",
+   "jenis": "properti",
+   "bagian": [
+    "komentar-balon",
+    "komentar-titik"
+   ]
+  },
+  {
+   "id": "kue",
+   "file": "paket-reels-samoa-hilang-sehari/karakter/kue.svg",
+   "jenis": "properti",
+   "bagian": [
+    "kue-badan",
+    "kue-api"
+   ]
+  },
+  {
+   "id": "latar-1892",
+   "file": "paket-reels-samoa-hilang-sehari/karakter/latar-1892.svg",
+   "jenis": "latar",
+   "bagian": []
+  },
+  {
+   "id": "latar-kamar",
+   "file": "paket-reels-samoa-hilang-sehari/karakter/latar-kamar.svg",
+   "jenis": "latar",
+   "bagian": []
+  },
+  {
+   "id": "latar-kantor",
+   "file": "paket-reels-samoa-hilang-sehari/karakter/latar-kantor.svg",
+   "jenis": "latar",
+   "bagian": []
+  },
+  {
+   "id": "latar-langit",
+   "file": "paket-reels-samoa-hilang-sehari/karakter/latar-langit.svg",
+   "jenis": "latar",
+   "bagian": []
+  },
+  {
+   "id": "latar-pantai",
+   "file": "paket-reels-samoa-hilang-sehari/karakter/latar-pantai.svg",
+   "jenis": "latar",
+   "bagian": []
+  },
+  {
+   "id": "panah-putar",
+   "file": "paket-reels-samoa-hilang-sehari/karakter/panah-putar.svg",
+   "jenis": "properti",
+   "bagian": [
+    "panah-putar-isi"
+   ]
+  },
+  {
+   "id": "pedagang",
+   "file": "paket-reels-samoa-hilang-sehari/karakter/pedagang.svg",
+   "jenis": "karakter",
+   "bagian": [
+    "pedagang-kaki",
+    "pedagang-badan",
+    "pedagang-lengan-kiri",
+    "pedagang-lengan-kanan",
+    "pedagang-kepala",
+    "pedagang-mata"
+   ]
+  },
+  {
+   "id": "sinar",
+   "file": "paket-reels-samoa-hilang-sehari/karakter/sinar.svg",
+   "jenis": "properti",
+   "bagian": [
+    "sinar-kipas"
+   ]
+  },
+  {
+   "id": "tanda-tanya",
+   "file": "paket-reels-samoa-hilang-sehari/karakter/tanda-tanya.svg",
+   "jenis": "properti",
+   "bagian": [
+    "tanda-tanya-isi"
+   ]
+  },
+  {
+   "id": "tuan-1892",
+   "file": "paket-reels-samoa-hilang-sehari/karakter/tuan-1892.svg",
+   "jenis": "karakter",
+   "bagian": [
+    "tuan-1892-kaki",
+    "tuan-1892-badan",
+    "tuan-1892-lengan-kiri",
+    "tuan-1892-lengan-kanan",
+    "tuan-1892-kepala",
+    "tuan-1892-mata"
+   ]
+  },
+  {
+   "id": "warga-biru",
+   "file": "paket-reels-samoa-hilang-sehari/karakter/warga-biru.svg",
+   "jenis": "karakter",
+   "bagian": [
+    "warga-biru-kaki",
+    "warga-biru-badan",
+    "warga-biru-lengan-kiri",
+    "warga-biru-lengan-kanan",
+    "warga-biru-kepala",
+    "warga-biru-mata"
+   ]
+  },
+  {
+   "id": "warga-kaget",
+   "file": "paket-reels-samoa-hilang-sehari/karakter/warga-kaget.svg",
+   "jenis": "karakter",
+   "bagian": [
+    "warga-kaget-kaki",
+    "warga-kaget-badan",
+    "warga-kaget-lengan-kiri",
+    "warga-kaget-lengan-kanan",
+    "warga-kaget-kepala",
+    "warga-kaget-mata"
+   ]
+  },
+  {
+   "id": "warga",
+   "file": "paket-reels-samoa-hilang-sehari/karakter/warga.svg",
+   "jenis": "karakter",
+   "bagian": [
+    "warga-kaki",
+    "warga-badan",
+    "warga-lengan-kiri",
+    "warga-lengan-kanan",
+    "warga-kepala",
+    "warga-mata"
+   ]
+  }
+ ],
+ "adegan": [
+  {
+   "id": "adegan-1",
+   "bagianNaskah": "hook",
+   "mulaiFrame": 0,
+   "durasiFrame": 91,
+   "voiceover": "Tidur hari Kamis, bangun-bangun udah Sabtu.",
+   "latar": "latar-kamar",
+   "elemen": [
+    {
+     "id": "kasur-1",
+     "aset": "kasur",
+     "x": 540,
+     "y": 1150,
+     "skala": 1.8,
+     "rotasi": 0,
+     "lapisan": 2,
+     "cermin": false,
+     "masuk": null,
+     "gerak": [
+      {
+       "animasi": "napas",
+       "bagian": "kasur-selimut",
+       "kecepatan": 0.5,
+       "kekuatan": 1
+      }
+     ],
+     "pindah": null,
+     "keluar": null
+    },
+    {
+     "id": "kal-1",
+     "aset": "kalender-30",
+     "x": 780,
+     "y": 720,
+     "skala": 0.72,
+     "rotasi": 0,
+     "lapisan": 4,
+     "cermin": false,
+     "masuk": {
+      "animasi": "pop",
+      "frame": 32,
+      "durasi": 10
+     },
+     "gerak": [
+      {
+       "animasi": "goyang",
+       "bagian": "kalender-30-kertas",
+       "kecepatan": 1.2,
+       "kekuatan": 4
+      }
+     ],
+     "pindah": null,
+     "keluar": null
+    }
+   ],
+   "teksLayar": [
+    {
+     "teks": "TIDUR KAMIS",
+     "mulaiFrame": 0,
+     "durasiFrame": 32,
+     "posisi": "atas",
+     "gaya": "judul",
+     "animasi": "pop"
+    },
+    {
+     "teks": "BANGUN SABTU?!",
+     "mulaiFrame": 32,
+     "durasiFrame": 59,
+     "posisi": "atas",
+     "gaya": "judul",
+     "animasi": "pop"
+    }
+   ],
+   "sfx": [],
+   "transisi": {
+    "jenis": "fade",
+    "durasiFrame": 6
+   }
+  },
+  {
+   "id": "adegan-2",
+   "bagianNaskah": "janji",
+   "mulaiFrame": 91,
+   "durasiFrame": 80,
+   "voiceover": "Dan yang terakhir lebih nggak masuk akal.",
+   "latar": "latar-langit",
+   "elemen": [
+    {
+     "id": "sinar-2",
+     "aset": "sinar",
+     "x": 540,
+     "y": 1010,
+     "skala": 2.3,
+     "rotasi": 0,
+     "lapisan": 1,
+     "cermin": false,
+     "masuk": {
+      "animasi": "zoom-in",
+      "frame": 0,
+      "durasi": 12
+     },
+     "gerak": [
+      {
+       "animasi": "putar",
+       "bagian": "sinar-kipas",
+       "kecepatan": 0.05,
+       "kekuatan": 1
+      }
+     ],
+     "pindah": null,
+     "keluar": null
+    },
+    {
+     "id": "tanya-2",
+     "aset": "tanda-tanya",
+     "x": 540,
+     "y": 1010,
+     "skala": 1.2,
+     "rotasi": 0,
+     "lapisan": 3,
+     "cermin": false,
+     "masuk": {
+      "animasi": "pop",
+      "frame": 4,
+      "durasi": 12
+     },
+     "gerak": [
+      {
+       "animasi": "melayang",
+       "bagian": null,
+       "kecepatan": 0.7,
+       "kekuatan": 18
+      }
+     ],
+     "pindah": null,
+     "keluar": null
+    },
+    {
+     "id": "kilau-2",
+     "aset": "kilau",
+     "x": 540,
+     "y": 1010,
+     "skala": 1.9,
+     "rotasi": 0,
+     "lapisan": 4,
+     "cermin": false,
+     "masuk": {
+      "animasi": "muncul",
+      "frame": 8,
+      "durasi": 8
+     },
+     "gerak": [
+      {
+       "animasi": "denyut",
+       "bagian": "kilau-a",
+       "kecepatan": 1.3,
+       "kekuatan": 3
+      },
+      {
+       "animasi": "denyut",
+       "bagian": "kilau-b",
+       "kecepatan": 1.7,
+       "kekuatan": 3
+      },
+      {
+       "animasi": "denyut",
+       "bagian": "kilau-c",
+       "kecepatan": 1.1,
+       "kekuatan": 3
+      }
+     ],
+     "pindah": null,
+     "keluar": null
+    }
+   ],
+   "teksLayar": [
+    {
+     "teks": "YANG TERAKHIR PALING ANEH",
+     "mulaiFrame": 4,
+     "durasiFrame": 76,
+     "posisi": "atas",
+     "gaya": "judul",
+     "animasi": "pop"
+    }
+   ],
+   "sfx": [],
+   "transisi": {
+    "jenis": "fade",
+    "durasiFrame": 6
+   }
+  },
+  {
+   "id": "adegan-3",
+   "bagianNaskah": "bukti",
+   "mulaiFrame": 171,
+   "durasiFrame": 252,
+   "voiceover": "Ini beneran kejadian di Samoa, negara kecil di Samudra Pasifik. Tahun dua ribu sebelas, tanggal tiga puluh Desember dihapus dari kalender.",
+   "latar": "#141233",
+   "elemen": [
+    {
+     "id": "kal-3",
+     "aset": "kalender-30",
+     "x": 830,
+     "y": 1210,
+     "skala": 0.75,
+     "rotasi": 0,
+     "lapisan": 4,
+     "cermin": false,
+     "masuk": {
+      "animasi": "pop",
+      "frame": 171,
+      "durasi": 12
+     },
+     "gerak": [],
+     "pindah": null,
+     "keluar": null
+    }
+   ],
+   "teksLayar": [
+    {
+     "teks": "SAMOA, 2011",
+     "mulaiFrame": 75,
+     "durasiFrame": 177,
+     "posisi": {
+      "x": 80,
+      "y": 260
+     },
+     "gaya": "lokasi",
+     "animasi": "ketik"
+    },
+    {
+     "teks": "30 DESEMBER DIHAPUS",
+     "mulaiFrame": 171,
+     "durasiFrame": 81,
+     "posisi": "atas",
+     "gaya": "judul",
+     "animasi": "pop"
+    }
+   ],
+   "sfx": [],
+   "transisi": {
+    "jenis": "fade",
+    "durasiFrame": 6
+   },
+   "globe": {
+    "urutan": [
+     {
+      "aksi": "putar",
+      "frame": 0,
+      "durasi": 40,
+      "kecepatan": 0.35
+     },
+     {
+      "aksi": "ke-lokasi",
+      "frame": 40,
+      "durasi": 45,
+      "lat": -13.83,
+      "lon": -171.76
+     },
+     {
+      "aksi": "kunci",
+      "frame": 85,
+      "durasi": 15
+     },
+     {
+      "aksi": "zoom-in",
+      "frame": 100,
+      "durasi": 55,
+      "zoom": 32
+     }
+    ],
+    "sorot": [
+     {
+      "kode": "WSM",
+      "isi": "#e8483f",
+      "mulaiFrame": 140
+     }
+    ],
+    "pin": [
+     {
+      "lat": -13.83,
+      "lon": -171.76,
+      "label": "SAMOA",
+      "mulaiFrame": 150
+     }
+    ],
+    "awal": {
+     "lat": 10,
+     "lon": 60,
+     "zoom": 1
+    }
+   }
+  },
+  {
+   "id": "adegan-4",
+   "bagianNaskah": "ajakan",
+   "mulaiFrame": 423,
+   "durasiFrame": 119,
+   "voiceover": "Yang mau ikut loncat hari, follow dan like dulu. Oke, lanjut.",
+   "latar": "latar-pantai",
+   "elemen": [
+    {
+     "id": "warga-4",
+     "aset": "warga",
+     "x": 420,
+     "y": 1180,
+     "skala": 1.25,
+     "rotasi": 0,
+     "lapisan": 3,
+     "cermin": false,
+     "masuk": {
+      "animasi": "geser-bawah",
+      "frame": 0,
+      "durasi": 12
+     },
+     "gerak": [
+      {
+       "animasi": "goyang",
+       "bagian": "warga-lengan-kanan",
+       "kecepatan": 1.6,
+       "kekuatan": 25
+      },
+      {
+       "animasi": "goyang",
+       "bagian": "warga-lengan-kiri",
+       "kecepatan": 1.6,
+       "kekuatan": 25
+      }
+     ],
+     "pindah": [
+      {
+       "frame": 0,
+       "x": 420,
+       "y": 1180
+      },
+      {
+       "frame": 24,
+       "x": 420,
+       "y": 1180
+      },
+      {
+       "frame": 36,
+       "x": 420,
+       "y": 980
+      },
+      {
+       "frame": 48,
+       "x": 420,
+       "y": 1180
+      },
+      {
+       "frame": 72,
+       "x": 420,
+       "y": 1180
+      },
+      {
+       "frame": 84,
+       "x": 420,
+       "y": 980
+      },
+      {
+       "frame": 96,
+       "x": 420,
+       "y": 1180
+      }
+     ],
+     "keluar": null
+    },
+    {
+     "id": "jempol-4",
+     "aset": "jempol",
+     "x": 800,
+     "y": 820,
+     "skala": 0.8,
+     "rotasi": 0,
+     "lapisan": 4,
+     "cermin": false,
+     "masuk": {
+      "animasi": "pop",
+      "frame": 40,
+      "durasi": 12
+     },
+     "gerak": [
+      {
+       "animasi": "denyut",
+       "bagian": null,
+       "kecepatan": 1.4,
+       "kekuatan": 1
+      }
+     ],
+     "pindah": null,
+     "keluar": null
+    }
+   ],
+   "teksLayar": [
+    {
+     "teks": "FOLLOW + LIKE",
+     "mulaiFrame": 36,
+     "durasiFrame": 83,
+     "posisi": "atas",
+     "gaya": "judul",
+     "animasi": "pop"
+    }
+   ],
+   "sfx": [],
+   "transisi": {
+    "jenis": "fade",
+    "durasiFrame": 6
+   }
+  },
+  {
+   "id": "adegan-5",
+   "bagianNaskah": "isi",
+   "mulaiFrame": 542,
+   "durasiFrame": 185,
+   "voiceover": "Penyebabnya garis tanggal internasional. Ini garis khayalan, pembatas antara hari ini dan besok.",
+   "latar": "#141233",
+   "elemen": [],
+   "teksLayar": [
+    {
+     "teks": "GARIS TANGGAL",
+     "mulaiFrame": 8,
+     "durasiFrame": 111,
+     "posisi": "atas",
+     "gaya": "judul",
+     "animasi": "pop"
+    },
+    {
+     "teks": "BESOK",
+     "mulaiFrame": 114,
+     "durasiFrame": 71,
+     "posisi": {
+      "x": 270,
+      "y": 1330
+     },
+     "gaya": "judul",
+     "animasi": "pop"
+    },
+    {
+     "teks": "HARI INI",
+     "mulaiFrame": 133,
+     "durasiFrame": 52,
+     "posisi": {
+      "x": 800,
+      "y": 1330
+     },
+     "gaya": "judul",
+     "animasi": "pop"
+    }
+   ],
+   "sfx": [],
+   "transisi": {
+    "jenis": "fade",
+    "durasiFrame": 6
+   },
+   "globe": {
+    "urutan": [
+     {
+      "aksi": "zoom-in",
+      "frame": 0,
+      "durasi": 45,
+      "zoom": 6
+     }
+    ],
+    "sorot": [
+     {
+      "kode": "WSM",
+      "isi": "#e8483f",
+      "mulaiFrame": 0
+     }
+    ],
+    "pin": [
+     {
+      "lat": -13.83,
+      "lon": -171.76,
+      "label": "SAMOA",
+      "mulaiFrame": 40
+     }
+    ],
+    "awal": {
+     "lat": -13.83,
+     "lon": -171.76,
+     "zoom": 32
+    },
+    "garisTanggal": {
+     "dari": [
+      [
+       180,
+       -2
+      ],
+      [
+       -174.2,
+       -8
+      ],
+      [
+       -173.8,
+       -12
+      ],
+      [
+       -173.8,
+       -16
+      ],
+      [
+       -175.0,
+       -22
+      ],
+      [
+       -178,
+       -34
+      ]
+     ],
+     "ke": [
+      [
+       180,
+       -2
+      ],
+      [
+       -174.2,
+       -8
+      ],
+      [
+       -173.8,
+       -12
+      ],
+      [
+       -173.8,
+       -16
+      ],
+      [
+       -175.0,
+       -22
+      ],
+      [
+       -178,
+       -34
+      ]
+     ],
+     "mulaiFrame": 0,
+     "durasi": 1
+    }
+   }
+  },
+  {
+   "id": "adegan-6",
+   "bagianNaskah": "isi",
+   "mulaiFrame": 727,
+   "durasiFrame": 181,
+   "voiceover": "Dulu Samoa ada di sisi timurnya. Padahal mereka banyak dagang sama Australia dan Selandia Baru.",
+   "latar": "#141233",
+   "elemen": [],
+   "teksLayar": [
+    {
+     "teks": "PARTNER DAGANG",
+     "mulaiFrame": 99,
+     "durasiFrame": 82,
+     "posisi": "atas",
+     "gaya": "judul",
+     "animasi": "pop"
+    }
+   ],
+   "sfx": [],
+   "transisi": {
+    "jenis": "potong",
+    "durasiFrame": 0
+   },
+   "globe": {
+    "urutan": [
+     {
+      "aksi": "zoom-out",
+      "frame": 0,
+      "durasi": 30
+     },
+     {
+      "aksi": "ke-lokasi",
+      "frame": 30,
+      "durasi": 40,
+      "lat": -28,
+      "lon": 170
+     },
+     {
+      "aksi": "zoom-in",
+      "frame": 70,
+      "durasi": 25,
+      "zoom": 1.45
+     }
+    ],
+    "sorot": [
+     {
+      "kode": "WSM",
+      "isi": "#e8483f",
+      "mulaiFrame": 0
+     },
+     {
+      "kode": "AUS",
+      "isi": "#ffd93b",
+      "mulaiFrame": 108
+     },
+     {
+      "kode": "NZL",
+      "isi": "#e8483f",
+      "mulaiFrame": 133
+     }
+    ],
+    "pin": [
+     {
+      "lat": -13.83,
+      "lon": -171.76,
+      "label": "SAMOA",
+      "mulaiFrame": 0
+     },
+     {
+      "lat": -25.0,
+      "lon": 134.0,
+      "label": "AUSTRALIA",
+      "mulaiFrame": 108
+     },
+     {
+      "lat": -42.0,
+      "lon": 173.0,
+      "label": "SELANDIA BARU",
+      "mulaiFrame": 133
+     }
+    ],
+    "awal": {
+     "lat": -13.83,
+     "lon": -171.76,
+     "zoom": 6
+    },
+    "garisTanggal": {
+     "dari": [
+      [
+       180,
+       -2
+      ],
+      [
+       -174.2,
+       -8
+      ],
+      [
+       -173.8,
+       -12
+      ],
+      [
+       -173.8,
+       -16
+      ],
+      [
+       -175.0,
+       -22
+      ],
+      [
+       -178,
+       -34
+      ]
+     ],
+     "ke": [
+      [
+       180,
+       -2
+      ],
+      [
+       -174.2,
+       -8
+      ],
+      [
+       -173.8,
+       -12
+      ],
+      [
+       -173.8,
+       -16
+      ],
+      [
+       -175.0,
+       -22
+      ],
+      [
+       -178,
+       -34
+      ]
+     ],
+     "mulaiFrame": 0,
+     "durasi": 1
+    }
+   }
+  },
+  {
+   "id": "adegan-7",
+   "bagianNaskah": "isi",
+   "mulaiFrame": 908,
+   "durasiFrame": 204,
+   "voiceover": "Akibatnya ribet. Pas Samoa masih Jumat, di sana udah Sabtu. Seminggu, hari kerja barengnya cuma empat.",
+   "latar": "latar-kantor",
+   "elemen": [
+    {
+     "id": "warga-7",
+     "aset": "warga",
+     "x": 290,
+     "y": 1150,
+     "skala": 1.0,
+     "rotasi": 0,
+     "lapisan": 3,
+     "cermin": false,
+     "masuk": {
+      "animasi": "geser-kiri",
+      "frame": 0,
+      "durasi": 12
+     },
+     "gerak": [
+      {
+       "animasi": "goyang",
+       "bagian": "warga-kepala",
+       "kecepatan": 1.0,
+       "kekuatan": 5
+      }
+     ],
+     "pindah": null,
+     "keluar": null
+    },
+    {
+     "id": "dagang-7",
+     "aset": "pedagang",
+     "x": 790,
+     "y": 1150,
+     "skala": 1.0,
+     "rotasi": 0,
+     "lapisan": 3,
+     "cermin": false,
+     "masuk": {
+      "animasi": "geser-kanan",
+      "frame": 6,
+      "durasi": 12
+     },
+     "gerak": [
+      {
+       "animasi": "goyang",
+       "bagian": "pedagang-kepala",
+       "kecepatan": 1.0,
+       "kekuatan": 5
+      }
+     ],
+     "pindah": null,
+     "keluar": null
+    },
+    {
+     "id": "tanya-7",
+     "aset": "tanda-tanya",
+     "x": 540,
+     "y": 830,
+     "skala": 0.55,
+     "rotasi": 0,
+     "lapisan": 4,
+     "cermin": false,
+     "masuk": {
+      "animasi": "pop",
+      "frame": 91,
+      "durasi": 12
+     },
+     "gerak": [
+      {
+       "animasi": "goyang",
+       "bagian": null,
+       "kecepatan": 1.5,
+       "kekuatan": 12
+      }
+     ],
+     "pindah": null,
+     "keluar": null
+    }
+   ],
+   "teksLayar": [
+    {
+     "teks": "JUMAT",
+     "mulaiFrame": 71,
+     "durasiFrame": 133,
+     "posisi": {
+      "x": 290,
+      "y": 760
+     },
+     "gaya": "judul",
+     "animasi": "pop"
+    },
+    {
+     "teks": "SABTU",
+     "mulaiFrame": 106,
+     "durasiFrame": 98,
+     "posisi": {
+      "x": 790,
+      "y": 760
+     },
+     "gaya": "judul",
+     "animasi": "pop"
+    },
+    {
+     "teks": "BARENG CUMA 4 HARI",
+     "mulaiFrame": 163,
+     "durasiFrame": 41,
+     "posisi": "atas",
+     "gaya": "judul",
+     "animasi": "pop"
+    }
+   ],
+   "sfx": [],
+   "transisi": {
+    "jenis": "fade",
+    "durasiFrame": 6
+   }
+  },
+  {
+   "id": "adegan-8",
+   "bagianNaskah": "isi",
+   "mulaiFrame": 1112,
+   "durasiFrame": 166,
+   "voiceover": "Jadi garisnya dibelokin. Begitu Kamis tengah malam, Samoa langsung masuk ke hari Sabtu.",
+   "latar": "#141233",
+   "elemen": [],
+   "teksLayar": [
+    {
+     "teks": "29 DESEMBER 2011",
+     "mulaiFrame": 6,
+     "durasiFrame": 160,
+     "posisi": {
+      "x": 80,
+      "y": 260
+     },
+     "gaya": "lokasi",
+     "animasi": "ketik"
+    },
+    {
+     "teks": "KAMIS LANGSUNG SABTU",
+     "mulaiFrame": 109,
+     "durasiFrame": 57,
+     "posisi": "atas",
+     "gaya": "judul",
+     "animasi": "pop"
+    }
+   ],
+   "sfx": [],
+   "transisi": {
+    "jenis": "fade",
+    "durasiFrame": 6
+   },
+   "globe": {
+    "urutan": [
+     {
+      "aksi": "ke-lokasi",
+      "frame": 0,
+      "durasi": 30,
+      "lat": -14,
+      "lon": -172
+     },
+     {
+      "aksi": "zoom-in",
+      "frame": 8,
+      "durasi": 40,
+      "zoom": 9
+     }
+    ],
+    "sorot": [
+     {
+      "kode": "WSM",
+      "isi": "#e8483f",
+      "mulaiFrame": 0
+     }
+    ],
+    "pin": [
+     {
+      "lat": -13.83,
+      "lon": -171.76,
+      "label": "SAMOA",
+      "mulaiFrame": 30
+     }
+    ],
+    "awal": {
+     "lat": -28,
+     "lon": 170,
+     "zoom": 1.45
+    },
+    "garisTanggal": {
+     "dari": [
+      [
+       180,
+       -2
+      ],
+      [
+       -174.2,
+       -8
+      ],
+      [
+       -173.8,
+       -12
+      ],
+      [
+       -173.8,
+       -16
+      ],
+      [
+       -175.0,
+       -22
+      ],
+      [
+       -178,
+       -34
+      ]
+     ],
+     "ke": [
+      [
+       180,
+       -2
+      ],
+      [
+       -172.6,
+       -8
+      ],
+      [
+       -171.15,
+       -12
+      ],
+      [
+       -171.15,
+       -16
+      ],
+      [
+       -174.0,
+       -22
+      ],
+      [
+       -178,
+       -34
+      ]
+     ],
+     "mulaiFrame": 34,
+     "durasi": 45
+    }
+   }
+  },
+  {
+   "id": "adegan-9",
+   "bagianNaskah": "isi",
+   "mulaiFrame": 1278,
+   "durasiFrame": 206,
+   "voiceover": "Yang ulang tahun tanggal tiga puluh? Tahun itu tanggalnya lenyap. Tapi yang jadwalnya kerja hari itu, tetap digaji.",
+   "latar": "latar-pantai",
+   "elemen": [
+    {
+     "id": "kue-9",
+     "aset": "kue",
+     "x": 540,
+     "y": 1140,
+     "skala": 1.1,
+     "rotasi": 0,
+     "lapisan": 3,
+     "cermin": false,
+     "masuk": {
+      "animasi": "pop",
+      "frame": 0,
+      "durasi": 12
+     },
+     "gerak": [
+      {
+       "animasi": "goyang",
+       "bagian": "kue-api",
+       "kecepatan": 2.0,
+       "kekuatan": 8
+      }
+     ],
+     "pindah": null,
+     "keluar": {
+      "animasi": "pop-keluar",
+      "frame": 74,
+      "durasi": 8
+     }
+    },
+    {
+     "id": "warga-9",
+     "aset": "warga-kaget",
+     "x": 540,
+     "y": 1150,
+     "skala": 1.2,
+     "rotasi": 0,
+     "lapisan": 3,
+     "cermin": false,
+     "masuk": {
+      "animasi": "pop",
+      "frame": 82,
+      "durasi": 12
+     },
+     "gerak": [
+      {
+       "animasi": "goyang",
+       "bagian": "warga-kaget-lengan-kanan",
+       "kecepatan": 2.0,
+       "kekuatan": 30
+      }
+     ],
+     "pindah": null,
+     "keluar": null
+    },
+    {
+     "id": "gaji-9",
+     "aset": "gaji",
+     "x": 830,
+     "y": 900,
+     "skala": 0.75,
+     "rotasi": 0,
+     "lapisan": 4,
+     "cermin": false,
+     "masuk": {
+      "animasi": "pop",
+      "frame": 164,
+      "durasi": 12
+     },
+     "gerak": [
+      {
+       "animasi": "melayang",
+       "bagian": null,
+       "kecepatan": 0.9,
+       "kekuatan": 16
+      }
+     ],
+     "pindah": null,
+     "keluar": null
+    }
+   ],
+   "teksLayar": [
+    {
+     "teks": "TANGGALNYA LENYAP",
+     "mulaiFrame": 90,
+     "durasiFrame": 74,
+     "posisi": "atas",
+     "gaya": "judul",
+     "animasi": "pop"
+    },
+    {
+     "teks": "TETAP DIGAJI",
+     "mulaiFrame": 164,
+     "durasiFrame": 42,
+     "posisi": "atas",
+     "gaya": "judul",
+     "animasi": "pop"
+    }
+   ],
+   "sfx": [],
+   "transisi": {
+    "jenis": "fade",
+    "durasiFrame": 6
+   }
+  },
+  {
+   "id": "adegan-10",
+   "bagianNaskah": "isi",
+   "mulaiFrame": 1484,
+   "durasiFrame": 215,
+   "voiceover": "Makin aneh lagi, tetangganya, Samoa Amerika, nggak ikut pindah. Jaraknya deket, tapi bedanya satu hari penuh.",
+   "latar": "#141233",
+   "elemen": [],
+   "teksLayar": [
+    {
+     "teks": "BEDA 1 HARI PENUH",
+     "mulaiFrame": 172,
+     "durasiFrame": 43,
+     "posisi": "atas",
+     "gaya": "judul",
+     "animasi": "pop"
+    },
+    {
+     "teks": "SAMOA: SABTU",
+     "mulaiFrame": 107,
+     "durasiFrame": 108,
+     "posisi": {
+      "x": 270,
+      "y": 1300
+     },
+     "gaya": "label",
+     "animasi": "pop"
+    },
+    {
+     "teks": "AMERIKA: JUMAT",
+     "mulaiFrame": 118,
+     "durasiFrame": 97,
+     "posisi": {
+      "x": 800,
+      "y": 1300
+     },
+     "gaya": "label",
+     "animasi": "pop"
+    }
+   ],
+   "sfx": [],
+   "transisi": {
+    "jenis": "fade",
+    "durasiFrame": 6
+   },
+   "globe": {
+    "urutan": [
+     {
+      "aksi": "ke-lokasi",
+      "frame": 0,
+      "durasi": 20,
+      "lat": -14,
+      "lon": -171.2
+     },
+     {
+      "aksi": "zoom-in",
+      "frame": 6,
+      "durasi": 40,
+      "zoom": 30
+     }
+    ],
+    "sorot": [
+     {
+      "kode": "WSM",
+      "isi": "#e8483f",
+      "mulaiFrame": 0
+     },
+     {
+      "kode": "ASM",
+      "isi": "#7b5cd6",
+      "mulaiFrame": 43
+     }
+    ],
+    "pin": [],
+    "awal": {
+     "lat": -14,
+     "lon": -172,
+     "zoom": 9
+    },
+    "garisTanggal": {
+     "dari": [
+      [
+       180,
+       -2
+      ],
+      [
+       -172.6,
+       -8
+      ],
+      [
+       -171.15,
+       -12
+      ],
+      [
+       -171.15,
+       -16
+      ],
+      [
+       -174.0,
+       -22
+      ],
+      [
+       -178,
+       -34
+      ]
+     ],
+     "ke": [
+      [
+       180,
+       -2
+      ],
+      [
+       -172.6,
+       -8
+      ],
+      [
+       -171.15,
+       -12
+      ],
+      [
+       -171.15,
+       -16
+      ],
+      [
+       -174.0,
+       -22
+      ],
+      [
+       -178,
+       -34
+      ]
+     ],
+     "mulaiFrame": 0,
+     "durasi": 1
+    }
+   }
+  },
+  {
+   "id": "adegan-11",
+   "bagianNaskah": "twist",
+   "mulaiFrame": 1699,
+   "durasiFrame": 324,
+   "voiceover": "Dan ini yang paling gila. Tahun seribu delapan ratus sembilan puluh dua, Samoa pernah kebalikannya. Demi dagang sama Amerika, satu tanggal, empat Juli, dijalani dua kali.",
+   "latar": "latar-1892",
+   "elemen": [
+    {
+     "id": "sinar-11",
+     "aset": "sinar",
+     "x": 540,
+     "y": 1060,
+     "skala": 2.2,
+     "rotasi": 0,
+     "lapisan": 1,
+     "cermin": false,
+     "masuk": {
+      "animasi": "zoom-in",
+      "frame": 51,
+      "durasi": 12
+     },
+     "gerak": [
+      {
+       "animasi": "putar",
+       "bagian": "sinar-kipas",
+       "kecepatan": 0.05,
+       "kekuatan": 1
+      }
+     ],
+     "pindah": null,
+     "keluar": null
+    },
+    {
+     "id": "tuan-11",
+     "aset": "tuan-1892",
+     "x": 540,
+     "y": 1160,
+     "skala": 1.15,
+     "rotasi": 0,
+     "lapisan": 3,
+     "cermin": false,
+     "masuk": {
+      "animasi": "geser-bawah",
+      "frame": 4,
+      "durasi": 14
+     },
+     "gerak": [
+      {
+       "animasi": "goyang",
+       "bagian": "tuan-1892-lengan-kanan",
+       "kecepatan": 1.0,
+       "kekuatan": 22
+      }
+     ],
+     "pindah": [
+      {
+       "frame": 0,
+       "x": 540,
+       "y": 1160
+      },
+      {
+       "frame": 221,
+       "x": 540,
+       "y": 1160
+      },
+      {
+       "frame": 233,
+       "x": 540,
+       "y": 1270
+      }
+     ],
+     "keluar": null
+    },
+    {
+     "id": "kapal-11",
+     "aset": "kapal",
+     "x": 880,
+     "y": 1300,
+     "skala": 0.7,
+     "rotasi": 0,
+     "lapisan": 4,
+     "cermin": false,
+     "masuk": {
+      "animasi": "geser-kanan",
+      "frame": 145,
+      "durasi": 16
+     },
+     "gerak": [
+      {
+       "animasi": "goyang",
+       "bagian": "kapal-badan",
+       "kecepatan": 0.6,
+       "kekuatan": 4
+      }
+     ],
+     "pindah": null,
+     "keluar": null
+    },
+    {
+     "id": "kal-11a",
+     "aset": "kalender-4",
+     "x": 300,
+     "y": 760,
+     "skala": 0.66,
+     "rotasi": 0,
+     "lapisan": 5,
+     "cermin": false,
+     "masuk": {
+      "animasi": "pop",
+      "frame": 233,
+      "durasi": 10
+     },
+     "gerak": [],
+     "pindah": null,
+     "keluar": null
+    },
+    {
+     "id": "kal-11b",
+     "aset": "kalender-4",
+     "x": 780,
+     "y": 760,
+     "skala": 0.66,
+     "rotasi": 0,
+     "lapisan": 5,
+     "cermin": false,
+     "masuk": {
+      "animasi": "pop",
+      "frame": 288,
+      "durasi": 10
+     },
+     "gerak": [],
+     "pindah": null,
+     "keluar": null
+    }
+   ],
+   "teksLayar": [
+    {
+     "teks": "SAMOA, 1892",
+     "mulaiFrame": 58,
+     "durasiFrame": 266,
+     "posisi": {
+      "x": 80,
+      "y": 260
+     },
+     "gaya": "lokasi",
+     "animasi": "ketik"
+    },
+    {
+     "teks": "KEBALIKANNYA!",
+     "mulaiFrame": 97,
+     "durasiFrame": 97,
+     "posisi": "atas",
+     "gaya": "judul",
+     "animasi": "pop"
+    },
+    {
+     "teks": "4 JULI DUA KALI",
+     "mulaiFrame": 288,
+     "durasiFrame": 36,
+     "posisi": "atas",
+     "gaya": "judul",
+     "animasi": "pop"
+    }
+   ],
+   "sfx": [],
+   "transisi": {
+    "jenis": "fade",
+    "durasiFrame": 6
+   }
+  },
+  {
+   "id": "adegan-12",
+   "bagianNaskah": "cta",
+   "mulaiFrame": 2023,
+   "durasiFrame": 169,
+   "voiceover": "Komen KURANG ANEH kalau mau negara aneh lainnya. Soalnya, bayangin aja kamu...",
+   "latar": "latar-kamar",
+   "elemen": [
+    {
+     "id": "kasur-12",
+     "aset": "kasur",
+     "x": 540,
+     "y": 1150,
+     "skala": 1.8,
+     "rotasi": 0,
+     "lapisan": 2,
+     "cermin": false,
+     "masuk": null,
+     "gerak": [
+      {
+       "animasi": "napas",
+       "bagian": "kasur-selimut",
+       "kecepatan": 0.5,
+       "kekuatan": 1
+      }
+     ],
+     "pindah": null,
+     "keluar": null
+    },
+    {
+     "id": "komen-12",
+     "aset": "komentar",
+     "x": 790,
+     "y": 720,
+     "skala": 0.75,
+     "rotasi": 0,
+     "lapisan": 4,
+     "cermin": false,
+     "masuk": {
+      "animasi": "pop",
+      "frame": 4,
+      "durasi": 12
+     },
+     "gerak": [
+      {
+       "animasi": "denyut",
+       "bagian": "komentar-titik",
+       "kecepatan": 1.5,
+       "kekuatan": 2
+      }
+     ],
+     "pindah": null,
+     "keluar": {
+      "animasi": "pop-keluar",
+      "frame": 118,
+      "durasi": 8
+     }
+    }
+   ],
+   "teksLayar": [
+    {
+     "teks": "KOMEN KURANG ANEH",
+     "mulaiFrame": 2,
+     "durasiFrame": 126,
+     "posisi": "atas",
+     "gaya": "judul",
+     "animasi": "pop"
+    }
+   ],
+   "sfx": [],
+   "transisi": {
+    "jenis": "potong",
+    "durasiFrame": 0
+   }
+  }
+ ],
+ "subtitle": [
+  {
+   "teks": "Tidur hari Kamis",
+   "mulaiFrame": 0,
+   "selesaiFrame": 32,
+   "kataKunci": [
+    "Kamis"
+   ]
+  },
+  {
+   "teks": "bangun-bangun udah Sabtu",
+   "mulaiFrame": 32,
+   "selesaiFrame": 91,
+   "kataKunci": [
+    "Sabtu"
+   ]
+  },
+  {
+   "teks": "Dan yang terakhir",
+   "mulaiFrame": 91,
+   "selesaiFrame": 131,
+   "kataKunci": [
+    "terakhir"
+   ]
+  },
+  {
+   "teks": "lebih nggak masuk akal",
+   "mulaiFrame": 131,
+   "selesaiFrame": 171,
+   "kataKunci": [
+    "akal"
+   ]
+  },
+  {
+   "teks": "Ini beneran kejadian di Samoa",
+   "mulaiFrame": 171,
+   "selesaiFrame": 231,
+   "kataKunci": [
+    "Samoa"
+   ]
+  },
+  {
+   "teks": "negara kecil di Samudra Pasifik",
+   "mulaiFrame": 231,
+   "selesaiFrame": 291,
+   "kataKunci": [
+    "Pasifik"
+   ]
+  },
+  {
+   "teks": "Tahun 2011",
+   "mulaiFrame": 297,
+   "selesaiFrame": 335,
+   "kataKunci": [
+    "2011"
+   ]
+  },
+  {
+   "teks": "tanggal 30 Desember",
+   "mulaiFrame": 335,
+   "selesaiFrame": 374,
+   "kataKunci": [
+    "30"
+   ]
+  },
+  {
+   "teks": "dihapus dari kalender",
+   "mulaiFrame": 374,
+   "selesaiFrame": 423,
+   "kataKunci": [
+    "dihapus"
+   ]
+  },
+  {
+   "teks": "Yang mau ikut loncat hari",
+   "mulaiFrame": 423,
+   "selesaiFrame": 469,
+   "kataKunci": [
+    "loncat"
+   ]
+  },
+  {
+   "teks": "follow dan like dulu",
+   "mulaiFrame": 469,
+   "selesaiFrame": 516,
+   "kataKunci": [
+    "follow"
+   ]
+  },
+  {
+   "teks": "Oke, lanjut",
+   "mulaiFrame": 516,
+   "selesaiFrame": 542,
+   "kataKunci": [
+    "lanjut"
+   ]
+  },
+  {
+   "teks": "Penyebabnya garis tanggal",
+   "mulaiFrame": 542,
+   "selesaiFrame": 586,
+   "kataKunci": [
+    "garis"
+   ]
+  },
+  {
+   "teks": "internasional",
+   "mulaiFrame": 586,
+   "selesaiFrame": 620,
+   "kataKunci": [
+    "internasional"
+   ]
+  },
+  {
+   "teks": "Ini garis khayalan",
+   "mulaiFrame": 620,
+   "selesaiFrame": 654,
+   "kataKunci": [
+    "khayalan"
+   ]
+  },
+  {
+   "teks": "pembatas antara",
+   "mulaiFrame": 654,
+   "selesaiFrame": 678,
+   "kataKunci": [
+    "pembatas"
+   ]
+  },
+  {
+   "teks": "hari ini dan besok",
+   "mulaiFrame": 678,
+   "selesaiFrame": 727,
+   "kataKunci": [
+    "besok"
+   ]
+  },
+  {
+   "teks": "Dulu Samoa ada",
+   "mulaiFrame": 727,
+   "selesaiFrame": 761,
+   "kataKunci": [
+    "Samoa"
+   ]
+  },
+  {
+   "teks": "di sisi timurnya",
+   "mulaiFrame": 761,
+   "selesaiFrame": 792,
+   "kataKunci": [
+    "timurnya"
+   ]
+  },
+  {
+   "teks": "Padahal mereka banyak dagang",
+   "mulaiFrame": 792,
+   "selesaiFrame": 844,
+   "kataKunci": [
+    "dagang"
+   ]
+  },
+  {
+   "teks": "sama Australia",
+   "mulaiFrame": 844,
+   "selesaiFrame": 867,
+   "kataKunci": [
+    "Australia"
+   ]
+  },
+  {
+   "teks": "dan Selandia Baru",
+   "mulaiFrame": 867,
+   "selesaiFrame": 908,
+   "kataKunci": [
+    "Selandia"
+   ]
+  },
+  {
+   "teks": "Akibatnya ribet",
+   "mulaiFrame": 908,
+   "selesaiFrame": 951,
+   "kataKunci": [
+    "ribet"
+   ]
+  },
+  {
+   "teks": "Pas Samoa masih Jumat",
+   "mulaiFrame": 951,
+   "selesaiFrame": 994,
+   "kataKunci": [
+    "Jumat"
+   ]
+  },
+  {
+   "teks": "di sana udah Sabtu",
+   "mulaiFrame": 994,
+   "selesaiFrame": 1032,
+   "kataKunci": [
+    "Sabtu"
+   ]
+  },
+  {
+   "teks": "Seminggu",
+   "mulaiFrame": 1032,
+   "selesaiFrame": 1055,
+   "kataKunci": [
+    "Seminggu"
+   ]
+  },
+  {
+   "teks": "hari kerja barengnya",
+   "mulaiFrame": 1055,
+   "selesaiFrame": 1084,
+   "kataKunci": [
+    "kerja"
+   ]
+  },
+  {
+   "teks": "cuma 4",
+   "mulaiFrame": 1084,
+   "selesaiFrame": 1112,
+   "kataKunci": [
+    "4"
+   ]
+  },
+  {
+   "teks": "Jadi garisnya dibelokin",
+   "mulaiFrame": 1112,
+   "selesaiFrame": 1169,
+   "kataKunci": [
+    "dibelokin"
+   ]
+  },
+  {
+   "teks": "Begitu Kamis tengah malam",
+   "mulaiFrame": 1169,
+   "selesaiFrame": 1214,
+   "kataKunci": [
+    "malam"
+   ]
+  },
+  {
+   "teks": "Samoa langsung masuk",
+   "mulaiFrame": 1214,
+   "selesaiFrame": 1244,
+   "kataKunci": [
+    "langsung"
+   ]
+  },
+  {
+   "teks": "ke hari Sabtu",
+   "mulaiFrame": 1244,
+   "selesaiFrame": 1278,
+   "kataKunci": [
+    "Sabtu"
+   ]
+  },
+  {
+   "teks": "Yang ulang tahun tanggal 30",
+   "mulaiFrame": 1278,
+   "selesaiFrame": 1335,
+   "kataKunci": [
+    "30"
+   ]
+  },
+  {
+   "teks": "Tahun itu tanggalnya lenyap",
+   "mulaiFrame": 1335,
+   "selesaiFrame": 1390,
+   "kataKunci": [
+    "lenyap"
+   ]
+  },
+  {
+   "teks": "Tapi yang jadwalnya",
+   "mulaiFrame": 1390,
+   "selesaiFrame": 1422,
+   "kataKunci": [
+    "jadwalnya"
+   ]
+  },
+  {
+   "teks": "kerja hari itu",
+   "mulaiFrame": 1422,
+   "selesaiFrame": 1453,
+   "kataKunci": [
+    "kerja"
+   ]
+  },
+  {
+   "teks": "tetap digaji",
+   "mulaiFrame": 1453,
+   "selesaiFrame": 1484,
+   "kataKunci": [
+    "digaji"
+   ]
+  },
+  {
+   "teks": "Makin aneh lagi",
+   "mulaiFrame": 1484,
+   "selesaiFrame": 1522,
+   "kataKunci": [
+    "aneh"
+   ]
+  },
+  {
+   "teks": "tetangganya, Samoa Amerika",
+   "mulaiFrame": 1522,
+   "selesaiFrame": 1575,
+   "kataKunci": [
+    "Amerika"
+   ]
+  },
+  {
+   "teks": "nggak ikut pindah",
+   "mulaiFrame": 1575,
+   "selesaiFrame": 1606,
+   "kataKunci": [
+    "pindah"
+   ]
+  },
+  {
+   "teks": "Jaraknya deket",
+   "mulaiFrame": 1606,
+   "selesaiFrame": 1639,
+   "kataKunci": [
+    "deket"
+   ]
+  },
+  {
+   "teks": "tapi bedanya 1 hari penuh",
+   "mulaiFrame": 1639,
+   "selesaiFrame": 1699,
+   "kataKunci": [
+    "hari"
+   ]
+  },
+  {
+   "teks": "Dan ini yang paling gila",
+   "mulaiFrame": 1699,
+   "selesaiFrame": 1751,
+   "kataKunci": [
+    "gila"
+   ]
+  },
+  {
+   "teks": "Tahun 1892",
+   "mulaiFrame": 1751,
+   "selesaiFrame": 1821,
+   "kataKunci": [
+    "1892"
+   ]
+  },
+  {
+   "teks": "Samoa pernah kebalikannya",
+   "mulaiFrame": 1821,
+   "selesaiFrame": 1873,
+   "kataKunci": [
+    "kebalikannya"
+   ]
+  },
+  {
+   "teks": "Demi dagang sama Amerika",
+   "mulaiFrame": 1873,
+   "selesaiFrame": 1928,
+   "kataKunci": [
+    "Amerika"
+   ]
+  },
+  {
+   "teks": "satu tanggal, 4 Juli",
+   "mulaiFrame": 1928,
+   "selesaiFrame": 1974,
+   "kataKunci": [
+    "Juli"
+   ]
+  },
+  {
+   "teks": "dijalani 2 kali",
+   "mulaiFrame": 1974,
+   "selesaiFrame": 2023,
+   "kataKunci": [
+    "2"
+   ]
+  },
+  {
+   "teks": "Komen KURANG ANEH",
+   "mulaiFrame": 2023,
+   "selesaiFrame": 2061,
+   "kataKunci": [
+    "ANEH"
+   ]
+  },
+  {
+   "teks": "kalau mau negara aneh lainnya",
+   "mulaiFrame": 2061,
+   "selesaiFrame": 2111,
+   "kataKunci": [
+    "negara"
+   ]
+  },
+  {
+   "teks": "Soalnya",
+   "mulaiFrame": 2111,
+   "selesaiFrame": 2137,
+   "kataKunci": [
+    "Soalnya"
+   ]
+  },
+  {
+   "teks": "bayangin aja kamu...",
+   "mulaiFrame": 2137,
+   "selesaiFrame": 2177,
+   "kataKunci": [
+    "bayangin"
+   ]
+  }
+ ]
+}

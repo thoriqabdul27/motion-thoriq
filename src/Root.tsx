@@ -6,6 +6,7 @@ import propsCuku from "../props/remotion-props-cukulangkang.json";
 import propsSemut from "../props/remotion-props-semut-mogok.json";
 import propsSakit from "../props/remotion-props-tanpa-rasa-sakit.json";
 import propsLubang from "../props/remotion-props-lubang-tembus-bumi.json";
+import propsSamoa from "../props/remotion-props-samoa-hilang-sehari.json";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -54,6 +55,15 @@ export const RemotionRoot: React.FC = () => {
         width={propsLubang.meta.lebar}
         height={propsLubang.meta.tinggi}
         defaultProps={propsLubang as unknown as VideoProps}
+      />
+      <Composition
+        id="SamoaHilangSehari"
+        component={Video}
+        durationInFrames={propsSamoa.meta.durasiFrame}
+        fps={propsSamoa.meta.fps}
+        width={propsSamoa.meta.lebar}
+        height={propsSamoa.meta.tinggi}
+        defaultProps={propsSamoa as unknown as VideoProps}
       />
     </>
   );

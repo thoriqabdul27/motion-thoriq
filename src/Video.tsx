@@ -15,7 +15,10 @@ import {
 import { Audio } from "@remotion/media";
 import type { CSSProperties } from "react";
 import { loadFont } from "@remotion/google-fonts/Nunito";
+import { loadFont as loadAnton } from "@remotion/google-fonts/Anton";
+import { Globe, type GlobeSpec } from "./Globe";
 
+const { fontFamily: ANTON } = loadAnton("normal", { weights: ["400"], subsets: ["latin"] });
 const { fontFamily: SOFT_FONT } = loadFont("normal", { weights: ["600", "700", "800"], subsets: ["latin"] });
 
 /* ---------- Types (mengikuti props/remotion-props.json) ---------- */
@@ -34,6 +37,7 @@ type Adegan = {
   id: string; mulaiFrame: number; durasiFrame: number; latar: string;
   elemen: Elemen[]; teksLayar: Teks[];
   transisi: { jenis: string; durasiFrame: number };
+  globe?: GlobeSpec | null;
 };
 type Subtitle = { teks: string; mulaiFrame: number; selesaiFrame: number; kataKunci: string[] };
 type Aset = { id: string; file: string };
@@ -193,8 +197,10 @@ const Item: React.FC<{ el: Elemen; frame: number; fps: number }> = ({ el, frame,
 const TeksLayar: React.FC<{ tx: Teks; frame: number; fps: number }> = ({ tx, frame, fps }) => {
   const { palet } = useProps();
   const soft = useSoft();
+  const kartun = useProps().meta.tema === "kartun";
   const local = frame - tx.mulaiFrame;
   if (local < 0 || local > tx.durasiFrame) return null;
+  if (kartun) return <TeksKartun tx={tx} local={local} fps={fps} />;
   if (soft) {
     const inn = interpolate(local, [0, 22], [0, 1], { extrapolateRight: "clamp", easing: ease });
     const outn = interpolate(local, [tx.durasiFrame - 16, tx.durasiFrame], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
@@ -248,11 +254,41 @@ const TeksLayar: React.FC<{ tx: Teks; frame: number; fps: number }> = ({ tx, fra
   );
 };
 
+/* ---------- Teks gaya kartun: kuning per kata, kotak lokasi diketik ---------- */
+const TeksKartun: React.FC<{ tx: Teks; local: number; fps: number }> = ({ tx, local, fps }) => {
+  const { palet } = useProps();
+  const out = interpolate(local, [tx.durasiFrame - 6, tx.durasiFrame], [1, 0], { extrapolateLeft: "clamp" });
+  if (tx.gaya === "lokasi") {
+    const n = tx.animasi === "ketik" ? Math.floor(local * 0.8) : tx.teks.length;
+    return (
+      <div style={{ position: "absolute", left: 50, top: 260, zIndex: 50, opacity: out, fontFamily: "Menlo, 'Courier New', monospace",
+        fontWeight: 700, fontSize: 40, color: "#fff", background: "rgba(20,18,40,0.82)", borderLeft: `12px solid ${palet.aksen}`, padding: "16px 28px" }}>
+        {tx.teks.slice(0, n)}
+      </div>
+    );
+  }
+  const pos: CSSProperties =
+    typeof tx.posisi === "object" ? { left: tx.posisi.x, top: tx.posisi.y }
+      : tx.posisi === "tengah" ? { left: 540, top: 960 }
+        : tx.posisi === "bawah" ? { left: 540, top: 1360 } : { left: 540, top: 470 };
+  const size = { judul: 120, label: 72, angka: 200 }[tx.gaya] ?? 100;
+  return (
+    <div style={{ position: "absolute", ...pos, zIndex: 50, width: "max-content", maxWidth: 1000, textAlign: "center", opacity: out,
+      transform: "translate(-50%, -50%)", fontFamily: ANTON, fontSize: size, lineHeight: 1.15, textTransform: "uppercase",
+      color: tx.gaya === "label" ? "#ffffff" : palet.aksen, WebkitTextStroke: `${tx.gaya === "label" ? 14 : 20}px ${palet.gelap}`, paintOrder: "stroke fill" }}>
+      {tx.teks.split(" ").map((w, i) => {
+        const s = spring({ frame: local - i * 4, fps, durationInFrames: 12, config: { damping: 11 } });
+        return <span key={i} style={{ display: "inline-block", margin: "0 0.14em", transform: `scale(${s})`, opacity: Math.min(1, s * 2) }}>{w}</span>;
+      })}
+    </div>
+  );
+};
+
 /* ---------- Adegan + transisi ---------- */
 const SceneView: React.FC<{ scene: Adegan }> = ({ scene }) => {
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
-  const { aset } = useProps();
+  const { aset, palet } = useProps();
   const soft = useSoft();
   const bg = aset.find((a) => a.id === scene.latar);
   const cssBg = !bg && (scene.latar.startsWith("#") || scene.latar.startsWith("linear-gradient")) ? scene.latar : undefined;
@@ -272,6 +308,7 @@ const SceneView: React.FC<{ scene: Adegan }> = ({ scene }) => {
       {cssBg && <AbsoluteFill style={{ background: cssBg }} />}
       {bg && <BgImage file={bg.file} w={width} h={height} />}
       {soft && <Ambient frame={frame} total={total} />}
+      {scene.globe && <Globe spec={scene.globe} palet={palet} font={ANTON} />}
       {scene.elemen.map((el) => (
         <Item key={el.id} el={el} frame={frame} fps={fps} />
       ))}
