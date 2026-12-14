@@ -1,0 +1,2052 @@
+{
+ "meta": {
+  "judul": "Tikus bermedali emas",
+  "folder": "paket-reels-tikus-ranjau",
+  "akun": "@freaknfact",
+  "bahasa": "id",
+  "gayaVisual": "Kartun sejarah × globe",
+  "tema": "kartun",
+  "font": "Anton",
+  "pengisiSuara": "Bang Pateng",
+  "fps": 30,
+  "lebar": 1080,
+  "tinggi": 1920,
+  "durasiDetik": 73.0,
+  "durasiFrame": 2190
+ },
+ "palet": {
+  "latar": "#8fd3f4",
+  "utama": "#2f8fd6",
+  "aksen": "#ffd93b",
+  "gelap": "#23203a",
+  "terang": "#ffffff"
+ },
+ "audio": {
+  "voiceover": null,
+  "musik": null,
+  "volumeMusik": 0.15
+ },
+ "aset": [
+  {
+   "id": "aroma",
+   "file": "paket-reels-tikus-ranjau/karakter/aroma.svg",
+   "jenis": "properti",
+   "bagian": [
+    "aroma-isi"
+   ]
+  },
+  {
+   "id": "kilau",
+   "file": "paket-reels-tikus-ranjau/karakter/kilau.svg",
+   "jenis": "properti",
+   "bagian": [
+    "kilau-a",
+    "kilau-b",
+    "kilau-c"
+   ]
+  },
+  {
+   "id": "komentar",
+   "file": "paket-reels-tikus-ranjau/karakter/komentar.svg",
+   "jenis": "properti",
+   "bagian": [
+    "komentar-balon",
+    "komentar-titik"
+   ]
+  },
+  {
+   "id": "latar-angkasa",
+   "file": "paket-reels-tikus-ranjau/karakter/latar-angkasa.svg",
+   "jenis": "latar",
+   "bagian": []
+  },
+  {
+   "id": "latar-ladang",
+   "file": "paket-reels-tikus-ranjau/karakter/latar-ladang.svg",
+   "jenis": "latar",
+   "bagian": []
+  },
+  {
+   "id": "latar-panggung",
+   "file": "paket-reels-tikus-ranjau/karakter/latar-panggung.svg",
+   "jenis": "latar",
+   "bagian": []
+  },
+  {
+   "id": "latar-tenis",
+   "file": "paket-reels-tikus-ranjau/karakter/latar-tenis.svg",
+   "jenis": "latar",
+   "bagian": []
+  },
+  {
+   "id": "medali",
+   "file": "paket-reels-tikus-ranjau/karakter/medali.svg",
+   "jenis": "properti",
+   "bagian": [
+    "medali-isi"
+   ]
+  },
+  {
+   "id": "paku",
+   "file": "paket-reels-tikus-ranjau/karakter/paku.svg",
+   "jenis": "properti",
+   "bagian": [
+    "paku-isi"
+   ]
+  },
+  {
+   "id": "petugas",
+   "file": "paket-reels-tikus-ranjau/karakter/petugas.svg",
+   "jenis": "karakter",
+   "bagian": [
+    "petugas-kaki",
+    "petugas-badan",
+    "petugas-kepala",
+    "petugas-alat"
+   ]
+  },
+  {
+   "id": "pisang",
+   "file": "paket-reels-tikus-ranjau/karakter/pisang.svg",
+   "jenis": "properti",
+   "bagian": [
+    "pisang-isi"
+   ]
+  },
+  {
+   "id": "ranjau",
+   "file": "paket-reels-tikus-ranjau/karakter/ranjau.svg",
+   "jenis": "properti",
+   "bagian": [
+    "ranjau-isi"
+   ]
+  },
+  {
+   "id": "ronin",
+   "file": "paket-reels-tikus-ranjau/karakter/ronin.svg",
+   "jenis": "karakter",
+   "bagian": [
+    "ronin-ekor",
+    "ronin-badan",
+    "ronin-kepala",
+    "ronin-telinga",
+    "ronin-mata"
+   ]
+  },
+  {
+   "id": "siluet",
+   "file": "paket-reels-tikus-ranjau/karakter/siluet.svg",
+   "jenis": "karakter",
+   "bagian": [
+    "siluet-cahaya",
+    "siluet-badan"
+   ]
+  },
+  {
+   "id": "sinar",
+   "file": "paket-reels-tikus-ranjau/karakter/sinar.svg",
+   "jenis": "properti",
+   "bagian": [
+    "sinar-kipas"
+   ]
+  },
+  {
+   "id": "tanda-tanya",
+   "file": "paket-reels-tikus-ranjau/karakter/tanda-tanya.svg",
+   "jenis": "properti",
+   "bagian": [
+    "tanda-tanya-isi"
+   ]
+  },
+  {
+   "id": "tikus-medali",
+   "file": "paket-reels-tikus-ranjau/karakter/tikus-medali.svg",
+   "jenis": "karakter",
+   "bagian": [
+    "tikus-medali-ekor",
+    "tikus-medali-badan",
+    "tikus-medali-kepala",
+    "tikus-medali-telinga",
+    "tikus-medali-mata"
+   ]
+  },
+  {
+   "id": "tikus",
+   "file": "paket-reels-tikus-ranjau/karakter/tikus.svg",
+   "jenis": "karakter",
+   "bagian": [
+    "tikus-ekor",
+    "tikus-badan",
+    "tikus-kepala",
+    "tikus-telinga",
+    "tikus-mata"
+   ]
+  }
+ ],
+ "adegan": [
+  {
+   "id": "adegan-1",
+   "bagianNaskah": "hook",
+   "mulaiFrame": 0,
+   "durasiFrame": 150,
+   "voiceover": "Kamu pikir tikus cuma hama? Aku punya medali emas.",
+   "latar": "latar-panggung",
+   "elemen": [
+    {
+     "id": "sinar",
+     "aset": "sinar",
+     "x": 540,
+     "y": 1030,
+     "skala": 2.3,
+     "rotasi": 0,
+     "lapisan": 1,
+     "cermin": false,
+     "masuk": {
+      "animasi": "zoom-in",
+      "frame": 0,
+      "durasi": 12
+     },
+     "gerak": [
+      {
+       "animasi": "putar",
+       "bagian": "sinar-kipas",
+       "kecepatan": 0.05,
+       "kekuatan": 1
+      }
+     ],
+     "pindah": null,
+     "keluar": null
+    },
+    {
+     "id": "magawa",
+     "aset": "tikus-medali",
+     "x": 540,
+     "y": 1080,
+     "skala": 1.65,
+     "rotasi": 0,
+     "lapisan": 3,
+     "cermin": false,
+     "masuk": {
+      "animasi": "pop",
+      "frame": 0,
+      "durasi": 8
+     },
+     "gerak": [
+      {
+       "animasi": "napas",
+       "bagian": null,
+       "kecepatan": 0.6,
+       "kekuatan": 1
+      },
+      {
+       "animasi": "goyang",
+       "bagian": "tikus-medali-ekor",
+       "kecepatan": 1.2,
+       "kekuatan": 7
+      },
+      {
+       "animasi": "goyang",
+       "bagian": "tikus-medali-kepala",
+       "kecepatan": 0.5,
+       "kekuatan": 3
+      },
+      {
+       "animasi": "kedip",
+       "bagian": "tikus-medali-mata",
+       "kecepatan": 0.4,
+       "kekuatan": 1
+      }
+     ],
+     "pindah": null,
+     "keluar": null
+    },
+    {
+     "id": "kilau",
+     "aset": "kilau",
+     "x": 540,
+     "y": 960,
+     "skala": 1.8,
+     "rotasi": 0,
+     "lapisan": 6,
+     "cermin": false,
+     "masuk": {
+      "animasi": "pop",
+      "frame": 20,
+      "durasi": 10
+     },
+     "gerak": [
+      {
+       "animasi": "denyut",
+       "bagian": null,
+       "kecepatan": 1.5,
+       "kekuatan": 1
+      }
+     ],
+     "pindah": null,
+     "keluar": null
+    }
+   ],
+   "teksLayar": [
+    {
+     "teks": "CUMA HAMA?",
+     "mulaiFrame": 0,
+     "durasiFrame": 70,
+     "posisi": "atas",
+     "gaya": "judul",
+     "animasi": "pop"
+    },
+    {
+     "teks": "MEDALI EMAS",
+     "mulaiFrame": 72,
+     "durasiFrame": 78,
+     "posisi": "atas",
+     "gaya": "judul",
+     "animasi": "pop"
+    }
+   ],
+   "sfx": [],
+   "transisi": {
+    "jenis": "fade",
+    "durasiFrame": 8
+   }
+  },
+  {
+   "id": "adegan-2",
+   "bagianNaskah": "janji",
+   "mulaiFrame": 150,
+   "durasiFrame": 120,
+   "voiceover": "Tapi akhir ceritaku menyakiti egoku.",
+   "latar": "latar-panggung",
+   "elemen": [
+    {
+     "id": "magawa",
+     "aset": "tikus",
+     "x": 540,
+     "y": 1100,
+     "skala": 1.55,
+     "rotasi": 0,
+     "lapisan": 3,
+     "cermin": false,
+     "masuk": null,
+     "gerak": [
+      {
+       "animasi": "napas",
+       "bagian": null,
+       "kecepatan": 0.6,
+       "kekuatan": 1
+      },
+      {
+       "animasi": "goyang",
+       "bagian": "tikus-ekor",
+       "kecepatan": 1.2,
+       "kekuatan": 7
+      },
+      {
+       "animasi": "goyang",
+       "bagian": "tikus-kepala",
+       "kecepatan": 0.5,
+       "kekuatan": 3
+      },
+      {
+       "animasi": "kedip",
+       "bagian": "tikus-mata",
+       "kecepatan": 0.4,
+       "kekuatan": 1
+      }
+     ],
+     "pindah": null,
+     "keluar": null
+    },
+    {
+     "id": "tanya",
+     "aset": "tanda-tanya",
+     "x": 850,
+     "y": 760,
+     "skala": 0.7,
+     "rotasi": 0,
+     "lapisan": 5,
+     "cermin": false,
+     "masuk": {
+      "animasi": "pop",
+      "frame": 45,
+      "durasi": 12
+     },
+     "gerak": [
+      {
+       "animasi": "melayang",
+       "bagian": null,
+       "kecepatan": 0.7,
+       "kekuatan": 14
+      }
+     ],
+     "pindah": null,
+     "keluar": null
+    }
+   ],
+   "teksLayar": [
+    {
+     "teks": "SAMPAI HABIS YA",
+     "mulaiFrame": 10,
+     "durasiFrame": 105,
+     "posisi": "atas",
+     "gaya": "judul",
+     "animasi": "pop"
+    }
+   ],
+   "sfx": [],
+   "transisi": {
+    "jenis": "fade",
+    "durasiFrame": 8
+   }
+  },
+  {
+   "id": "adegan-3",
+   "bagianNaskah": "bukti",
+   "mulaiFrame": 270,
+   "durasiFrame": 240,
+   "voiceover": "Namaku Magawa. Tikus raksasa Afrika. Lahir di Tanzania. Dikirim ke Kamboja.",
+   "latar": "latar-angkasa",
+   "elemen": [
+    {
+     "id": "magawa",
+     "aset": "tikus",
+     "x": 850,
+     "y": 1280,
+     "skala": 0.7,
+     "rotasi": 0,
+     "lapisan": 4,
+     "cermin": false,
+     "masuk": {
+      "animasi": "geser-bawah",
+      "frame": 0,
+      "durasi": 12
+     },
+     "gerak": [
+      {
+       "animasi": "napas",
+       "bagian": null,
+       "kecepatan": 0.6,
+       "kekuatan": 1
+      },
+      {
+       "animasi": "goyang",
+       "bagian": "tikus-ekor",
+       "kecepatan": 1.2,
+       "kekuatan": 7
+      },
+      {
+       "animasi": "goyang",
+       "bagian": "tikus-kepala",
+       "kecepatan": 0.5,
+       "kekuatan": 3
+      },
+      {
+       "animasi": "kedip",
+       "bagian": "tikus-mata",
+       "kecepatan": 0.4,
+       "kekuatan": 1
+      }
+     ],
+     "pindah": null,
+     "keluar": null
+    }
+   ],
+   "teksLayar": [
+    {
+     "teks": "MAGAWA",
+     "mulaiFrame": 4,
+     "durasiFrame": 70,
+     "posisi": "atas",
+     "gaya": "judul",
+     "animasi": "pop"
+    },
+    {
+     "teks": "TANZANIA, 2014",
+     "mulaiFrame": 62,
+     "durasiFrame": 72,
+     "posisi": "atas",
+     "gaya": "lokasi",
+     "animasi": "ketik"
+    },
+    {
+     "teks": "KAMBOJA, 2016",
+     "mulaiFrame": 170,
+     "durasiFrame": 70,
+     "posisi": "atas",
+     "gaya": "lokasi",
+     "animasi": "ketik"
+    }
+   ],
+   "sfx": [],
+   "transisi": {
+    "jenis": "fade",
+    "durasiFrame": 8
+   },
+   "globe": {
+    "awal": {
+     "lat": 10,
+     "lon": -20,
+     "zoom": 1
+    },
+    "urutan": [
+     {
+      "aksi": "putar",
+      "frame": 0,
+      "durasi": 22,
+      "kecepatan": 0.25
+     },
+     {
+      "aksi": "ke-lokasi",
+      "lat": -6.4,
+      "lon": 34.9,
+      "frame": 22,
+      "durasi": 24
+     },
+     {
+      "aksi": "kunci",
+      "frame": 46,
+      "durasi": 8
+     },
+     {
+      "aksi": "zoom-in",
+      "frame": 56,
+      "durasi": 22,
+      "zoom": 3
+     },
+     {
+      "aksi": "zoom-out",
+      "frame": 126,
+      "durasi": 18
+     },
+     {
+      "aksi": "ke-lokasi",
+      "lat": 12.6,
+      "lon": 104.9,
+      "frame": 144,
+      "durasi": 26
+     },
+     {
+      "aksi": "kunci",
+      "frame": 170,
+      "durasi": 8
+     },
+     {
+      "aksi": "zoom-in",
+      "frame": 180,
+      "durasi": 24,
+      "zoom": 4.5
+     }
+    ],
+    "sorot": [
+     {
+      "kode": "TZA",
+      "isi": "#e8483f",
+      "mulaiFrame": 70
+     },
+     {
+      "kode": "KHM",
+      "isi": "#e8483f",
+      "mulaiFrame": 192
+     }
+    ],
+    "pin": [
+     {
+      "lat": -6.4,
+      "lon": 34.9,
+      "label": "TANZANIA",
+      "mulaiFrame": 76
+     },
+     {
+      "lat": 12.6,
+      "lon": 104.9,
+      "label": "KAMBOJA",
+      "mulaiFrame": 200
+     }
+    ]
+   }
+  },
+  {
+   "id": "adegan-4",
+   "bagianNaskah": "isi",
+   "mulaiFrame": 510,
+   "durasiFrame": 210,
+   "voiceover": "Di sana, tanahnya menyimpan maut. Jutaan peledak. Sisa perang lama.",
+   "latar": "latar-ladang",
+   "elemen": [
+    {
+     "id": "magawa",
+     "aset": "tikus",
+     "x": 300,
+     "y": 1330,
+     "skala": 0.95,
+     "rotasi": 0,
+     "lapisan": 4,
+     "cermin": false,
+     "masuk": {
+      "animasi": "geser-kiri",
+      "frame": 0,
+      "durasi": 16
+     },
+     "gerak": [
+      {
+       "animasi": "napas",
+       "bagian": null,
+       "kecepatan": 0.6,
+       "kekuatan": 1
+      },
+      {
+       "animasi": "goyang",
+       "bagian": "tikus-ekor",
+       "kecepatan": 1.2,
+       "kekuatan": 7
+      },
+      {
+       "animasi": "goyang",
+       "bagian": "tikus-kepala",
+       "kecepatan": 0.5,
+       "kekuatan": 3
+      },
+      {
+       "animasi": "kedip",
+       "bagian": "tikus-mata",
+       "kecepatan": 0.4,
+       "kekuatan": 1
+      }
+     ],
+     "pindah": null,
+     "keluar": null
+    },
+    {
+     "id": "ranjau1",
+     "aset": "ranjau",
+     "x": 760,
+     "y": 1420,
+     "skala": 0.55,
+     "rotasi": 0,
+     "lapisan": 3,
+     "cermin": false,
+     "masuk": {
+      "animasi": "tumbuh",
+      "frame": 45,
+      "durasi": 14
+     },
+     "gerak": [
+      {
+       "animasi": "denyut",
+       "bagian": null,
+       "kecepatan": 1.2,
+       "kekuatan": 1
+      }
+     ],
+     "pindah": null,
+     "keluar": null
+    },
+    {
+     "id": "ranjau2",
+     "aset": "ranjau",
+     "x": 560,
+     "y": 1260,
+     "skala": 0.34,
+     "rotasi": 0,
+     "lapisan": 2,
+     "cermin": false,
+     "masuk": {
+      "animasi": "tumbuh",
+      "frame": 95,
+      "durasi": 14
+     },
+     "gerak": [
+      {
+       "animasi": "denyut",
+       "bagian": null,
+       "kecepatan": 1.2,
+       "kekuatan": 1
+      }
+     ],
+     "pindah": null,
+     "keluar": null
+    },
+    {
+     "id": "ranjau3",
+     "aset": "ranjau",
+     "x": 880,
+     "y": 1210,
+     "skala": 0.3,
+     "rotasi": 0,
+     "lapisan": 2,
+     "cermin": false,
+     "masuk": {
+      "animasi": "tumbuh",
+      "frame": 108,
+      "durasi": 14
+     },
+     "gerak": [
+      {
+       "animasi": "denyut",
+       "bagian": null,
+       "kecepatan": 1.2,
+       "kekuatan": 1
+      }
+     ],
+     "pindah": null,
+     "keluar": null
+    }
+   ],
+   "teksLayar": [
+    {
+     "teks": "TANAH MAUT",
+     "mulaiFrame": 20,
+     "durasiFrame": 80,
+     "posisi": "atas",
+     "gaya": "judul",
+     "animasi": "pop"
+    },
+    {
+     "teks": "JUTAAN PELEDAK",
+     "mulaiFrame": 105,
+     "durasiFrame": 100,
+     "posisi": "atas",
+     "gaya": "judul",
+     "animasi": "pop"
+    }
+   ],
+   "sfx": [],
+   "transisi": {
+    "jenis": "fade",
+    "durasiFrame": 8
+   }
+  },
+  {
+   "id": "adegan-5",
+   "bagianNaskah": "isi",
+   "mulaiFrame": 720,
+   "durasiFrame": 270,
+   "voiceover": "Manusia pakai detektor logam. Ketemu paku, berhenti. Aku? Cuma mencium bau peledaknya.",
+   "latar": "latar-ladang",
+   "elemen": [
+    {
+     "id": "petugas",
+     "aset": "petugas",
+     "x": 330,
+     "y": 1190,
+     "skala": 1.2,
+     "rotasi": 0,
+     "lapisan": 3,
+     "cermin": false,
+     "masuk": {
+      "animasi": "geser-kiri",
+      "frame": 0,
+      "durasi": 14
+     },
+     "gerak": [
+      {
+       "animasi": "goyang",
+       "bagian": "petugas-alat",
+       "kecepatan": 0.9,
+       "kekuatan": 6
+      }
+     ],
+     "pindah": null,
+     "keluar": {
+      "animasi": "zoom-out",
+      "frame": 150,
+      "durasi": 12
+     }
+    },
+    {
+     "id": "paku",
+     "aset": "paku",
+     "x": 800,
+     "y": 1360,
+     "skala": 0.55,
+     "rotasi": 0,
+     "lapisan": 4,
+     "cermin": false,
+     "masuk": {
+      "animasi": "pop",
+      "frame": 72,
+      "durasi": 10
+     },
+     "gerak": [
+      {
+       "animasi": "goyang",
+       "bagian": null,
+       "kecepatan": 2,
+       "kekuatan": 8
+      }
+     ],
+     "pindah": null,
+     "keluar": {
+      "animasi": "zoom-out",
+      "frame": 150,
+      "durasi": 12
+     }
+    },
+    {
+     "id": "magawa",
+     "aset": "tikus",
+     "x": 370,
+     "y": 1190,
+     "skala": 1.35,
+     "rotasi": 0,
+     "lapisan": 4,
+     "cermin": false,
+     "masuk": {
+      "animasi": "geser-kiri",
+      "frame": 158,
+      "durasi": 16
+     },
+     "gerak": [
+      {
+       "animasi": "napas",
+       "bagian": null,
+       "kecepatan": 0.6,
+       "kekuatan": 1
+      },
+      {
+       "animasi": "goyang",
+       "bagian": "tikus-ekor",
+       "kecepatan": 1.2,
+       "kekuatan": 7
+      },
+      {
+       "animasi": "goyang",
+       "bagian": "tikus-kepala",
+       "kecepatan": 0.5,
+       "kekuatan": 3
+      },
+      {
+       "animasi": "kedip",
+       "bagian": "tikus-mata",
+       "kecepatan": 0.4,
+       "kekuatan": 1
+      }
+     ],
+     "pindah": null,
+     "keluar": null
+    },
+    {
+     "id": "aroma",
+     "aset": "aroma",
+     "x": 790,
+     "y": 1200,
+     "skala": 0.85,
+     "rotasi": 0,
+     "lapisan": 3,
+     "cermin": false,
+     "masuk": {
+      "animasi": "muncul",
+      "frame": 185,
+      "durasi": 14
+     },
+     "gerak": [
+      {
+       "animasi": "melayang",
+       "bagian": null,
+       "kecepatan": 1,
+       "kekuatan": 18
+      },
+      {
+       "animasi": "bersinar",
+       "bagian": null,
+       "kecepatan": 1,
+       "kekuatan": 1
+      }
+     ],
+     "pindah": null,
+     "keluar": null
+    },
+    {
+     "id": "ranjau",
+     "aset": "ranjau",
+     "x": 800,
+     "y": 1430,
+     "skala": 0.5,
+     "rotasi": 0,
+     "lapisan": 2,
+     "cermin": false,
+     "masuk": {
+      "animasi": "tumbuh",
+      "frame": 178,
+      "durasi": 12
+     },
+     "gerak": [],
+     "pindah": null,
+     "keluar": null
+    }
+   ],
+   "teksLayar": [
+    {
+     "teks": "DETEKTOR LOGAM",
+     "mulaiFrame": 8,
+     "durasiFrame": 62,
+     "posisi": "atas",
+     "gaya": "judul",
+     "animasi": "pop"
+    },
+    {
+     "teks": "CUMA PAKU",
+     "mulaiFrame": 80,
+     "durasiFrame": 65,
+     "posisi": "atas",
+     "gaya": "judul",
+     "animasi": "pop"
+    },
+    {
+     "teks": "AKU CIUM BAUNYA",
+     "mulaiFrame": 175,
+     "durasiFrame": 90,
+     "posisi": "atas",
+     "gaya": "judul",
+     "animasi": "pop"
+    }
+   ],
+   "sfx": [],
+   "transisi": {
+    "jenis": "fade",
+    "durasiFrame": 8
+   }
+  },
+  {
+   "id": "adegan-6",
+   "bagianNaskah": "isi",
+   "mulaiFrame": 990,
+   "durasiFrame": 240,
+   "voiceover": "Satu lapangan tenis. Manusia bisa butuh empat hari. Aku? Tiga puluh menit.",
+   "latar": "latar-tenis",
+   "elemen": [
+    {
+     "id": "petugas",
+     "aset": "petugas",
+     "x": 300,
+     "y": 1200,
+     "skala": 0.9,
+     "rotasi": 0,
+     "lapisan": 3,
+     "cermin": false,
+     "masuk": {
+      "animasi": "pop",
+      "frame": 55,
+      "durasi": 12
+     },
+     "gerak": [
+      {
+       "animasi": "goyang",
+       "bagian": "petugas-alat",
+       "kecepatan": 0.7,
+       "kekuatan": 6
+      }
+     ],
+     "pindah": [
+      {
+       "frame": 60,
+       "x": 300,
+       "y": 1200
+      },
+      {
+       "frame": 130,
+       "x": 360,
+       "y": 1200
+      }
+     ],
+     "keluar": null
+    },
+    {
+     "id": "magawa",
+     "aset": "tikus",
+     "x": 790,
+     "y": 1240,
+     "skala": 0.95,
+     "rotasi": 0,
+     "lapisan": 4,
+     "cermin": false,
+     "masuk": {
+      "animasi": "pop",
+      "frame": 140,
+      "durasi": 10
+     },
+     "gerak": [
+      {
+       "animasi": "getar",
+       "bagian": null,
+       "kecepatan": 1,
+       "kekuatan": 5
+      },
+      {
+       "animasi": "goyang",
+       "bagian": "tikus-ekor",
+       "kecepatan": 2.5,
+       "kekuatan": 10
+      }
+     ],
+     "pindah": [
+      {
+       "frame": 145,
+       "x": 850,
+       "y": 1180
+      },
+      {
+       "frame": 185,
+       "x": 330,
+       "y": 1420
+      },
+      {
+       "frame": 230,
+       "x": 760,
+       "y": 1420
+      }
+     ],
+     "keluar": null
+    }
+   ],
+   "teksLayar": [
+    {
+     "teks": "1 LAPANGAN TENIS",
+     "mulaiFrame": 4,
+     "durasiFrame": 55,
+     "posisi": "atas",
+     "gaya": "label",
+     "animasi": "pop"
+    },
+    {
+     "teks": "4 HARI",
+     "mulaiFrame": 70,
+     "durasiFrame": 70,
+     "posisi": "atas",
+     "gaya": "angka",
+     "animasi": "pop"
+    },
+    {
+     "teks": "30 MENIT",
+     "mulaiFrame": 170,
+     "durasiFrame": 70,
+     "posisi": "atas",
+     "gaya": "angka",
+     "animasi": "pop"
+    }
+   ],
+   "sfx": [],
+   "transisi": {
+    "jenis": "fade",
+    "durasiFrame": 8
+   }
+  },
+  {
+   "id": "adegan-7",
+   "bagianNaskah": "isi",
+   "mulaiFrame": 1230,
+   "durasiFrame": 210,
+   "voiceover": "Meledak kalau kuinjak? Tidak. Badanku terlalu ringan. Upahku? Pisang.",
+   "latar": "latar-ladang",
+   "elemen": [
+    {
+     "id": "magawa",
+     "aset": "tikus",
+     "x": 540,
+     "y": 1100,
+     "skala": 1.25,
+     "rotasi": 0,
+     "lapisan": 3,
+     "cermin": false,
+     "masuk": null,
+     "gerak": [
+      {
+       "animasi": "napas",
+       "bagian": null,
+       "kecepatan": 0.6,
+       "kekuatan": 1
+      },
+      {
+       "animasi": "goyang",
+       "bagian": "tikus-ekor",
+       "kecepatan": 1.2,
+       "kekuatan": 7
+      },
+      {
+       "animasi": "goyang",
+       "bagian": "tikus-kepala",
+       "kecepatan": 0.5,
+       "kekuatan": 3
+      },
+      {
+       "animasi": "kedip",
+       "bagian": "tikus-mata",
+       "kecepatan": 0.4,
+       "kekuatan": 1
+      }
+     ],
+     "pindah": null,
+     "keluar": null
+    },
+    {
+     "id": "ranjau",
+     "aset": "ranjau",
+     "x": 540,
+     "y": 1420,
+     "skala": 0.95,
+     "rotasi": 0,
+     "lapisan": 2,
+     "cermin": false,
+     "masuk": null,
+     "gerak": [],
+     "pindah": null,
+     "keluar": null
+    },
+    {
+     "id": "pisang",
+     "aset": "pisang",
+     "x": 810,
+     "y": 1000,
+     "skala": 0.75,
+     "rotasi": 0,
+     "lapisan": 5,
+     "cermin": false,
+     "masuk": {
+      "animasi": "pop",
+      "frame": 160,
+      "durasi": 10
+     },
+     "gerak": [
+      {
+       "animasi": "goyang",
+       "bagian": null,
+       "kecepatan": 1.4,
+       "kekuatan": 10
+      }
+     ],
+     "pindah": null,
+     "keluar": null
+    },
+    {
+     "id": "kilau",
+     "aset": "kilau",
+     "x": 540,
+     "y": 1050,
+     "skala": 1.6,
+     "rotasi": 0,
+     "lapisan": 6,
+     "cermin": false,
+     "masuk": {
+      "animasi": "pop",
+      "frame": 165,
+      "durasi": 10
+     },
+     "gerak": [
+      {
+       "animasi": "denyut",
+       "bagian": null,
+       "kecepatan": 1.5,
+       "kekuatan": 1
+      }
+     ],
+     "pindah": null,
+     "keluar": null
+    }
+   ],
+   "teksLayar": [
+    {
+     "teks": "MELEDAK?",
+     "mulaiFrame": 2,
+     "durasiFrame": 55,
+     "posisi": "atas",
+     "gaya": "judul",
+     "animasi": "pop"
+    },
+    {
+     "teks": "TERLALU RINGAN",
+     "mulaiFrame": 65,
+     "durasiFrame": 75,
+     "posisi": "atas",
+     "gaya": "judul",
+     "animasi": "pop"
+    },
+    {
+     "teks": "UPAH: PISANG",
+     "mulaiFrame": 150,
+     "durasiFrame": 60,
+     "posisi": "atas",
+     "gaya": "judul",
+     "animasi": "pop"
+    }
+   ],
+   "sfx": [],
+   "transisi": {
+    "jenis": "fade",
+    "durasiFrame": 8
+   }
+  },
+  {
+   "id": "adegan-8",
+   "bagianNaskah": "isi",
+   "mulaiFrame": 1440,
+   "durasiFrame": 300,
+   "voiceover": "Lima tahun bertugas. Tujuh puluh satu ranjau. Tiga puluh delapan peledak lain. Lalu medali emas, tikus pertama yang dapat.",
+   "latar": "latar-panggung",
+   "elemen": [
+    {
+     "id": "sinar",
+     "aset": "sinar",
+     "x": 540,
+     "y": 1080,
+     "skala": 2.3,
+     "rotasi": 0,
+     "lapisan": 1,
+     "cermin": false,
+     "masuk": {
+      "animasi": "zoom-in",
+      "frame": 185,
+      "durasi": 12
+     },
+     "gerak": [
+      {
+       "animasi": "putar",
+       "bagian": "sinar-kipas",
+       "kecepatan": 0.05,
+       "kekuatan": 1
+      }
+     ],
+     "pindah": null,
+     "keluar": null
+    },
+    {
+     "id": "magawa",
+     "aset": "tikus",
+     "x": 540,
+     "y": 1110,
+     "skala": 1.45,
+     "rotasi": 0,
+     "lapisan": 3,
+     "cermin": false,
+     "masuk": null,
+     "gerak": [
+      {
+       "animasi": "napas",
+       "bagian": null,
+       "kecepatan": 0.6,
+       "kekuatan": 1
+      },
+      {
+       "animasi": "goyang",
+       "bagian": "tikus-ekor",
+       "kecepatan": 1.2,
+       "kekuatan": 7
+      },
+      {
+       "animasi": "goyang",
+       "bagian": "tikus-kepala",
+       "kecepatan": 0.5,
+       "kekuatan": 3
+      },
+      {
+       "animasi": "kedip",
+       "bagian": "tikus-mata",
+       "kecepatan": 0.4,
+       "kekuatan": 1
+      }
+     ],
+     "pindah": null,
+     "keluar": {
+      "animasi": "zoom-out",
+      "frame": 188,
+      "durasi": 10
+     }
+    },
+    {
+     "id": "juara",
+     "aset": "tikus-medali",
+     "x": 540,
+     "y": 1110,
+     "skala": 1.6,
+     "rotasi": 0,
+     "lapisan": 4,
+     "cermin": false,
+     "masuk": {
+      "animasi": "pop",
+      "frame": 196,
+      "durasi": 10
+     },
+     "gerak": [
+      {
+       "animasi": "napas",
+       "bagian": null,
+       "kecepatan": 0.6,
+       "kekuatan": 1
+      },
+      {
+       "animasi": "goyang",
+       "bagian": "tikus-medali-ekor",
+       "kecepatan": 1.2,
+       "kekuatan": 7
+      },
+      {
+       "animasi": "goyang",
+       "bagian": "tikus-medali-kepala",
+       "kecepatan": 0.5,
+       "kekuatan": 3
+      },
+      {
+       "animasi": "kedip",
+       "bagian": "tikus-medali-mata",
+       "kecepatan": 0.4,
+       "kekuatan": 1
+      }
+     ],
+     "pindah": null,
+     "keluar": null
+    },
+    {
+     "id": "medali",
+     "aset": "medali",
+     "x": 850,
+     "y": 760,
+     "skala": 0.6,
+     "rotasi": 0,
+     "lapisan": 5,
+     "cermin": false,
+     "masuk": {
+      "animasi": "geser-atas",
+      "frame": 200,
+      "durasi": 14
+     },
+     "gerak": [
+      {
+       "animasi": "goyang",
+       "bagian": null,
+       "kecepatan": 0.8,
+       "kekuatan": 9
+      }
+     ],
+     "pindah": null,
+     "keluar": null
+    },
+    {
+     "id": "kilau",
+     "aset": "kilau",
+     "x": 540,
+     "y": 950,
+     "skala": 1.9,
+     "rotasi": 0,
+     "lapisan": 6,
+     "cermin": false,
+     "masuk": {
+      "animasi": "pop",
+      "frame": 210,
+      "durasi": 10
+     },
+     "gerak": [
+      {
+       "animasi": "denyut",
+       "bagian": null,
+       "kecepatan": 1.5,
+       "kekuatan": 1
+      }
+     ],
+     "pindah": null,
+     "keluar": null
+    }
+   ],
+   "teksLayar": [
+    {
+     "teks": "5 TAHUN",
+     "mulaiFrame": 4,
+     "durasiFrame": 45,
+     "posisi": "atas",
+     "gaya": "label",
+     "animasi": "pop"
+    },
+    {
+     "teks": "71 RANJAU",
+     "mulaiFrame": 55,
+     "durasiFrame": 62,
+     "posisi": "atas",
+     "gaya": "angka",
+     "animasi": "pop"
+    },
+    {
+     "teks": "+38 PELEDAK",
+     "mulaiFrame": 122,
+     "durasiFrame": 62,
+     "posisi": "atas",
+     "gaya": "angka",
+     "animasi": "pop"
+    },
+    {
+     "teks": "TIKUS PERTAMA",
+     "mulaiFrame": 228,
+     "durasiFrame": 70,
+     "posisi": "atas",
+     "gaya": "judul",
+     "animasi": "pop"
+    }
+   ],
+   "sfx": [],
+   "transisi": {
+    "jenis": "fade",
+    "durasiFrame": 8
+   }
+  },
+  {
+   "id": "adegan-9",
+   "bagianNaskah": "twist",
+   "mulaiFrame": 1740,
+   "durasiFrame": 240,
+   "voiceover": "Kamu pikir aku yang terhebat? Salah. Juniorku, Ronin. Seratus sembilan ranjau.",
+   "latar": "latar-panggung",
+   "elemen": [
+    {
+     "id": "magawa",
+     "aset": "tikus-medali",
+     "x": 540,
+     "y": 1100,
+     "skala": 1.5,
+     "rotasi": 0,
+     "lapisan": 3,
+     "cermin": false,
+     "masuk": null,
+     "gerak": [
+      {
+       "animasi": "napas",
+       "bagian": null,
+       "kecepatan": 0.6,
+       "kekuatan": 1
+      },
+      {
+       "animasi": "goyang",
+       "bagian": "tikus-medali-ekor",
+       "kecepatan": 1.2,
+       "kekuatan": 7
+      },
+      {
+       "animasi": "goyang",
+       "bagian": "tikus-medali-kepala",
+       "kecepatan": 0.5,
+       "kekuatan": 3
+      },
+      {
+       "animasi": "kedip",
+       "bagian": "tikus-medali-mata",
+       "kecepatan": 0.4,
+       "kekuatan": 1
+      }
+     ],
+     "pindah": null,
+     "keluar": {
+      "animasi": "zoom-out",
+      "frame": 96,
+      "durasi": 10
+     }
+    },
+    {
+     "id": "siluet",
+     "aset": "siluet",
+     "x": 540,
+     "y": 1090,
+     "skala": 1.6,
+     "rotasi": 0,
+     "lapisan": 4,
+     "cermin": false,
+     "masuk": {
+      "animasi": "zoom-in",
+      "frame": 100,
+      "durasi": 12
+     },
+     "gerak": [],
+     "pindah": null,
+     "keluar": {
+      "animasi": "hilang",
+      "frame": 136,
+      "durasi": 8
+     }
+    },
+    {
+     "id": "sinar",
+     "aset": "sinar",
+     "x": 540,
+     "y": 1070,
+     "skala": 2.4,
+     "rotasi": 0,
+     "lapisan": 1,
+     "cermin": false,
+     "masuk": {
+      "animasi": "zoom-in",
+      "frame": 140,
+      "durasi": 12
+     },
+     "gerak": [
+      {
+       "animasi": "putar",
+       "bagian": "sinar-kipas",
+       "kecepatan": 0.05,
+       "kekuatan": 1
+      }
+     ],
+     "pindah": null,
+     "keluar": null
+    },
+    {
+     "id": "ronin",
+     "aset": "ronin",
+     "x": 540,
+     "y": 1100,
+     "skala": 1.65,
+     "rotasi": 0,
+     "lapisan": 5,
+     "cermin": false,
+     "masuk": {
+      "animasi": "pop",
+      "frame": 142,
+      "durasi": 10
+     },
+     "gerak": [
+      {
+       "animasi": "napas",
+       "bagian": null,
+       "kecepatan": 0.6,
+       "kekuatan": 1
+      },
+      {
+       "animasi": "goyang",
+       "bagian": "ronin-ekor",
+       "kecepatan": 1.2,
+       "kekuatan": 7
+      },
+      {
+       "animasi": "goyang",
+       "bagian": "ronin-kepala",
+       "kecepatan": 0.5,
+       "kekuatan": 3
+      },
+      {
+       "animasi": "kedip",
+       "bagian": "ronin-mata",
+       "kecepatan": 0.4,
+       "kekuatan": 1
+      }
+     ],
+     "pindah": null,
+     "keluar": null
+    },
+    {
+     "id": "kilau",
+     "aset": "kilau",
+     "x": 540,
+     "y": 960,
+     "skala": 1.9,
+     "rotasi": 0,
+     "lapisan": 6,
+     "cermin": false,
+     "masuk": {
+      "animasi": "pop",
+      "frame": 150,
+      "durasi": 10
+     },
+     "gerak": [
+      {
+       "animasi": "denyut",
+       "bagian": null,
+       "kecepatan": 1.5,
+       "kekuatan": 1
+      }
+     ],
+     "pindah": null,
+     "keluar": null
+    }
+   ],
+   "teksLayar": [
+    {
+     "teks": "AKU TERHEBAT?",
+     "mulaiFrame": 0,
+     "durasiFrame": 75,
+     "posisi": "atas",
+     "gaya": "judul",
+     "animasi": "pop"
+    },
+    {
+     "teks": "SALAH.",
+     "mulaiFrame": 80,
+     "durasiFrame": 45,
+     "posisi": "atas",
+     "gaya": "judul",
+     "animasi": "pop"
+    },
+    {
+     "teks": "RONIN",
+     "mulaiFrame": 145,
+     "durasiFrame": 40,
+     "posisi": "atas",
+     "gaya": "judul",
+     "animasi": "pop"
+    },
+    {
+     "teks": "109 RANJAU",
+     "mulaiFrame": 188,
+     "durasiFrame": 52,
+     "posisi": "atas",
+     "gaya": "angka",
+     "animasi": "pop"
+    }
+   ],
+   "sfx": [],
+   "transisi": {
+    "jenis": "fade",
+    "durasiFrame": 8
+   }
+  },
+  {
+   "id": "adegan-10",
+   "bagianNaskah": "cta",
+   "mulaiFrame": 1980,
+   "durasiFrame": 210,
+   "voiceover": "Berani jalan di belakang tikus? Kalau aku masih kurang aneh, bilang di komen.",
+   "latar": "latar-ladang",
+   "elemen": [
+    {
+     "id": "magawa",
+     "aset": "tikus-medali",
+     "x": 360,
+     "y": 1220,
+     "skala": 1.2,
+     "rotasi": 0,
+     "lapisan": 3,
+     "cermin": false,
+     "masuk": {
+      "animasi": "geser-kiri",
+      "frame": 0,
+      "durasi": 12
+     },
+     "gerak": [
+      {
+       "animasi": "napas",
+       "bagian": null,
+       "kecepatan": 0.6,
+       "kekuatan": 1
+      },
+      {
+       "animasi": "goyang",
+       "bagian": "tikus-medali-ekor",
+       "kecepatan": 1.2,
+       "kekuatan": 7
+      },
+      {
+       "animasi": "goyang",
+       "bagian": "tikus-medali-kepala",
+       "kecepatan": 0.5,
+       "kekuatan": 3
+      },
+      {
+       "animasi": "kedip",
+       "bagian": "tikus-medali-mata",
+       "kecepatan": 0.4,
+       "kekuatan": 1
+      }
+     ],
+     "pindah": null,
+     "keluar": null
+    },
+    {
+     "id": "komentar",
+     "aset": "komentar",
+     "x": 770,
+     "y": 940,
+     "skala": 0.85,
+     "rotasi": 0,
+     "lapisan": 4,
+     "cermin": false,
+     "masuk": {
+      "animasi": "pop",
+      "frame": 70,
+      "durasi": 12
+     },
+     "gerak": [
+      {
+       "animasi": "melayang",
+       "bagian": null,
+       "kecepatan": 0.8,
+       "kekuatan": 14
+      },
+      {
+       "animasi": "denyut",
+       "bagian": "komentar-titik",
+       "kecepatan": 1.5,
+       "kekuatan": 1
+      }
+     ],
+     "pindah": null,
+     "keluar": null
+    }
+   ],
+   "teksLayar": [
+    {
+     "teks": "BERANI IKUT TIKUS?",
+     "mulaiFrame": 2,
+     "durasiFrame": 208,
+     "posisi": "atas",
+     "gaya": "judul",
+     "animasi": "pop"
+    },
+    {
+     "teks": "KURANG ANEH?",
+     "mulaiFrame": 85,
+     "durasiFrame": 125,
+     "posisi": {
+      "x": 540,
+      "y": 640
+     },
+     "gaya": "label",
+     "animasi": "pop"
+    }
+   ],
+   "sfx": [],
+   "transisi": {
+    "jenis": "potong",
+    "durasiFrame": 0
+   }
+  }
+ ],
+ "subtitle": [
+  {
+   "teks": "Kamu pikir",
+   "mulaiFrame": 0,
+   "selesaiFrame": 36,
+   "kataKunci": []
+  },
+  {
+   "teks": "tikus cuma hama?",
+   "mulaiFrame": 36,
+   "selesaiFrame": 86,
+   "kataKunci": [
+    "tikus"
+   ]
+  },
+  {
+   "teks": "Aku punya medali emas",
+   "mulaiFrame": 86,
+   "selesaiFrame": 150,
+   "kataKunci": [
+    "medali"
+   ]
+  },
+  {
+   "teks": "Tapi akhir ceritaku",
+   "mulaiFrame": 150,
+   "selesaiFrame": 220,
+   "kataKunci": []
+  },
+  {
+   "teks": "menyakiti egoku",
+   "mulaiFrame": 220,
+   "selesaiFrame": 270,
+   "kataKunci": [
+    "egoku"
+   ]
+  },
+  {
+   "teks": "Namaku Magawa",
+   "mulaiFrame": 270,
+   "selesaiFrame": 317,
+   "kataKunci": [
+    "Magawa"
+   ]
+  },
+  {
+   "teks": "Tikus raksasa Afrika",
+   "mulaiFrame": 317,
+   "selesaiFrame": 381,
+   "kataKunci": [
+    "raksasa"
+   ]
+  },
+  {
+   "teks": "Lahir di Tanzania",
+   "mulaiFrame": 381,
+   "selesaiFrame": 445,
+   "kataKunci": [
+    "Tanzania"
+   ]
+  },
+  {
+   "teks": "Dikirim ke Kamboja",
+   "mulaiFrame": 445,
+   "selesaiFrame": 510,
+   "kataKunci": [
+    "Kamboja"
+   ]
+  },
+  {
+   "teks": "Di sana tanahnya",
+   "mulaiFrame": 510,
+   "selesaiFrame": 571,
+   "kataKunci": [
+    "sana"
+   ]
+  },
+  {
+   "teks": "menyimpan maut",
+   "mulaiFrame": 571,
+   "selesaiFrame": 615,
+   "kataKunci": [
+    "maut"
+   ]
+  },
+  {
+   "teks": "Jutaan peledak",
+   "mulaiFrame": 615,
+   "selesaiFrame": 659,
+   "kataKunci": [
+    "Jutaan"
+   ]
+  },
+  {
+   "teks": "Sisa perang lama",
+   "mulaiFrame": 659,
+   "selesaiFrame": 720,
+   "kataKunci": [
+    "perang"
+   ]
+  },
+  {
+   "teks": "Manusia pakai",
+   "mulaiFrame": 720,
+   "selesaiFrame": 765,
+   "kataKunci": [
+    "Manusia"
+   ]
+  },
+  {
+   "teks": "detektor logam",
+   "mulaiFrame": 765,
+   "selesaiFrame": 810,
+   "kataKunci": [
+    "detektor"
+   ]
+  },
+  {
+   "teks": "Ketemu paku berhenti",
+   "mulaiFrame": 810,
+   "selesaiFrame": 872,
+   "kataKunci": [
+    "paku"
+   ]
+  },
+  {
+   "teks": "Aku",
+   "mulaiFrame": 872,
+   "selesaiFrame": 900,
+   "kataKunci": [
+    "Aku"
+   ]
+  },
+  {
+   "teks": "Cuma mencium",
+   "mulaiFrame": 900,
+   "selesaiFrame": 945,
+   "kataKunci": [
+    "mencium"
+   ]
+  },
+  {
+   "teks": "bau peledaknya",
+   "mulaiFrame": 945,
+   "selesaiFrame": 990,
+   "kataKunci": [
+    "peledaknya"
+   ]
+  },
+  {
+   "teks": "Satu lapangan tenis",
+   "mulaiFrame": 990,
+   "selesaiFrame": 1052,
+   "kataKunci": [
+    "tenis"
+   ]
+  },
+  {
+   "teks": "Manusia bisa butuh",
+   "mulaiFrame": 1052,
+   "selesaiFrame": 1114,
+   "kataKunci": [
+    "Manusia"
+   ]
+  },
+  {
+   "teks": "empat hari",
+   "mulaiFrame": 1114,
+   "selesaiFrame": 1159,
+   "kataKunci": [
+    "empat"
+   ]
+  },
+  {
+   "teks": "Aku",
+   "mulaiFrame": 1159,
+   "selesaiFrame": 1186,
+   "kataKunci": [
+    "Aku"
+   ]
+  },
+  {
+   "teks": "30 menit",
+   "mulaiFrame": 1186,
+   "selesaiFrame": 1230,
+   "kataKunci": [
+    "30"
+   ]
+  },
+  {
+   "teks": "Meledak kalau kuinjak",
+   "mulaiFrame": 1230,
+   "selesaiFrame": 1293,
+   "kataKunci": [
+    "kuinjak"
+   ]
+  },
+  {
+   "teks": "Tidak",
+   "mulaiFrame": 1293,
+   "selesaiFrame": 1321,
+   "kataKunci": [
+    "Tidak"
+   ]
+  },
+  {
+   "teks": "Badanku terlalu ringan",
+   "mulaiFrame": 1321,
+   "selesaiFrame": 1384,
+   "kataKunci": [
+    "ringan"
+   ]
+  },
+  {
+   "teks": "Upahku",
+   "mulaiFrame": 1384,
+   "selesaiFrame": 1412,
+   "kataKunci": []
+  },
+  {
+   "teks": "Pisang",
+   "mulaiFrame": 1412,
+   "selesaiFrame": 1440,
+   "kataKunci": [
+    "Pisang"
+   ]
+  },
+  {
+   "teks": "Lima tahun bertugas",
+   "mulaiFrame": 1440,
+   "selesaiFrame": 1500,
+   "kataKunci": [
+    "Lima"
+   ]
+  },
+  {
+   "teks": "71 ranjau",
+   "mulaiFrame": 1500,
+   "selesaiFrame": 1543,
+   "kataKunci": [
+    "71"
+   ]
+  },
+  {
+   "teks": "38 peledak lain",
+   "mulaiFrame": 1543,
+   "selesaiFrame": 1603,
+   "kataKunci": [
+    "38"
+   ]
+  },
+  {
+   "teks": "Lalu medali emas",
+   "mulaiFrame": 1603,
+   "selesaiFrame": 1663,
+   "kataKunci": [
+    "medali"
+   ]
+  },
+  {
+   "teks": "tikus pertama yang dapat",
+   "mulaiFrame": 1663,
+   "selesaiFrame": 1740,
+   "kataKunci": [
+    "pertama"
+   ]
+  },
+  {
+   "teks": "Kamu pikir",
+   "mulaiFrame": 1740,
+   "selesaiFrame": 1788,
+   "kataKunci": []
+  },
+  {
+   "teks": "aku yang terhebat",
+   "mulaiFrame": 1788,
+   "selesaiFrame": 1854,
+   "kataKunci": [
+    "Aku"
+   ]
+  },
+  {
+   "teks": "Salah",
+   "mulaiFrame": 1854,
+   "selesaiFrame": 1884,
+   "kataKunci": [
+    "Salah"
+   ]
+  },
+  {
+   "teks": "Juniorku Ronin",
+   "mulaiFrame": 1884,
+   "selesaiFrame": 1932,
+   "kataKunci": [
+    "Ronin"
+   ]
+  },
+  {
+   "teks": "109 ranjau",
+   "mulaiFrame": 1932,
+   "selesaiFrame": 1980,
+   "kataKunci": [
+    "109"
+   ]
+  },
+  {
+   "teks": "Berani jalan",
+   "mulaiFrame": 1980,
+   "selesaiFrame": 2014,
+   "kataKunci": [
+    "Berani"
+   ]
+  },
+  {
+   "teks": "di belakang tikus",
+   "mulaiFrame": 2014,
+   "selesaiFrame": 2061,
+   "kataKunci": [
+    "tikus"
+   ]
+  },
+  {
+   "teks": "Kalau aku masih",
+   "mulaiFrame": 2061,
+   "selesaiFrame": 2108,
+   "kataKunci": [
+    "Aku"
+   ]
+  },
+  {
+   "teks": "kurang aneh",
+   "mulaiFrame": 2108,
+   "selesaiFrame": 2142,
+   "kataKunci": [
+    "aneh"
+   ]
+  },
+  {
+   "teks": "bilang di komen",
+   "mulaiFrame": 2142,
+   "selesaiFrame": 2190,
+   "kataKunci": [
+    "komen"
+   ]
+  }
+ ]
+}
