@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <g id="panah-udara-molekul" fill="#e8f4fb" opacity="0.45">
+    <circle cx="80" cy="140" r="12"/><circle cx="150" cy="420" r="10"/><circle cx="210" cy="300" r="9"/>
+    <circle cx="300" cy="420" r="12"/><circle cx="360" cy="180" r="10"/><circle cx="440" cy="330" r="12"/>
+    <circle cx="420" cy="460" r="9"/><circle cx="60" cy="350" r="10"/>
+  </g>
+  <g id="panah-udara-panah" fill="#ffb400">
+    <path d="M136 460V220H100L156 120L212 220H176V460Z"/>
+    <path d="M236 470V160H196L256 50L316 160H276V470Z"/>
+    <path d="M336 460V220H300L356 120L412 220H376V460Z"/>
+  </g>
+</svg>

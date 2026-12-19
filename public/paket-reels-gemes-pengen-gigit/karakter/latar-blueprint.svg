@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+  <defs>
+    <radialGradient id="latar-blueprint-cahaya" cx="50%" cy="45%" r="75%">
+      <stop offset="0" stop-color="#1d4e89"/>
+      <stop offset="1" stop-color="#0e2f5a"/>
+    </radialGradient>
+    <pattern id="latar-blueprint-grid-kecil" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#8fc1ff" stroke-opacity="0.18" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="latar-blueprint-grid-besar" width="200" height="200" patternUnits="userSpaceOnUse">
+      <path d="M200 0H0V200" fill="none" stroke="#8fc1ff" stroke-opacity="0.35" stroke-width="3"/>
+    </pattern>
+  </defs>
+  <g id="latar-blueprint-dasar">
+    <rect width="1080" height="1920" fill="url(#latar-blueprint-cahaya)"/>
+  </g>
+  <g id="latar-blueprint-grid">
+    <rect width="1080" height="1920" fill="url(#latar-blueprint-grid-kecil)"/>
+    <rect width="1080" height="1920" fill="url(#latar-blueprint-grid-besar)"/>
+  </g>
+  <g id="latar-blueprint-bingkai" fill="none" stroke="#e8f1ff" stroke-opacity="0.8">
+    <rect x="40" y="40" width="1000" height="1840" stroke-width="3"/>
+    <rect x="58" y="58" width="964" height="1804" stroke-width="1.5" stroke-dasharray="14 10"/>
+    <path d="M20 120H100M120 20V100M1060 120H980M960 20V100M20 1800H100M120 1900V1820M1060 1800H980M960 1900V1820" stroke-width="3"/>
+    <rect x="720" y="1720" width="300" height="120" stroke-width="3"/>
+    <path d="M720 1760H1020M720 1800H1020M860 1720V1840" stroke-width="2"/>
+    <path d="M100 1700H420M100 1688V1712M420 1688V1712" stroke="#ffd166" stroke-width="3"/>
+  </g>
+</svg>

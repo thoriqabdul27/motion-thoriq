@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <g id="anak-kucing-ukur" fill="none" stroke="#8fc1ff" stroke-width="2.5">
+    <path d="M150 494H362M40 112V468" stroke-dasharray="8 6"/>
+    <path d="M150 482V506M362 482V506M28 112H52M28 468H52"/>
+    <circle cx="256" cy="212" r="140" stroke-opacity="0.45" stroke-dasharray="8 6"/>
+  </g>
+  <g id="anak-kucing-ekor" data-poros="348 430" fill="none" stroke="#e8f1ff" stroke-width="6" stroke-linecap="round">
+    <path d="M348 430C420 430 460 380 440 320C432 296 410 292 404 310"/>
+  </g>
+  <g id="anak-kucing-badan" stroke="#e8f1ff" stroke-width="6" stroke-linejoin="round">
+    <path d="M168 460C140 400 160 310 256 300C352 310 372 400 344 460Z" fill="#8fc1ff" fill-opacity="0.18"/>
+    <ellipse cx="214" cy="462" rx="34" ry="20" fill="#1d4e89"/>
+    <ellipse cx="298" cy="462" rx="34" ry="20" fill="#1d4e89"/>
+    <path d="M204 462V474M224 462V474M288 462V474M308 462V474" fill="none" stroke-width="3"/>
+    <path d="M226 350Q256 372 286 350" fill="none" stroke-width="3" stroke-dasharray="6 6"/>
+  </g>
+  <g id="anak-kucing-kepala" data-poros="256 300" stroke="#e8f1ff" stroke-width="6" stroke-linejoin="round">
+    <path d="M150 170L140 66L222 120Z" fill="#8fc1ff" fill-opacity="0.18"/>
+    <path d="M362 170L372 66L290 120Z" fill="#8fc1ff" fill-opacity="0.18"/>
+    <path d="M160 150L156 96L200 126M352 150L356 96L312 126" fill="none" stroke="#ffd166" stroke-width="3"/>
+    <ellipse cx="256" cy="215" rx="128" ry="102" fill="#1d4e89"/>
+    <ellipse cx="256" cy="215" rx="128" ry="102" fill="#8fc1ff" fill-opacity="0.18"/>
+    <path d="M256 113V317M128 215H384" fill="none" stroke="#8fc1ff" stroke-width="2" stroke-dasharray="6 8" stroke-opacity="0.6"/>
+    <ellipse cx="178" cy="254" rx="22" ry="12" fill="#ffd166" fill-opacity="0.55" stroke="none"/>
+    <ellipse cx="334" cy="254" rx="22" ry="12" fill="#ffd166" fill-opacity="0.55" stroke="none"/>
+    <path d="M246 244H266L256 256Z" fill="#ffd166" stroke-width="3"/>
+    <path d="M234 264Q245 278 256 264Q267 278 278 264" fill="none" stroke-width="4" stroke-linecap="round"/>
+    <path d="M150 240L96 230M150 254L94 258M362 240L416 230M362 254L418 258" fill="none" stroke-width="3" stroke-linecap="round"/>
+    <g id="anak-kucing-mata" stroke="none">
+      <circle cx="208" cy="210" r="26" fill="#e8f1ff"/>
+      <circle cx="304" cy="210" r="26" fill="#e8f1ff"/>
+      <circle cx="212" cy="214" r="16" fill="#0e2f5a"/>
+      <circle cx="300" cy="214" r="16" fill="#0e2f5a"/>
+      <circle cx="218" cy="206" r="6" fill="#e8f1ff"/>
+      <circle cx="306" cy="206" r="6" fill="#e8f1ff"/>
+    </g>
+  </g>
+</svg>

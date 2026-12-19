@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <g id="orang-ukur" fill="none" stroke="#8fc1ff" stroke-width="2" stroke-dasharray="6 8" stroke-opacity="0.6">
+    <path d="M256 70V500M110 190H402"/>
+  </g>
+  <g id="orang-badan" stroke="#e8f1ff" stroke-width="6" stroke-linejoin="round">
+    <path d="M110 512C114 380 170 330 256 326C342 330 398 380 402 512Z" fill="#8fc1ff" fill-opacity="0.18"/>
+    <path d="M216 326L256 372L296 326" fill="none" stroke-width="4"/>
+  </g>
+  <g id="orang-kepala" data-poros="256 320" stroke="#e8f1ff" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="232" y="270" width="48" height="60" fill="#1d4e89"/>
+    <circle cx="256" cy="190" r="100" fill="#1d4e89"/>
+    <circle cx="256" cy="190" r="100" fill="#8fc1ff" fill-opacity="0.18"/>
+    <path d="M160 170C160 100 210 78 256 82C310 78 356 104 354 168C330 140 300 126 270 132C240 120 200 132 160 170Z" fill="#8fc1ff" fill-opacity="0.45"/>
+    <g id="orang-mata" fill="none" stroke-width="7">
+      <path d="M196 180L226 194L196 208"/>
+      <path d="M316 180L286 194L316 208"/>
+    </g>
+    <g id="orang-pipi" fill="#ffd166" fill-opacity="0.6" stroke="none">
+      <ellipse cx="190" cy="234" rx="20" ry="11"/>
+      <ellipse cx="322" cy="234" rx="20" ry="11"/>
+    </g>
+    <g id="orang-mulut">
+      <rect x="226" y="236" width="60" height="30" rx="10" fill="#e8f1ff" stroke-width="4"/>
+      <path d="M226 251H286M241 236V266M256 236V266M271 236V266" fill="none" stroke="#0e2f5a" stroke-width="3"/>
+    </g>
+  </g>
+  <g id="orang-tangan" stroke="#e8f1ff" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M150 400Q110 340 112 296M362 400Q402 340 400 296" fill="none"/>
+    <circle cx="112" cy="262" r="38" fill="#1d4e89"/>
+    <circle cx="112" cy="262" r="38" fill="#8fc1ff" fill-opacity="0.25"/>
+    <circle cx="400" cy="262" r="38" fill="#1d4e89"/>
+    <circle cx="400" cy="262" r="38" fill="#8fc1ff" fill-opacity="0.25"/>
+    <path d="M92 248H132M92 264H132M94 280H128M380 248H420M380 264H420M384 280H418" fill="none" stroke-width="3"/>
+    <path d="M60 220L40 208M58 262H34M60 304L40 316M452 220L472 208M454 262H478M452 304L472 316" fill="none" stroke="#ffd166" stroke-width="5"/>
+  </g>
+</svg>

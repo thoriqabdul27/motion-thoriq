@@ -42,34 +42,47 @@ type Adegan = {
 type Subtitle = { teks: string; mulaiFrame: number; selesaiFrame: number; kataKunci: string[] };
 type Aset = { id: string; file: string };
 export type VideoProps = {
-  meta: { lebar: number; tinggi: number; tema?: string; gayaVisual?: string };
+  meta: { lebar: number; tinggi: number; tema?: string; gayaVisual?: string; fps?: number; durasiFrame?: number; asetUrl?: string };
   palet: Record<string, string>;
   audio: { voiceover: string | null; musik: string | null; volumeMusik: number };
   aset: Aset[];
   adegan: Adegan[];
   subtitle: Subtitle[];
+  /** Logo akun sebagai watermark transparan di pojok kanan atas sepanjang video. */
+  logo?: string | null;
 };
 
 const Ctx = React.createContext<VideoProps | null>(null);
 const useProps = () => React.useContext(Ctx)!;
 const useSoft = () => React.useContext(Ctx)!.meta.tema === "lembut";
+
+/**
+ * Alamat file paket. Studio dan render memakai folder public (staticFile);
+ * pratinjau di aplikasi content-factory mengirim meta.asetUrl sebagai alamat dasar.
+ */
+const asetSrc = (asetUrl: string | undefined, file: string) => (asetUrl ? `${asetUrl}${file}` : staticFile(file));
+const useAsetSrc = () => {
+  const asetUrl = React.useContext(Ctx)?.meta.asetUrl;
+  return (file: string) => asetSrc(asetUrl, file);
+};
 const ease = Easing.bezier(0.22, 1, 0.36, 1);
 
 /* ---------- SVG inline, bagian-bagian bisa dianimasikan ---------- */
 const svgCache = new Map<string, string>();
 
 const useSvg = (file: string) => {
-  const [svg, setSvg] = useState<string | null>(svgCache.get(file) ?? null);
+  const src = useAsetSrc()(file);
+  const [svg, setSvg] = useState<string | null>(svgCache.get(src) ?? null);
   useEffect(() => {
-    if (svgCache.has(file)) {
-      setSvg(svgCache.get(file)!);
+    if (svgCache.has(src)) {
+      setSvg(svgCache.get(src)!);
       return;
     }
     const h = delayRender(`svg ${file}`);
-    fetch(staticFile(file))
+    fetch(src)
       .then((r) => r.text())
       .then((t) => {
-        svgCache.set(file, t);
+        svgCache.set(src, t);
         setSvg(t);
         continueRender(h);
       })
@@ -77,7 +90,7 @@ const useSvg = (file: string) => {
         console.error(e);
         continueRender(h);
       });
-  }, [file]);
+  }, [file, src]);
   return svg;
 };
 
@@ -320,7 +333,7 @@ const SceneView: React.FC<{ scene: Adegan }> = ({ scene }) => {
 };
 
 const BgImage: React.FC<{ file: string; w: number; h: number }> = ({ file, w, h }) => (
-  <Img src={staticFile(file)} width={w} height={h} style={{ position: "absolute", inset: 0 }} />
+  <Img src={useAsetSrc()(file)} width={w} height={h} style={{ position: "absolute", inset: 0 }} />
 );
 
 /* ---------- Suasana lembut: bokeh melayang + vinyet ---------- */
@@ -390,6 +403,17 @@ const Subtitles: React.FC = () => {
   );
 };
 
+/* ---------- Logo akun ---------- */
+const Logo: React.FC<{ file: string }> = ({ file }) => (
+  <Img
+    src={useAsetSrc()(file)}
+    style={{
+      position: "absolute", top: 70, right: 60, maxWidth: 280, maxHeight: 150, objectFit: "contain", zIndex: 110,
+      opacity: 0.6, filter: "drop-shadow(0 2px 6px rgba(0,0,0,0.25))",
+    }}
+  />
+);
+
 /* ---------- Komposisi utama ---------- */
 export const Video: React.FC<VideoProps> = (props) => {
   return (
@@ -401,8 +425,9 @@ export const Video: React.FC<VideoProps> = (props) => {
           </Sequence>
         ))}
         <Subtitles />
-        {props.audio.voiceover && <Audio src={staticFile(props.audio.voiceover)} />}
-        {props.audio.musik && <Audio src={staticFile(props.audio.musik)} volume={props.audio.volumeMusik} loop />}
+        {props.logo && <Logo file={props.logo} />}
+        {props.audio.voiceover && <Audio src={asetSrc(props.meta.asetUrl, props.audio.voiceover)} />}
+        {props.audio.musik && <Audio src={asetSrc(props.meta.asetUrl, props.audio.musik)} volume={props.audio.volumeMusik} loop />}
       </AbsoluteFill>
     </Ctx.Provider>
   );

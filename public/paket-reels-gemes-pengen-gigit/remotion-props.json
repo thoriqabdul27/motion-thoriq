@@ -1,0 +1,1086 @@
+{
+    "meta": {
+        "judul": "Kenapa lihat yang imut malah pengen gigit?",
+        "folder": "paket-reels-gemes-pengen-gigit",
+        "akun": "@cutesquadinc",
+        "bahasa": "id",
+        "gayaVisual": "Blueprint / sketsa",
+        "font": "Caveat",
+        "pengisiSuara": "Tanpa voiceover",
+        "fps": 30,
+        "lebar": 1080,
+        "tinggi": 1920,
+        "durasiDetik": 60,
+        "durasiFrame": 1800
+    },
+    "palet": {
+        "latar": "#1d4e89",
+        "gelap": "#0e2f5a",
+        "utama": "#8fc1ff",
+        "terang": "#e8f1ff",
+        "aksen": "#ffd166"
+    },
+    "audio": {
+        "voiceover": null,
+        "musik": null,
+        "volumeMusik": 0.15
+    },
+    "aset": [
+        {
+            "id": "latar-blueprint",
+            "file": "paket-reels-gemes-pengen-gigit/karakter/latar-blueprint.svg",
+            "jenis": "latar",
+            "bagian": [
+                "latar-blueprint-dasar",
+                "latar-blueprint-grid",
+                "latar-blueprint-bingkai"
+            ]
+        },
+        {
+            "id": "anak-kucing",
+            "file": "paket-reels-gemes-pengen-gigit/karakter/anak-kucing.svg",
+            "jenis": "karakter",
+            "bagian": [
+                "anak-kucing-ukur",
+                "anak-kucing-ekor",
+                "anak-kucing-badan",
+                "anak-kucing-kepala",
+                "anak-kucing-mata"
+            ]
+        },
+        {
+            "id": "orang",
+            "file": "paket-reels-gemes-pengen-gigit/karakter/orang.svg",
+            "jenis": "karakter",
+            "bagian": [
+                "orang-ukur",
+                "orang-badan",
+                "orang-kepala",
+                "orang-mata",
+                "orang-pipi",
+                "orang-mulut",
+                "orang-tangan"
+            ]
+        },
+        {
+            "id": "orang-terharu",
+            "file": "paket-reels-gemes-pengen-gigit/karakter/orang-terharu.svg",
+            "jenis": "karakter",
+            "bagian": [
+                "orang-terharu-ukur",
+                "orang-terharu-badan",
+                "orang-terharu-kepala",
+                "orang-terharu-air-mata",
+                "orang-terharu-kilau"
+            ]
+        },
+        {
+            "id": "plastik-gelembung",
+            "file": "paket-reels-gemes-pengen-gigit/karakter/plastik-gelembung.svg",
+            "jenis": "properti",
+            "bagian": [
+                "plastik-gelembung-ukur",
+                "plastik-gelembung-lembar",
+                "plastik-gelembung-pecah"
+            ]
+        },
+        {
+            "id": "pengukur",
+            "file": "paket-reels-gemes-pengen-gigit/karakter/pengukur.svg",
+            "jenis": "properti",
+            "bagian": [
+                "pengukur-badan",
+                "pengukur-jarum",
+                "pengukur-poros"
+            ]
+        },
+        {
+            "id": "otak",
+            "file": "paket-reels-gemes-pengen-gigit/karakter/otak.svg",
+            "jenis": "properti",
+            "bagian": [
+                "otak-garis",
+                "otak-senang",
+                "otak-emosi",
+                "otak-sinyal"
+            ]
+        },
+        {
+            "id": "timbangan",
+            "file": "paket-reels-gemes-pengen-gigit/karakter/timbangan.svg",
+            "jenis": "properti",
+            "bagian": [
+                "timbangan-ukur",
+                "timbangan-tiang",
+                "timbangan-lengan",
+                "timbangan-hati",
+                "timbangan-galak",
+                "timbangan-poros"
+            ]
+        },
+        {
+            "id": "balon-komen",
+            "file": "paket-reels-gemes-pengen-gigit/karakter/balon-komen.svg",
+            "jenis": "properti",
+            "bagian": [
+                "balon-komen-badan",
+                "balon-komen-titik",
+                "balon-komen-hati"
+            ]
+        }
+    ],
+    "adegan": [
+        {
+            "id": "adegan-1",
+            "bagianNaskah": "hook",
+            "mulaiFrame": 0,
+            "durasiFrame": 165,
+            "voiceover": "Tau nggak sih, pengen gigit yang imut itu ada nama ilmiahnya?",
+            "latar": "latar-blueprint",
+            "elemen": [
+                {
+                    "id": "kucing-hook",
+                    "aset": "anak-kucing",
+                    "x": 540,
+                    "y": 760,
+                    "skala": 1,
+                    "rotasi": 0,
+                    "lapisan": 2,
+                    "cermin": false,
+                    "masuk": {
+                        "animasi": "gambar-garis",
+                        "frame": 0,
+                        "durasi": 20
+                    },
+                    "gerak": [
+                        {
+                            "animasi": "goyang",
+                            "bagian": "anak-kucing-ekor",
+                            "kecepatan": 1.2,
+                            "kekuatan": 15
+                        },
+                        {
+                            "animasi": "kedip",
+                            "bagian": "anak-kucing-mata",
+                            "kecepatan": 0.5,
+                            "kekuatan": 1
+                        }
+                    ],
+                    "pindah": null,
+                    "keluar": null
+                },
+                {
+                    "id": "orang-gemas-hook",
+                    "aset": "orang",
+                    "x": 540,
+                    "y": 1250,
+                    "skala": 0.95,
+                    "rotasi": 0,
+                    "lapisan": 3,
+                    "cermin": false,
+                    "masuk": {
+                        "animasi": "geser-bawah",
+                        "frame": 30,
+                        "durasi": 15
+                    },
+                    "gerak": [
+                        {
+                            "animasi": "getar",
+                            "bagian": "orang-tangan",
+                            "kecepatan": 6,
+                            "kekuatan": 4
+                        },
+                        {
+                            "animasi": "denyut",
+                            "bagian": "orang-pipi",
+                            "kecepatan": 1.5,
+                            "kekuatan": 6
+                        }
+                    ],
+                    "pindah": null,
+                    "keluar": null
+                }
+            ],
+            "teksLayar": [
+                {
+                    "teks": "PENGEN GIGIT?!",
+                    "mulaiFrame": 50,
+                    "durasiFrame": 115,
+                    "posisi": "atas",
+                    "gaya": "judul",
+                    "animasi": "pop"
+                }
+            ],
+            "sfx": [],
+            "transisi": {
+                "jenis": "zoom",
+                "durasiFrame": 8
+            }
+        },
+        {
+            "id": "adegan-2",
+            "bagianNaskah": "janji",
+            "mulaiFrame": 165,
+            "durasiFrame": 90,
+            "voiceover": "Dan alasannya bakal bikin kamu lega.",
+            "latar": "latar-blueprint",
+            "elemen": [
+                {
+                    "id": "pengukur-janji",
+                    "aset": "pengukur",
+                    "x": 540,
+                    "y": 900,
+                    "skala": 1.3,
+                    "rotasi": 0,
+                    "lapisan": 2,
+                    "cermin": false,
+                    "masuk": {
+                        "animasi": "pop",
+                        "frame": 0,
+                        "durasi": 15
+                    },
+                    "gerak": [
+                        {
+                            "animasi": "goyang",
+                            "bagian": "pengukur-jarum",
+                            "kecepatan": 0.8,
+                            "kekuatan": 40
+                        }
+                    ],
+                    "pindah": null,
+                    "keluar": null
+                }
+            ],
+            "teksLayar": [
+                {
+                    "teks": "ALASANNYA BIKIN LEGA",
+                    "mulaiFrame": 10,
+                    "durasiFrame": 80,
+                    "posisi": "atas",
+                    "gaya": "judul",
+                    "animasi": "pop"
+                }
+            ],
+            "sfx": [],
+            "transisi": {
+                "jenis": "fade",
+                "durasiFrame": 8
+            }
+        },
+        {
+            "id": "adegan-3",
+            "bagianNaskah": "bukti",
+            "mulaiFrame": 255,
+            "durasiFrame": 255,
+            "voiceover": "Namanya cute aggression. Peneliti Yale nemuin, orang yang lihat foto imut malah lebih banyak mecahin plastik gelembung.",
+            "latar": "latar-blueprint",
+            "elemen": [
+                {
+                    "id": "kucing-foto",
+                    "aset": "anak-kucing",
+                    "x": 320,
+                    "y": 620,
+                    "skala": 0.6,
+                    "rotasi": -6,
+                    "lapisan": 2,
+                    "cermin": false,
+                    "masuk": {
+                        "animasi": "pop",
+                        "frame": 70,
+                        "durasi": 12
+                    },
+                    "gerak": [
+                        {
+                            "animasi": "melayang",
+                            "bagian": null,
+                            "kecepatan": 0.5,
+                            "kekuatan": 8
+                        }
+                    ],
+                    "pindah": null,
+                    "keluar": null
+                },
+                {
+                    "id": "plastik-bukti",
+                    "aset": "plastik-gelembung",
+                    "x": 600,
+                    "y": 1130,
+                    "skala": 1.15,
+                    "rotasi": 4,
+                    "lapisan": 1,
+                    "cermin": false,
+                    "masuk": {
+                        "animasi": "geser-kanan",
+                        "frame": 90,
+                        "durasi": 15
+                    },
+                    "gerak": [
+                        {
+                            "animasi": "denyut",
+                            "bagian": "plastik-gelembung-pecah",
+                            "kecepatan": 2,
+                            "kekuatan": 6
+                        }
+                    ],
+                    "pindah": null,
+                    "keluar": null
+                }
+            ],
+            "teksLayar": [
+                {
+                    "teks": "CUTE AGGRESSION",
+                    "mulaiFrame": 0,
+                    "durasiFrame": 90,
+                    "posisi": "atas",
+                    "gaya": "judul",
+                    "animasi": "pop"
+                },
+                {
+                    "teks": "PENELITI YALE",
+                    "mulaiFrame": 45,
+                    "durasiFrame": 120,
+                    "posisi": {
+                        "x": 760,
+                        "y": 520
+                    },
+                    "gaya": "label",
+                    "animasi": "ketik"
+                },
+                {
+                    "teks": "POP! POP! POP!",
+                    "mulaiFrame": 210,
+                    "durasiFrame": 45,
+                    "posisi": {
+                        "x": 780,
+                        "y": 780
+                    },
+                    "gaya": "angka",
+                    "animasi": "pop"
+                }
+            ],
+            "sfx": [],
+            "transisi": {
+                "jenis": "potong",
+                "durasiFrame": 0
+            }
+        },
+        {
+            "id": "adegan-4",
+            "bagianNaskah": "isi",
+            "mulaiFrame": 510,
+            "durasiFrame": 210,
+            "voiceover": "Awalnya dikira cuma reaksi iseng. Ternyata makin imut sesuatu, makin kuat dorongan pengen nyubitnya.",
+            "latar": "latar-blueprint",
+            "elemen": [
+                {
+                    "id": "kucing-besar",
+                    "aset": "anak-kucing",
+                    "x": 540,
+                    "y": 780,
+                    "skala": 1.15,
+                    "rotasi": 0,
+                    "lapisan": 2,
+                    "cermin": false,
+                    "masuk": {
+                        "animasi": "zoom-in",
+                        "frame": 0,
+                        "durasi": 15
+                    },
+                    "gerak": [
+                        {
+                            "animasi": "goyang",
+                            "bagian": "anak-kucing-ekor",
+                            "kecepatan": 2,
+                            "kekuatan": 20
+                        },
+                        {
+                            "animasi": "kedip",
+                            "bagian": "anak-kucing-mata",
+                            "kecepatan": 0.6,
+                            "kekuatan": 1
+                        }
+                    ],
+                    "pindah": null,
+                    "keluar": null
+                },
+                {
+                    "id": "pengukur-naik",
+                    "aset": "pengukur",
+                    "x": 540,
+                    "y": 1300,
+                    "skala": 0.8,
+                    "rotasi": 0,
+                    "lapisan": 3,
+                    "cermin": false,
+                    "masuk": {
+                        "animasi": "geser-bawah",
+                        "frame": 60,
+                        "durasi": 15
+                    },
+                    "gerak": [
+                        {
+                            "animasi": "goyang",
+                            "bagian": "pengukur-jarum",
+                            "kecepatan": 2,
+                            "kekuatan": 55
+                        },
+                        {
+                            "animasi": "getar",
+                            "bagian": null,
+                            "kecepatan": 8,
+                            "kekuatan": 3
+                        }
+                    ],
+                    "pindah": null,
+                    "keluar": null
+                }
+            ],
+            "teksLayar": [
+                {
+                    "teks": "MAKIN IMUT",
+                    "mulaiFrame": 75,
+                    "durasiFrame": 60,
+                    "posisi": "atas",
+                    "gaya": "judul",
+                    "animasi": "pop"
+                },
+                {
+                    "teks": "MAKIN PENGEN NYUBIT",
+                    "mulaiFrame": 135,
+                    "durasiFrame": 75,
+                    "posisi": "atas",
+                    "gaya": "judul",
+                    "animasi": "pop"
+                }
+            ],
+            "sfx": [],
+            "transisi": {
+                "jenis": "geser",
+                "durasiFrame": 8
+            }
+        },
+        {
+            "id": "adegan-5",
+            "bagianNaskah": "isi",
+            "mulaiFrame": 720,
+            "durasiFrame": 390,
+            "voiceover": "Nah, di sini mulai aneh. Tahun dua ribu delapan belas, otak orang direkam pas lihat foto bayi hewan. Bagian emosi dan bagian rasa senang sama-sama nyala.",
+            "latar": "latar-blueprint",
+            "elemen": [
+                {
+                    "id": "otak-utama",
+                    "aset": "otak",
+                    "x": 540,
+                    "y": 900,
+                    "skala": 1.4,
+                    "rotasi": 0,
+                    "lapisan": 2,
+                    "cermin": false,
+                    "masuk": {
+                        "animasi": "gambar-garis",
+                        "frame": 60,
+                        "durasi": 30
+                    },
+                    "gerak": [
+                        {
+                            "animasi": "getar",
+                            "bagian": "otak-sinyal",
+                            "kecepatan": 4,
+                            "kekuatan": 3
+                        },
+                        {
+                            "animasi": "bersinar",
+                            "bagian": "otak-emosi",
+                            "kecepatan": 1.5,
+                            "kekuatan": 1
+                        },
+                        {
+                            "animasi": "bersinar",
+                            "bagian": "otak-senang",
+                            "kecepatan": 1.5,
+                            "kekuatan": 1
+                        }
+                    ],
+                    "pindah": null,
+                    "keluar": null
+                },
+                {
+                    "id": "kucing-bayi",
+                    "aset": "anak-kucing",
+                    "x": 170,
+                    "y": 520,
+                    "skala": 0.45,
+                    "rotasi": -8,
+                    "lapisan": 3,
+                    "cermin": false,
+                    "masuk": {
+                        "animasi": "pop",
+                        "frame": 195,
+                        "durasi": 12
+                    },
+                    "gerak": [
+                        {
+                            "animasi": "melayang",
+                            "bagian": null,
+                            "kecepatan": 0.6,
+                            "kekuatan": 6
+                        }
+                    ],
+                    "pindah": null,
+                    "keluar": null
+                }
+            ],
+            "teksLayar": [
+                {
+                    "teks": "NAH, INI ANEH",
+                    "mulaiFrame": 0,
+                    "durasiFrame": 75,
+                    "posisi": "atas",
+                    "gaya": "judul",
+                    "animasi": "pop"
+                },
+                {
+                    "teks": "2018",
+                    "mulaiFrame": 75,
+                    "durasiFrame": 115,
+                    "posisi": "atas",
+                    "gaya": "angka",
+                    "animasi": "pop"
+                },
+                {
+                    "teks": "EMOSI",
+                    "mulaiFrame": 270,
+                    "durasiFrame": 120,
+                    "posisi": {
+                        "x": 740,
+                        "y": 1270
+                    },
+                    "gaya": "label",
+                    "animasi": "ketik"
+                },
+                {
+                    "teks": "RASA SENANG",
+                    "mulaiFrame": 300,
+                    "durasiFrame": 90,
+                    "posisi": {
+                        "x": 350,
+                        "y": 1270
+                    },
+                    "gaya": "label",
+                    "animasi": "ketik"
+                }
+            ],
+            "sfx": [],
+            "transisi": {
+                "jenis": "fade",
+                "durasiFrame": 8
+            }
+        },
+        {
+            "id": "adegan-6",
+            "bagianNaskah": "twist",
+            "mulaiFrame": 1110,
+            "durasiFrame": 375,
+            "voiceover": "Kamu pikir itu tanda kamu jahat? Justru kebalikannya. Senangmu lagi kepenuhan, jadi otak nambahin rasa galak biar kamu nggak kewalahan. Sama kayak nangis pas bahagia.",
+            "latar": "latar-blueprint",
+            "elemen": [
+                {
+                    "id": "orang-gemas-twist",
+                    "aset": "orang",
+                    "x": 540,
+                    "y": 1250,
+                    "skala": 0.9,
+                    "rotasi": 0,
+                    "lapisan": 3,
+                    "cermin": false,
+                    "masuk": {
+                        "animasi": "muncul",
+                        "frame": 0,
+                        "durasi": 10
+                    },
+                    "gerak": [
+                        {
+                            "animasi": "getar",
+                            "bagian": "orang-tangan",
+                            "kecepatan": 6,
+                            "kekuatan": 4
+                        }
+                    ],
+                    "pindah": null,
+                    "keluar": {
+                        "animasi": "hilang",
+                        "frame": 285,
+                        "durasi": 15
+                    }
+                },
+                {
+                    "id": "timbangan-emosi",
+                    "aset": "timbangan",
+                    "x": 540,
+                    "y": 780,
+                    "skala": 1.1,
+                    "rotasi": 0,
+                    "lapisan": 2,
+                    "cermin": false,
+                    "masuk": {
+                        "animasi": "pop",
+                        "frame": 120,
+                        "durasi": 15
+                    },
+                    "gerak": [
+                        {
+                            "animasi": "goyang",
+                            "bagian": "timbangan-lengan",
+                            "kecepatan": 0.5,
+                            "kekuatan": 10
+                        }
+                    ],
+                    "pindah": null,
+                    "keluar": null
+                },
+                {
+                    "id": "orang-terharu-twist",
+                    "aset": "orang-terharu",
+                    "x": 540,
+                    "y": 1250,
+                    "skala": 0.9,
+                    "rotasi": 0,
+                    "lapisan": 3,
+                    "cermin": false,
+                    "masuk": {
+                        "animasi": "muncul",
+                        "frame": 300,
+                        "durasi": 15
+                    },
+                    "gerak": [
+                        {
+                            "animasi": "melayang",
+                            "bagian": "orang-terharu-air-mata",
+                            "kecepatan": 1,
+                            "kekuatan": 6
+                        },
+                        {
+                            "animasi": "kedip",
+                            "bagian": "orang-terharu-kilau",
+                            "kecepatan": 2,
+                            "kekuatan": 1
+                        }
+                    ],
+                    "pindah": null,
+                    "keluar": null
+                }
+            ],
+            "teksLayar": [
+                {
+                    "teks": "JAHAT?",
+                    "mulaiFrame": 0,
+                    "durasiFrame": 90,
+                    "posisi": "atas",
+                    "gaya": "judul",
+                    "animasi": "pop"
+                },
+                {
+                    "teks": "JUSTRU KEBALIKANNYA",
+                    "mulaiFrame": 90,
+                    "durasiFrame": 75,
+                    "posisi": "atas",
+                    "gaya": "judul",
+                    "animasi": "pop"
+                },
+                {
+                    "teks": "BIAR NGGAK KEWALAHAN",
+                    "mulaiFrame": 165,
+                    "durasiFrame": 135,
+                    "posisi": "atas",
+                    "gaya": "judul",
+                    "animasi": "pop"
+                },
+                {
+                    "teks": "KAYAK NANGIS BAHAGIA",
+                    "mulaiFrame": 300,
+                    "durasiFrame": 75,
+                    "posisi": "atas",
+                    "gaya": "judul",
+                    "animasi": "pop"
+                }
+            ],
+            "sfx": [],
+            "transisi": {
+                "jenis": "fade",
+                "durasiFrame": 8
+            }
+        },
+        {
+            "id": "adegan-7",
+            "bagianNaskah": "cta",
+            "mulaiFrame": 1485,
+            "durasiFrame": 315,
+            "voiceover": "Kamu tim nyubit atau tim gigit? Kalau kucing ini juga bikin gemes bgt, bilang di komen.",
+            "latar": "latar-blueprint",
+            "elemen": [
+                {
+                    "id": "kucing-cta",
+                    "aset": "anak-kucing",
+                    "x": 540,
+                    "y": 920,
+                    "skala": 1.15,
+                    "rotasi": 0,
+                    "lapisan": 2,
+                    "cermin": false,
+                    "masuk": {
+                        "animasi": "pop",
+                        "frame": 0,
+                        "durasi": 12
+                    },
+                    "gerak": [
+                        {
+                            "animasi": "goyang",
+                            "bagian": "anak-kucing-ekor",
+                            "kecepatan": 1.2,
+                            "kekuatan": 15
+                        },
+                        {
+                            "animasi": "kedip",
+                            "bagian": "anak-kucing-mata",
+                            "kecepatan": 0.5,
+                            "kekuatan": 1
+                        },
+                        {
+                            "animasi": "melayang",
+                            "bagian": null,
+                            "kecepatan": 0.4,
+                            "kekuatan": 6
+                        }
+                    ],
+                    "pindah": null,
+                    "keluar": null
+                },
+                {
+                    "id": "balon-cta",
+                    "aset": "balon-komen",
+                    "x": 800,
+                    "y": 1330,
+                    "skala": 0.55,
+                    "rotasi": 0,
+                    "lapisan": 3,
+                    "cermin": false,
+                    "masuk": {
+                        "animasi": "pop",
+                        "frame": 90,
+                        "durasi": 12
+                    },
+                    "gerak": [
+                        {
+                            "animasi": "kedip",
+                            "bagian": "balon-komen-titik",
+                            "kecepatan": 1.5,
+                            "kekuatan": 1
+                        }
+                    ],
+                    "pindah": null,
+                    "keluar": null
+                }
+            ],
+            "teksLayar": [
+                {
+                    "teks": "TIM NYUBIT ATAU GIGIT?",
+                    "mulaiFrame": 0,
+                    "durasiFrame": 315,
+                    "posisi": "atas",
+                    "gaya": "judul",
+                    "animasi": "pop"
+                },
+                {
+                    "teks": "GEMES BGT?",
+                    "mulaiFrame": 90,
+                    "durasiFrame": 225,
+                    "posisi": {
+                        "x": 540,
+                        "y": 560
+                    },
+                    "gaya": "label",
+                    "animasi": "ketik"
+                }
+            ],
+            "sfx": [],
+            "transisi": {
+                "jenis": "potong",
+                "durasiFrame": 0
+            }
+        }
+    ],
+    "subtitle": [
+        {
+            "teks": "Tau nggak sih",
+            "mulaiFrame": 0,
+            "selesaiFrame": 45,
+            "kataKunci": [
+                "Tau"
+            ]
+        },
+        {
+            "teks": "pengen gigit yang imut itu",
+            "mulaiFrame": 45,
+            "selesaiFrame": 120,
+            "kataKunci": [
+                "gigit"
+            ]
+        },
+        {
+            "teks": "ada nama ilmiahnya?",
+            "mulaiFrame": 120,
+            "selesaiFrame": 165,
+            "kataKunci": [
+                "ilmiahnya"
+            ]
+        },
+        {
+            "teks": "Dan alasannya",
+            "mulaiFrame": 165,
+            "selesaiFrame": 195,
+            "kataKunci": [
+                "alasannya"
+            ]
+        },
+        {
+            "teks": "bakal bikin kamu lega",
+            "mulaiFrame": 195,
+            "selesaiFrame": 255,
+            "kataKunci": [
+                "lega"
+            ]
+        },
+        {
+            "teks": "Namanya cute aggression",
+            "mulaiFrame": 255,
+            "selesaiFrame": 300,
+            "kataKunci": [
+                "aggression"
+            ]
+        },
+        {
+            "teks": "Peneliti Yale nemuin",
+            "mulaiFrame": 300,
+            "selesaiFrame": 345,
+            "kataKunci": [
+                "Yale"
+            ]
+        },
+        {
+            "teks": "orang yang lihat foto imut",
+            "mulaiFrame": 345,
+            "selesaiFrame": 420,
+            "kataKunci": [
+                "imut"
+            ]
+        },
+        {
+            "teks": "malah lebih banyak",
+            "mulaiFrame": 420,
+            "selesaiFrame": 465,
+            "kataKunci": [
+                "banyak"
+            ]
+        },
+        {
+            "teks": "mecahin plastik gelembung",
+            "mulaiFrame": 465,
+            "selesaiFrame": 510,
+            "kataKunci": [
+                "gelembung"
+            ]
+        },
+        {
+            "teks": "Awalnya dikira",
+            "mulaiFrame": 510,
+            "selesaiFrame": 540,
+            "kataKunci": [
+                "dikira"
+            ]
+        },
+        {
+            "teks": "cuma reaksi iseng",
+            "mulaiFrame": 540,
+            "selesaiFrame": 585,
+            "kataKunci": [
+                "iseng"
+            ]
+        },
+        {
+            "teks": "Ternyata makin imut sesuatu",
+            "mulaiFrame": 585,
+            "selesaiFrame": 645,
+            "kataKunci": [
+                "imut"
+            ]
+        },
+        {
+            "teks": "makin kuat dorongan",
+            "mulaiFrame": 645,
+            "selesaiFrame": 690,
+            "kataKunci": [
+                "kuat"
+            ]
+        },
+        {
+            "teks": "pengen nyubitnya",
+            "mulaiFrame": 690,
+            "selesaiFrame": 720,
+            "kataKunci": [
+                "nyubitnya"
+            ]
+        },
+        {
+            "teks": "Nah, di sini mulai aneh",
+            "mulaiFrame": 720,
+            "selesaiFrame": 795,
+            "kataKunci": [
+                "aneh"
+            ]
+        },
+        {
+            "teks": "Tahun 2018",
+            "mulaiFrame": 795,
+            "selesaiFrame": 870,
+            "kataKunci": [
+                "2018"
+            ]
+        },
+        {
+            "teks": "otak orang direkam",
+            "mulaiFrame": 870,
+            "selesaiFrame": 915,
+            "kataKunci": [
+                "otak"
+            ]
+        },
+        {
+            "teks": "pas lihat foto bayi hewan",
+            "mulaiFrame": 915,
+            "selesaiFrame": 990,
+            "kataKunci": [
+                "bayi"
+            ]
+        },
+        {
+            "teks": "Bagian emosi",
+            "mulaiFrame": 990,
+            "selesaiFrame": 1020,
+            "kataKunci": [
+                "emosi"
+            ]
+        },
+        {
+            "teks": "dan bagian rasa senang",
+            "mulaiFrame": 1020,
+            "selesaiFrame": 1080,
+            "kataKunci": [
+                "senang"
+            ]
+        },
+        {
+            "teks": "sama-sama nyala",
+            "mulaiFrame": 1080,
+            "selesaiFrame": 1110,
+            "kataKunci": [
+                "nyala"
+            ]
+        },
+        {
+            "teks": "Kamu pikir",
+            "mulaiFrame": 1110,
+            "selesaiFrame": 1140,
+            "kataKunci": [
+                "pikir"
+            ]
+        },
+        {
+            "teks": "itu tanda kamu jahat?",
+            "mulaiFrame": 1140,
+            "selesaiFrame": 1200,
+            "kataKunci": [
+                "jahat"
+            ]
+        },
+        {
+            "teks": "Justru kebalikannya",
+            "mulaiFrame": 1200,
+            "selesaiFrame": 1230,
+            "kataKunci": [
+                "kebalikannya"
+            ]
+        },
+        {
+            "teks": "Senangmu lagi kepenuhan",
+            "mulaiFrame": 1230,
+            "selesaiFrame": 1275,
+            "kataKunci": [
+                "kepenuhan"
+            ]
+        },
+        {
+            "teks": "jadi otak nambahin rasa galak",
+            "mulaiFrame": 1275,
+            "selesaiFrame": 1350,
+            "kataKunci": [
+                "galak"
+            ]
+        },
+        {
+            "teks": "biar kamu nggak kewalahan",
+            "mulaiFrame": 1350,
+            "selesaiFrame": 1410,
+            "kataKunci": [
+                "kewalahan"
+            ]
+        },
+        {
+            "teks": "Sama kayak nangis pas bahagia",
+            "mulaiFrame": 1410,
+            "selesaiFrame": 1485,
+            "kataKunci": [
+                "bahagia"
+            ]
+        },
+        {
+            "teks": "Kamu tim nyubit",
+            "mulaiFrame": 1485,
+            "selesaiFrame": 1530,
+            "kataKunci": [
+                "nyubit"
+            ]
+        },
+        {
+            "teks": "atau tim gigit?",
+            "mulaiFrame": 1530,
+            "selesaiFrame": 1575,
+            "kataKunci": [
+                "gigit"
+            ]
+        },
+        {
+            "teks": "Kalau kucing ini juga",
+            "mulaiFrame": 1575,
+            "selesaiFrame": 1635,
+            "kataKunci": [
+                "kucing"
+            ]
+        },
+        {
+            "teks": "bikin gemes bgt",
+            "mulaiFrame": 1635,
+            "selesaiFrame": 1680,
+            "kataKunci": [
+                "gemes"
+            ]
+        },
+        {
+            "teks": "bilang di komen",
+            "mulaiFrame": 1680,
+            "selesaiFrame": 1800,
+            "kataKunci": [
+                "komen"
+            ]
+        }
+    ]
+}

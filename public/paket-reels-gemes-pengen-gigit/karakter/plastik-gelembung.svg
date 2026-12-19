@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <g id="plastik-gelembung-ukur" fill="none" stroke="#8fc1ff" stroke-width="2.5">
+    <path d="M70 476H442" stroke-dasharray="8 6"/>
+    <path d="M70 464V488M442 464V488M476 70V442M464 70H488M464 442H488"/>
+  </g>
+  <g id="plastik-gelembung-lembar" stroke="#e8f1ff" stroke-width="4">
+    <rect x="70" y="70" width="372" height="372" rx="14" fill="#8fc1ff" fill-opacity="0.12" stroke-width="6"/>
+    <g fill="#8fc1ff" fill-opacity="0.25">
+      <circle cx="112" cy="112" r="26"/><circle cx="184" cy="112" r="26"/><circle cx="256" cy="112" r="26"/><circle cx="328" cy="112" r="26"/><circle cx="400" cy="112" r="26"/>
+      <circle cx="112" cy="184" r="26"/><circle cx="256" cy="184" r="26"/><circle cx="328" cy="184" r="26"/><circle cx="400" cy="184" r="26"/>
+      <circle cx="112" cy="256" r="26"/><circle cx="184" cy="256" r="26"/><circle cx="256" cy="256" r="26"/><circle cx="400" cy="256" r="26"/>
+      <circle cx="112" cy="328" r="26"/><circle cx="184" cy="328" r="26"/><circle cx="256" cy="328" r="26"/><circle cx="328" cy="328" r="26"/><circle cx="400" cy="328" r="26"/>
+      <circle cx="112" cy="400" r="26"/><circle cx="184" cy="400" r="26"/><circle cx="328" cy="400" r="26"/><circle cx="400" cy="400" r="26"/>
+    </g>
+    <path d="M100 104Q106 96 116 96M172 104Q178 96 188 96M244 104Q250 96 260 96M316 104Q322 96 332 96M388 104Q394 96 404 96" fill="none" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g id="plastik-gelembung-pecah" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M164 184L174 176L182 188L192 176L204 186L194 196L184 190L172 198Z" stroke="#e8f1ff" stroke-width="3"/>
+    <path d="M308 256L318 248L326 260L336 248L348 258L338 268L328 262L316 270Z" stroke="#e8f1ff" stroke-width="3"/>
+    <path d="M236 400L246 392L254 404L264 392L276 402L266 412L256 406L244 414Z" stroke="#e8f1ff" stroke-width="3"/>
+    <path d="M184 146V132M184 222V236M146 184H132M222 184H236M157 157L147 147M211 211L221 221M211 157L221 147M157 211L147 221" stroke="#ffd166" stroke-width="4"/>
+    <path d="M328 218V204M328 294V308M290 256H276M366 256H380M301 229L291 219M355 283L365 293M355 229L365 219M301 283L291 293" stroke="#ffd166" stroke-width="4"/>
+    <path d="M256 362V348M256 438V452M218 400H204M294 400H308M229 373L219 363M283 427L293 437M283 373L293 363M229 427L219 437" stroke="#ffd166" stroke-width="4"/>
+  </g>
+</svg>

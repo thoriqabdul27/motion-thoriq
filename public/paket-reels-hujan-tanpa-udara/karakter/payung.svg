@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <g id="payung-gagang">
+    <path d="M256 250V420C256 456 212 456 212 424" fill="none" stroke="#e8f4fb" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  <g id="payung-kain">
+    <path d="M56 250C70 140 160 80 256 80C352 80 442 140 456 250C424 228 392 228 356 250C324 228 288 228 256 250C224 228 188 228 156 250C120 228 88 228 56 250Z" fill="#4cc3f0" stroke="#e8f4fb" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M256 80C220 130 196 190 156 250M256 80C292 130 316 190 356 250M256 80V250" fill="none" stroke="#0f1e33" stroke-width="5" opacity="0.5"/>
+  </g>
+  <g id="payung-titik-hantam" fill="#ffb400">
+    <path d="M150 128l10 -26 8 26 26 -6 -18 20 20 16 -26 0 -6 26 -10 -24 -24 10 14 -22 -20 -16z"/>
+    <path d="M330 116l8 -20 6 20 20 -4 -14 16 16 12 -20 0 -4 20 -8 -18 -18 8 10 -18 -16 -12z"/>
+  </g>
+</svg>

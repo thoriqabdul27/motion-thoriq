@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <g id="tetesan-burger-badan">
+    <path d="M96 320C96 210 180 160 256 160C332 160 416 210 416 320C416 344 398 352 374 346C330 334 294 328 256 328C218 328 182 334 138 346C114 352 96 344 96 320Z" fill="#4cc3f0"/>
+    <path d="M150 312C150 246 200 214 256 214C312 214 362 246 362 312C330 304 292 300 256 300C220 300 182 304 150 312Z" fill="#0f1e33" opacity="0.35"/>
+    <path d="M110 300H402" stroke="#ffb400" stroke-width="5" stroke-dasharray="12 9"/>
+    <path d="M96 320C96 210 180 160 256 160C332 160 416 210 416 320C416 344 398 352 374 346C330 334 294 328 256 328C218 328 182 334 138 346C114 352 96 344 96 320Z" fill="none" stroke="#e8f4fb" stroke-width="6"/>
+  </g>
+  <g id="tetesan-burger-kilau">
+    <ellipse cx="190" cy="220" rx="40" ry="18" fill="#e8f4fb" opacity="0.85" transform="rotate(-20 190 220)"/>
+  </g>
+</svg>

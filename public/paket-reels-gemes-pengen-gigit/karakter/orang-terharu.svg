@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <g id="orang-terharu-ukur" fill="none" stroke="#8fc1ff" stroke-width="2" stroke-dasharray="6 8" stroke-opacity="0.6">
+    <path d="M256 70V500M110 190H402"/>
+  </g>
+  <g id="orang-terharu-badan" stroke="#e8f1ff" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M110 512C114 380 170 330 256 326C342 330 398 380 402 512Z" fill="#8fc1ff" fill-opacity="0.18"/>
+    <path d="M140 480Q170 436 204 426M372 480Q342 436 308 426" fill="none"/>
+    <ellipse cx="256" cy="420" rx="70" ry="44" fill="#1d4e89"/>
+    <ellipse cx="256" cy="420" rx="70" ry="44" fill="#8fc1ff" fill-opacity="0.25"/>
+    <path d="M216 404V436M236 400V440M256 398V442M276 400V440M296 404V436" fill="none" stroke-width="3"/>
+  </g>
+  <g id="orang-terharu-kepala" data-poros="256 320" stroke="#e8f1ff" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="232" y="270" width="48" height="60" fill="#1d4e89"/>
+    <circle cx="256" cy="190" r="100" fill="#1d4e89"/>
+    <circle cx="256" cy="190" r="100" fill="#8fc1ff" fill-opacity="0.18"/>
+    <path d="M160 170C160 100 210 78 256 82C310 78 356 104 354 168C330 140 300 126 270 132C240 120 200 132 160 170Z" fill="#8fc1ff" fill-opacity="0.45"/>
+    <path d="M192 198Q211 176 230 198M282 198Q301 176 320 198" fill="none" stroke-width="7"/>
+    <g fill="#ffd166" fill-opacity="0.6" stroke="none">
+      <ellipse cx="186" cy="236" rx="20" ry="11"/>
+      <ellipse cx="326" cy="236" rx="20" ry="11"/>
+    </g>
+    <path d="M226 244Q256 284 286 244Z" fill="#0e2f5a" stroke-width="4"/>
+  </g>
+  <g id="orang-terharu-air-mata" fill="#8fc1ff" stroke="#e8f1ff" stroke-width="3">
+    <path d="M211 208C200 232 203 250 213 250C223 250 226 232 215 208Z"/>
+    <path d="M297 208C286 232 289 250 299 250C309 250 312 232 301 208Z"/>
+  </g>
+  <g id="orang-terharu-kilau" fill="#ffd166">
+    <path d="M420 92L428 114L450 122L428 130L420 152L412 130L390 122L412 114Z"/>
+    <path d="M92 120L97 134L111 139L97 144L92 158L87 144L73 139L87 134Z"/>
+  </g>
+</svg>

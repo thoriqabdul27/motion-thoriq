@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <g id="kerikil-garis-laju" stroke="#e8f4fb" stroke-width="8" stroke-linecap="round" opacity="0.55">
+    <path d="M196 40V140M256 24V150M316 40V140"/>
+  </g>
+  <g id="kerikil-badan">
+    <path d="M140 250L210 180L320 176L392 236L404 330L340 410L210 420L128 350Z" fill="#e8f4fb" stroke="#081120" stroke-width="8" stroke-linejoin="round"/>
+  </g>
+  <g id="kerikil-lapisan" fill="none" stroke-width="10" stroke-linecap="round">
+    <path d="M150 280C220 262 300 266 396 286" stroke="#ffb400" opacity="0.8"/>
+    <path d="M140 330C230 316 320 322 400 336" stroke="#4cc3f0" opacity="0.8"/>
+    <path d="M170 380C240 370 300 372 360 384" stroke="#0f1e33" opacity="0.5"/>
+  </g>
+</svg>

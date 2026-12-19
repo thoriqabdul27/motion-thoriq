@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <g id="pengukur-badan" stroke="#e8f1ff" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M46 330A210 210 0 0 1 466 330V360H46Z" fill="#8fc1ff" fill-opacity="0.15" stroke-width="5"/>
+    <path d="M66 320A190 190 0 0 1 446 320" fill="none" stroke-width="8"/>
+    <path d="M420.5 225A190 190 0 0 1 446 320" fill="none" stroke="#ffd166" stroke-width="16"/>
+    <path d="M66 320H86M91.5 225L108.8 235M161 155.5L171 172.8M256 130V150M351 155.5L341 172.8M420.5 225L403.2 235M446 320H426" fill="none" stroke-width="5"/>
+    <path d="M100 320A156 156 0 0 1 412 320" fill="none" stroke="#8fc1ff" stroke-width="2" stroke-dasharray="6 8"/>
+    <rect x="136" y="384" width="240" height="64" rx="12" fill="#8fc1ff" fill-opacity="0.15" stroke-width="5"/>
+    <path d="M152 400H360" fill="none" stroke="#8fc1ff" stroke-width="2" stroke-dasharray="6 6"/>
+    <path d="M256 436C236 422 240 404 256 414C272 404 276 422 256 436Z" fill="#ffd166" stroke="none"/>
+  </g>
+  <g id="pengukur-jarum" data-poros="256 320" stroke="#e8f1ff" stroke-width="3" stroke-linejoin="round">
+    <path d="M248 320L256 150L264 320Z" fill="#ffd166"/>
+  </g>
+  <g id="pengukur-poros" stroke="#e8f1ff" stroke-width="4">
+    <circle cx="256" cy="320" r="16" fill="#0e2f5a"/>
+  </g>
+</svg>

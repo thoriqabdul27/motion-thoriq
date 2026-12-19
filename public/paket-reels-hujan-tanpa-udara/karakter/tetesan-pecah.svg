@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <g id="tetesan-pecah-kiri">
+    <circle cx="168" cy="262" r="78" fill="#4cc3f0"/>
+    <path d="M168 262L246 262A78 78 0 0 1 168 340Z" fill="#0f1e33" opacity="0.4"/>
+    <circle cx="168" cy="262" r="78" fill="none" stroke="#e8f4fb" stroke-width="6"/>
+    <ellipse cx="140" cy="230" rx="20" ry="12" fill="#e8f4fb" opacity="0.85"/>
+  </g>
+  <g id="tetesan-pecah-kanan">
+    <circle cx="358" cy="290" r="64" fill="#4cc3f0"/>
+    <path d="M358 290L422 290A64 64 0 0 1 358 354Z" fill="#0f1e33" opacity="0.4"/>
+    <circle cx="358" cy="290" r="64" fill="none" stroke="#e8f4fb" stroke-width="6"/>
+    <ellipse cx="336" cy="264" rx="16" ry="10" fill="#e8f4fb" opacity="0.85"/>
+  </g>
+  <g id="tetesan-pecah-serpih" fill="#4cc3f0" stroke="#e8f4fb" stroke-width="3">
+    <circle cx="262" cy="180" r="16"/><circle cx="276" cy="384" r="13"/><circle cx="92" cy="380" r="11"/>
+    <circle cx="440" cy="172" r="12"/><circle cx="262" cy="276" r="10"/>
+  </g>
+  <g id="tetesan-pecah-garis" stroke="#ffb400" stroke-width="7" stroke-linecap="round" fill="none">
+    <path d="M250 120L236 150M300 130L284 160M224 410L246 380M310 420L296 392"/>
+  </g>
+</svg>

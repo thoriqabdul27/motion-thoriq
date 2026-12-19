@@ -1,0 +1,332 @@
+{
+  "meta": {
+    "judul": "Hujan tanpa hambatan udara",
+    "folder": "paket-reels-hujan-tanpa-udara",
+    "akun": "@freaknfact",
+    "bahasa": "id",
+    "gayaVisual": "Penampang × cara kerja",
+    "font": "Anton",
+    "pengisiSuara": "Wyman",
+    "fps": 30,
+    "lebar": 1080,
+    "tinggi": 1920,
+    "durasiDetik": 71,
+    "durasiFrame": 2130
+  },
+  "palet": { "latar": "#0f1e33", "utama": "#4cc3f0", "aksen": "#ffb400", "gelap": "#081120", "terang": "#e8f4fb", "sekunder": "#ff5d5d" },
+  "audio": { "voiceover": null, "musik": null, "volumeMusik": 0.15 },
+  "aset": [
+    { "id": "latar-langit", "file": "paket-reels-hujan-tanpa-udara/karakter/latar-langit.svg", "jenis": "latar", "bagian": ["latar-langit-lapisan", "latar-langit-hujan-tipis", "latar-langit-garis-ukur", "latar-langit-tanah"] },
+    { "id": "awan", "file": "paket-reels-hujan-tanpa-udara/karakter/awan.svg", "jenis": "properti", "bagian": ["awan-badan", "awan-garis-potong", "awan-tetes"] },
+    { "id": "tetesan", "file": "paket-reels-hujan-tanpa-udara/karakter/tetesan.svg", "jenis": "karakter", "bagian": ["tetesan-garis-laju", "tetesan-badan", "tetesan-kilau"] },
+    { "id": "tetesan-airmata", "file": "paket-reels-hujan-tanpa-udara/karakter/tetesan-airmata.svg", "jenis": "karakter", "bagian": ["tetesan-airmata-badan", "tetesan-airmata-kilau"] },
+    { "id": "tetesan-burger", "file": "paket-reels-hujan-tanpa-udara/karakter/tetesan-burger.svg", "jenis": "karakter", "bagian": ["tetesan-burger-badan", "tetesan-burger-kilau"] },
+    { "id": "tetesan-pecah", "file": "paket-reels-hujan-tanpa-udara/karakter/tetesan-pecah.svg", "jenis": "karakter", "bagian": ["tetesan-pecah-kiri", "tetesan-pecah-kanan", "tetesan-pecah-serpih", "tetesan-pecah-garis"] },
+    { "id": "speedometer", "file": "paket-reels-hujan-tanpa-udara/karakter/speedometer.svg", "jenis": "properti", "bagian": ["speedometer-badan", "speedometer-zona-merah", "speedometer-jarum"] },
+    { "id": "mobil-balap", "file": "paket-reels-hujan-tanpa-udara/karakter/mobil-balap.svg", "jenis": "properti", "bagian": ["mobil-balap-badan", "mobil-balap-mesin", "mobil-balap-roda-belakang", "mobil-balap-roda-depan"] },
+    { "id": "kerikil", "file": "paket-reels-hujan-tanpa-udara/karakter/kerikil.svg", "jenis": "properti", "bagian": ["kerikil-garis-laju", "kerikil-badan", "kerikil-lapisan"] },
+    { "id": "payung", "file": "paket-reels-hujan-tanpa-udara/karakter/payung.svg", "jenis": "properti", "bagian": ["payung-gagang", "payung-kain", "payung-titik-hantam"] },
+    { "id": "panah-udara", "file": "paket-reels-hujan-tanpa-udara/karakter/panah-udara.svg", "jenis": "properti", "bagian": ["panah-udara-molekul", "panah-udara-panah"] },
+    { "id": "tanda-silang", "file": "paket-reels-hujan-tanpa-udara/karakter/tanda-silang.svg", "jenis": "properti", "bagian": ["tanda-silang-garis"] }
+  ],
+  "adegan": [
+    {
+      "id": "adegan-1", "bagianNaskah": "hook", "mulaiFrame": 0, "durasiFrame": 150,
+      "voiceover": "Gimana jadinya kalau hujan jatuh tanpa ada udara yang ngerem?",
+      "latar": "latar-langit",
+      "elemen": [
+        {
+          "id": "awan-hook", "aset": "awan", "x": 540, "y": 420, "skala": 1.2, "rotasi": 0, "lapisan": 2, "cermin": false,
+          "masuk": { "animasi": "muncul", "frame": 0, "durasi": 10 },
+          "gerak": [ { "animasi": "melayang", "bagian": null, "kecepatan": 0.3, "kekuatan": 8 } ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "tetesan-hook", "aset": "tetesan", "x": 540, "y": 520, "skala": 0.6, "rotasi": 0, "lapisan": 3, "cermin": false,
+          "masuk": { "animasi": "pop", "frame": 5, "durasi": 10 },
+          "gerak": [ { "animasi": "getar", "bagian": "tetesan-garis-laju", "kecepatan": 6, "kekuatan": 4 } ],
+          "pindah": [ { "frame": 15, "x": 540, "y": 520 }, { "frame": 140, "x": 540, "y": 1350 } ],
+          "keluar": null
+        }
+      ],
+      "teksLayar": [ { "teks": "HUJAN TANPA UDARA?", "mulaiFrame": 8, "durasiFrame": 140, "posisi": "atas", "gaya": "judul", "animasi": "pop" } ],
+      "sfx": [],
+      "transisi": { "jenis": "potong", "durasiFrame": 0 }
+    },
+    {
+      "id": "adegan-2", "bagianNaskah": "janji", "mulaiFrame": 150, "durasiFrame": 135,
+      "voiceover": "Dan bagian terakhirnya bakal ngubah bayangan kamu soal hujan.",
+      "latar": "#0f1e33",
+      "elemen": [
+        {
+          "id": "airmata-janji", "aset": "tetesan-airmata", "x": 540, "y": 900, "skala": 1.3, "rotasi": 0, "lapisan": 2, "cermin": false,
+          "masuk": { "animasi": "zoom-in", "frame": 0, "durasi": 15 },
+          "gerak": [
+            { "animasi": "melayang", "bagian": null, "kecepatan": 0.5, "kekuatan": 12 },
+            { "animasi": "bersinar", "bagian": "tetesan-airmata-kilau", "kecepatan": 1, "kekuatan": 0.6 }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [ { "teks": "TUNGGU BAGIAN AKHIRNYA", "mulaiFrame": 10, "durasiFrame": 120, "posisi": { "x": 540, "y": 420 }, "gaya": "judul", "animasi": "pop" } ],
+      "sfx": [],
+      "transisi": { "jenis": "fade", "durasiFrame": 8 }
+    },
+    {
+      "id": "adegan-3", "bagianNaskah": "bukti", "mulaiFrame": 285, "durasiFrame": 285,
+      "voiceover": "Awalnya, tetesan hujan lahir di awan, sekitar dua kilometer di atas kepalamu. Tanpa udara, gravitasi terus menariknya makin cepat.",
+      "latar": "latar-langit",
+      "elemen": [
+        {
+          "id": "awan-bukti", "aset": "awan", "x": 540, "y": 400, "skala": 1.3, "rotasi": 0, "lapisan": 2, "cermin": false,
+          "masuk": { "animasi": "muncul", "frame": 0, "durasi": 12 },
+          "gerak": [ { "animasi": "denyut", "bagian": "awan-tetes", "kecepatan": 1, "kekuatan": 6 } ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "tetesan-bukti", "aset": "tetesan", "x": 540, "y": 470, "skala": 0.45, "rotasi": 0, "lapisan": 3, "cermin": false,
+          "masuk": { "animasi": "pop", "frame": 30, "durasi": 12 },
+          "gerak": [ { "animasi": "getar", "bagian": "tetesan-garis-laju", "kecepatan": 6, "kekuatan": 3 } ],
+          "pindah": [ { "frame": 140, "x": 540, "y": 470 }, { "frame": 280, "x": 540, "y": 1300 } ],
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        { "teks": "± 2 KM", "mulaiFrame": 60, "durasiFrame": 200, "posisi": { "x": 260, "y": 520 }, "gaya": "angka", "animasi": "pop" },
+        { "teks": "GRAVITASI TERUS MENARIK", "mulaiFrame": 160, "durasiFrame": 120, "posisi": { "x": 540, "y": 1450 }, "gaya": "label", "animasi": "ketik" }
+      ],
+      "sfx": [],
+      "transisi": { "jenis": "geser", "durasiFrame": 10 }
+    },
+    {
+      "id": "adegan-4", "bagianNaskah": "isi", "mulaiFrame": 570, "durasiFrame": 300,
+      "voiceover": "Hitungan fisika sederhana bilang, sampai di tanah kecepatannya sekitar tujuh ratus kilometer per jam. Hampir dua kali mobil balap F1.",
+      "latar": "#0f1e33",
+      "elemen": [
+        {
+          "id": "speedometer-isi", "aset": "speedometer", "x": 540, "y": 760, "skala": 1.6, "rotasi": 0, "lapisan": 2, "cermin": false,
+          "masuk": { "animasi": "tumbuh", "frame": 0, "durasi": 15 },
+          "gerak": [
+            { "animasi": "getar", "bagian": "speedometer-jarum", "kecepatan": 8, "kekuatan": 3 },
+            { "animasi": "bersinar", "bagian": "speedometer-zona-merah", "kecepatan": 1.5, "kekuatan": 0.8 }
+          ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "mobil-isi", "aset": "mobil-balap", "x": 200, "y": 1300, "skala": 1, "rotasi": 0, "lapisan": 3, "cermin": false,
+          "masuk": { "animasi": "geser-kiri", "frame": 165, "durasi": 15 },
+          "gerak": [
+            { "animasi": "putar", "bagian": "mobil-balap-roda-depan", "kecepatan": 3, "kekuatan": 360 },
+            { "animasi": "putar", "bagian": "mobil-balap-roda-belakang", "kecepatan": 3, "kekuatan": 360 },
+            { "animasi": "bersinar", "bagian": "mobil-balap-mesin", "kecepatan": 2, "kekuatan": 0.6 }
+          ],
+          "pindah": [ { "frame": 180, "x": 200, "y": 1300 }, { "frame": 295, "x": 880, "y": 1300 } ],
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        { "teks": "± 700 KM/JAM", "mulaiFrame": 75, "durasiFrame": 220, "posisi": { "x": 540, "y": 420 }, "gaya": "angka", "animasi": "pop" },
+        { "teks": "≈ 2× MOBIL F1", "mulaiFrame": 200, "durasiFrame": 95, "posisi": { "x": 540, "y": 1100 }, "gaya": "label", "animasi": "pop" }
+      ],
+      "sfx": [],
+      "transisi": { "jenis": "zoom", "durasiFrame": 10 }
+    },
+    {
+      "id": "adegan-5", "bagianNaskah": "isi", "mulaiFrame": 870, "durasiFrame": 270,
+      "voiceover": "Tapi ini belum apa-apa. Energi satu tetesan jadi ratusan kali lipat hujan biasa. Rasanya kayak dilempar kerikil, terus-terusan.",
+      "latar": "#0f1e33",
+      "elemen": [
+        {
+          "id": "tetesan-energi", "aset": "tetesan", "x": 540, "y": 640, "skala": 0.8, "rotasi": 0, "lapisan": 2, "cermin": false,
+          "masuk": { "animasi": "pop", "frame": 0, "durasi": 10 },
+          "gerak": [ { "animasi": "denyut", "bagian": "tetesan-badan", "kecepatan": 2, "kekuatan": 8 } ],
+          "pindah": null,
+          "keluar": { "animasi": "pop-keluar", "frame": 120, "durasi": 10 }
+        },
+        {
+          "id": "kerikil-energi", "aset": "kerikil", "x": 540, "y": 640, "skala": 0.9, "rotasi": 0, "lapisan": 3, "cermin": false,
+          "masuk": { "animasi": "pop", "frame": 125, "durasi": 12 },
+          "gerak": [ { "animasi": "getar", "bagian": "kerikil-garis-laju", "kecepatan": 6, "kekuatan": 4 } ],
+          "pindah": [ { "frame": 140, "x": 540, "y": 640 }, { "frame": 200, "x": 540, "y": 1000 } ],
+          "keluar": null
+        },
+        {
+          "id": "payung-energi", "aset": "payung", "x": 540, "y": 1250, "skala": 1.3, "rotasi": 0, "lapisan": 2, "cermin": false,
+          "masuk": { "animasi": "geser-bawah", "frame": 100, "durasi": 15 },
+          "gerak": [
+            { "animasi": "getar", "bagian": "payung-kain", "kecepatan": 10, "kekuatan": 6 },
+            { "animasi": "kedip", "bagian": "payung-titik-hantam", "kecepatan": 4, "kekuatan": 1 }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        { "teks": "RATUSAN KALI ENERGI", "mulaiFrame": 40, "durasiFrame": 150, "posisi": { "x": 540, "y": 360 }, "gaya": "angka", "animasi": "pop" },
+        { "teks": "KAYAK DILEMPAR KERIKIL", "mulaiFrame": 200, "durasiFrame": 65, "posisi": { "x": 540, "y": 1480 }, "gaya": "label", "animasi": "pop" }
+      ],
+      "sfx": [],
+      "transisi": { "jenis": "potong", "durasiFrame": 0 }
+    },
+    {
+      "id": "adegan-6", "bagianNaskah": "isi", "mulaiFrame": 1140, "durasiFrame": 390,
+      "voiceover": "Di sini mulai aneh. Makin cepat tetesan jatuh, makin kuat udara menahannya, sampai kecepatannya mentok. Yang terbesar pun cuma sekitar tiga puluh enam kilometer per jam.",
+      "latar": "latar-langit",
+      "elemen": [
+        {
+          "id": "tetesan-rem", "aset": "tetesan", "x": 540, "y": 450, "skala": 0.9, "rotasi": 0, "lapisan": 3, "cermin": false,
+          "masuk": { "animasi": "muncul", "frame": 0, "durasi": 10 },
+          "gerak": [ { "animasi": "melayang", "bagian": null, "kecepatan": 0.5, "kekuatan": 6 } ],
+          "pindah": [ { "frame": 0, "x": 540, "y": 450 }, { "frame": 150, "x": 540, "y": 800 }, { "frame": 380, "x": 540, "y": 860 } ],
+          "keluar": null
+        },
+        {
+          "id": "panah-rem", "aset": "panah-udara", "x": 540, "y": 1120, "skala": 1.1, "rotasi": 0, "lapisan": 2, "cermin": false,
+          "masuk": { "animasi": "geser-bawah", "frame": 90, "durasi": 15 },
+          "gerak": [
+            { "animasi": "denyut", "bagian": "panah-udara-panah", "kecepatan": 2, "kekuatan": 10 },
+            { "animasi": "getar", "bagian": "panah-udara-molekul", "kecepatan": 5, "kekuatan": 3 }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        { "teks": "DI SINI MULAI ANEH", "mulaiFrame": 0, "durasiFrame": 60, "posisi": "atas", "gaya": "judul", "animasi": "pop" },
+        { "teks": "HAMBATAN UDARA", "mulaiFrame": 100, "durasiFrame": 150, "posisi": { "x": 540, "y": 1440 }, "gaya": "label", "animasi": "ketik" },
+        { "teks": "MENTOK ± 36 KM/JAM", "mulaiFrame": 240, "durasiFrame": 145, "posisi": { "x": 540, "y": 420 }, "gaya": "angka", "animasi": "pop" }
+      ],
+      "sfx": [],
+      "transisi": { "jenis": "fade", "durasiFrame": 8 }
+    },
+    {
+      "id": "adegan-7", "bagianNaskah": "twist", "mulaiFrame": 1530, "durasiFrame": 360,
+      "voiceover": "Kamu pasti ngebayangin tetesan hujan kayak air mata, kan? Salah. Udara menekan bagian bawahnya sampai pipih kayak roti burger. Kalau kebesaran, dia pecah sendiri.",
+      "latar": "#0f1e33",
+      "elemen": [
+        {
+          "id": "airmata-twist", "aset": "tetesan-airmata", "x": 540, "y": 820, "skala": 1.2, "rotasi": 0, "lapisan": 2, "cermin": false,
+          "masuk": { "animasi": "pop", "frame": 0, "durasi": 12 },
+          "gerak": [ { "animasi": "melayang", "bagian": null, "kecepatan": 0.5, "kekuatan": 8 } ],
+          "pindah": null,
+          "keluar": { "animasi": "pop-keluar", "frame": 130, "durasi": 10 }
+        },
+        {
+          "id": "silang-twist", "aset": "tanda-silang", "x": 540, "y": 820, "skala": 1.3, "rotasi": 0, "lapisan": 4, "cermin": false,
+          "masuk": { "animasi": "pop", "frame": 70, "durasi": 8 },
+          "gerak": [ { "animasi": "getar", "bagian": "tanda-silang-garis", "kecepatan": 8, "kekuatan": 4 } ],
+          "pindah": null,
+          "keluar": { "animasi": "pop-keluar", "frame": 135, "durasi": 10 }
+        },
+        {
+          "id": "burger-twist", "aset": "tetesan-burger", "x": 540, "y": 820, "skala": 1.3, "rotasi": 0, "lapisan": 3, "cermin": false,
+          "masuk": { "animasi": "pop", "frame": 150, "durasi": 12 },
+          "gerak": [ { "animasi": "denyut", "bagian": "tetesan-burger-badan", "kecepatan": 1.5, "kekuatan": 6 } ],
+          "pindah": null,
+          "keluar": { "animasi": "zoom-out", "frame": 275, "durasi": 12 }
+        },
+        {
+          "id": "panah-twist", "aset": "panah-udara", "x": 540, "y": 1120, "skala": 0.9, "rotasi": 0, "lapisan": 2, "cermin": false,
+          "masuk": { "animasi": "geser-bawah", "frame": 160, "durasi": 12 },
+          "gerak": [ { "animasi": "denyut", "bagian": "panah-udara-panah", "kecepatan": 2, "kekuatan": 8 } ],
+          "pindah": null,
+          "keluar": { "animasi": "hilang", "frame": 275, "durasi": 12 }
+        },
+        {
+          "id": "pecah-twist", "aset": "tetesan-pecah", "x": 540, "y": 820, "skala": 1.3, "rotasi": 0, "lapisan": 3, "cermin": false,
+          "masuk": { "animasi": "pop", "frame": 290, "durasi": 12 },
+          "gerak": [
+            { "animasi": "getar", "bagian": "tetesan-pecah-serpih", "kecepatan": 6, "kekuatan": 5 },
+            { "animasi": "kedip", "bagian": "tetesan-pecah-garis", "kecepatan": 3, "kekuatan": 1 }
+          ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        { "teks": "KAYAK AIR MATA?", "mulaiFrame": 5, "durasiFrame": 60, "posisi": "atas", "gaya": "judul", "animasi": "pop" },
+        { "teks": "SALAH!", "mulaiFrame": 70, "durasiFrame": 75, "posisi": "atas", "gaya": "judul", "animasi": "pop" },
+        { "teks": "PIPIH KAYAK ROTI BURGER", "mulaiFrame": 150, "durasiFrame": 130, "posisi": "atas", "gaya": "judul", "animasi": "pop" },
+        { "teks": "KEBESARAN? PECAH!", "mulaiFrame": 288, "durasiFrame": 70, "posisi": "atas", "gaya": "judul", "animasi": "pop" }
+      ],
+      "sfx": [],
+      "transisi": { "jenis": "potong", "durasiFrame": 0 }
+    },
+    {
+      "id": "adegan-8", "bagianNaskah": "cta", "mulaiFrame": 1890, "durasiFrame": 240,
+      "voiceover": "Kamu lebih pilih hujan kerikil atau hujan burger? Kalau ini masih kurang aneh, bilang di komen.",
+      "latar": "latar-langit",
+      "elemen": [
+        {
+          "id": "kerikil-cta", "aset": "kerikil", "x": 300, "y": 900, "skala": 0.9, "rotasi": 0, "lapisan": 2, "cermin": false,
+          "masuk": { "animasi": "geser-kiri", "frame": 0, "durasi": 15 },
+          "gerak": [ { "animasi": "denyut", "bagian": null, "kecepatan": 1, "kekuatan": 6 } ],
+          "pindah": null,
+          "keluar": null
+        },
+        {
+          "id": "burger-cta", "aset": "tetesan-burger", "x": 780, "y": 900, "skala": 0.9, "rotasi": 0, "lapisan": 2, "cermin": false,
+          "masuk": { "animasi": "geser-kanan", "frame": 0, "durasi": 15 },
+          "gerak": [ { "animasi": "denyut", "bagian": "tetesan-burger-badan", "kecepatan": 1, "kekuatan": 6 } ],
+          "pindah": null,
+          "keluar": null
+        }
+      ],
+      "teksLayar": [
+        { "teks": "HUJAN KERIKIL ATAU BURGER?", "mulaiFrame": 10, "durasiFrame": 225, "posisi": { "x": 540, "y": 500 }, "gaya": "judul", "animasi": "pop" },
+        { "teks": "KURANG ANEH?", "mulaiFrame": 120, "durasiFrame": 118, "posisi": { "x": 540, "y": 1250 }, "gaya": "angka", "animasi": "pop" }
+      ],
+      "sfx": [],
+      "transisi": { "jenis": "potong", "durasiFrame": 0 }
+    }
+  ],
+  "subtitle": [
+    { "teks": "Gimana jadinya", "mulaiFrame": 0, "selesaiFrame": 30, "kataKunci": ["Gimana"] },
+    { "teks": "kalau hujan jatuh", "mulaiFrame": 30, "selesaiFrame": 75, "kataKunci": ["hujan"] },
+    { "teks": "tanpa ada udara yang ngerem?", "mulaiFrame": 75, "selesaiFrame": 150, "kataKunci": ["udara"] },
+    { "teks": "Dan bagian terakhirnya", "mulaiFrame": 150, "selesaiFrame": 195, "kataKunci": ["terakhirnya"] },
+    { "teks": "bakal ngubah bayangan kamu", "mulaiFrame": 195, "selesaiFrame": 255, "kataKunci": ["bayangan"] },
+    { "teks": "soal hujan", "mulaiFrame": 255, "selesaiFrame": 285, "kataKunci": ["hujan"] },
+    { "teks": "Awalnya, tetesan hujan", "mulaiFrame": 285, "selesaiFrame": 330, "kataKunci": ["tetesan"] },
+    { "teks": "lahir di awan", "mulaiFrame": 330, "selesaiFrame": 375, "kataKunci": ["awan"] },
+    { "teks": "sekitar 2 kilometer", "mulaiFrame": 375, "selesaiFrame": 420, "kataKunci": ["2"] },
+    { "teks": "di atas kepalamu", "mulaiFrame": 420, "selesaiFrame": 465, "kataKunci": ["kepalamu"] },
+    { "teks": "Tanpa udara, gravitasi", "mulaiFrame": 465, "selesaiFrame": 510, "kataKunci": ["gravitasi"] },
+    { "teks": "terus menariknya makin cepat", "mulaiFrame": 510, "selesaiFrame": 570, "kataKunci": ["cepat"] },
+    { "teks": "Hitungan fisika sederhana", "mulaiFrame": 570, "selesaiFrame": 615, "kataKunci": ["fisika"] },
+    { "teks": "bilang, sampai di tanah", "mulaiFrame": 615, "selesaiFrame": 675, "kataKunci": ["tanah"] },
+    { "teks": "kecepatannya sekitar", "mulaiFrame": 675, "selesaiFrame": 705, "kataKunci": ["kecepatannya"] },
+    { "teks": "700 kilometer per jam", "mulaiFrame": 705, "selesaiFrame": 780, "kataKunci": ["700"] },
+    { "teks": "Hampir dua kali", "mulaiFrame": 780, "selesaiFrame": 825, "kataKunci": ["dua"] },
+    { "teks": "mobil balap F1", "mulaiFrame": 825, "selesaiFrame": 870, "kataKunci": ["F1"] },
+    { "teks": "Tapi ini belum apa-apa", "mulaiFrame": 870, "selesaiFrame": 930, "kataKunci": ["belum"] },
+    { "teks": "Energi satu tetesan", "mulaiFrame": 930, "selesaiFrame": 975, "kataKunci": ["Energi"] },
+    { "teks": "jadi ratusan kali lipat", "mulaiFrame": 975, "selesaiFrame": 1035, "kataKunci": ["ratusan"] },
+    { "teks": "hujan biasa", "mulaiFrame": 1035, "selesaiFrame": 1065, "kataKunci": ["biasa"] },
+    { "teks": "Rasanya kayak", "mulaiFrame": 1065, "selesaiFrame": 1095, "kataKunci": ["Rasanya"] },
+    { "teks": "dilempar kerikil, terus-terusan", "mulaiFrame": 1095, "selesaiFrame": 1140, "kataKunci": ["kerikil"] },
+    { "teks": "Di sini mulai aneh", "mulaiFrame": 1140, "selesaiFrame": 1200, "kataKunci": ["aneh"] },
+    { "teks": "Makin cepat tetesan jatuh", "mulaiFrame": 1200, "selesaiFrame": 1260, "kataKunci": ["cepat"] },
+    { "teks": "makin kuat udara menahannya", "mulaiFrame": 1260, "selesaiFrame": 1320, "kataKunci": ["udara"] },
+    { "teks": "sampai kecepatannya mentok", "mulaiFrame": 1320, "selesaiFrame": 1365, "kataKunci": ["mentok"] },
+    { "teks": "Yang terbesar pun", "mulaiFrame": 1365, "selesaiFrame": 1410, "kataKunci": ["terbesar"] },
+    { "teks": "cuma sekitar 36", "mulaiFrame": 1410, "selesaiFrame": 1485, "kataKunci": ["36"] },
+    { "teks": "kilometer per jam", "mulaiFrame": 1485, "selesaiFrame": 1530, "kataKunci": ["kilometer"] },
+    { "teks": "Kamu pasti ngebayangin", "mulaiFrame": 1530, "selesaiFrame": 1575, "kataKunci": ["ngebayangin"] },
+    { "teks": "tetesan hujan", "mulaiFrame": 1575, "selesaiFrame": 1605, "kataKunci": ["tetesan"] },
+    { "teks": "kayak air mata, kan? Salah.", "mulaiFrame": 1605, "selesaiFrame": 1680, "kataKunci": ["Salah"] },
+    { "teks": "Udara menekan bagian bawahnya", "mulaiFrame": 1680, "selesaiFrame": 1740, "kataKunci": ["menekan"] },
+    { "teks": "sampai pipih kayak roti burger", "mulaiFrame": 1740, "selesaiFrame": 1815, "kataKunci": ["burger"] },
+    { "teks": "Kalau kebesaran", "mulaiFrame": 1815, "selesaiFrame": 1845, "kataKunci": ["kebesaran"] },
+    { "teks": "dia pecah sendiri", "mulaiFrame": 1845, "selesaiFrame": 1890, "kataKunci": ["pecah"] },
+    { "teks": "Kamu lebih pilih", "mulaiFrame": 1890, "selesaiFrame": 1935, "kataKunci": ["pilih"] },
+    { "teks": "hujan kerikil", "mulaiFrame": 1935, "selesaiFrame": 1965, "kataKunci": ["kerikil"] },
+    { "teks": "atau hujan burger?", "mulaiFrame": 1965, "selesaiFrame": 2010, "kataKunci": ["burger"] },
+    { "teks": "Kalau ini masih kurang aneh", "mulaiFrame": 2010, "selesaiFrame": 2085, "kataKunci": ["kurang aneh"] },
+    { "teks": "bilang di komen", "mulaiFrame": 2085, "selesaiFrame": 2130, "kataKunci": ["komen"] }
+  ]
+}

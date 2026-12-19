@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <g id="tetesan-airmata-badan">
+    <path d="M256 50C300 160 380 240 380 330A124 124 0 0 1 132 330C132 240 212 160 256 50Z" fill="#4cc3f0"/>
+    <path d="M256 140C284 210 336 262 336 330A80 80 0 0 1 176 330C176 262 228 210 256 140Z" fill="#0f1e33" opacity="0.3"/>
+    <path d="M256 50C300 160 380 240 380 330A124 124 0 0 1 132 330C132 240 212 160 256 50Z" fill="none" stroke="#e8f4fb" stroke-width="6"/>
+  </g>
+  <g id="tetesan-airmata-kilau">
+    <ellipse cx="200" cy="300" rx="22" ry="44" fill="#e8f4fb" opacity="0.85" transform="rotate(18 200 300)"/>
+  </g>
+</svg>

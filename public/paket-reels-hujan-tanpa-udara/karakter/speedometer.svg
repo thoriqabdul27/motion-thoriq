@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <g id="speedometer-badan">
+    <path d="M56 300A200 200 0 0 1 456 300Z" fill="#081120" stroke="#e8f4fb" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M100 300A156 156 0 0 1 412 300" fill="none" stroke="#4cc3f0" stroke-width="4" opacity="0.4"/>
+    <g stroke="#e8f4fb" stroke-width="6" stroke-linecap="round">
+      <path d="M106 300H81M126 225L104 212.5M181 170L168.5 148.4M256 150V125M331 170L343.5 148.4M385.9 225L407.6 212.5M406 300H431"/>
+    </g>
+    <rect x="186" y="300" width="140" height="70" rx="10" fill="#0f1e33" stroke="#e8f4fb" stroke-width="6"/>
+    <g fill="#4cc3f0" opacity="0.6">
+      <circle cx="216" cy="335" r="10"/><circle cx="256" cy="335" r="10"/><circle cx="296" cy="335" r="10"/>
+    </g>
+  </g>
+  <g id="speedometer-zona-merah">
+    <path d="M398.9 217.5A165 165 0 0 1 421 300" fill="none" stroke="#ff5d5d" stroke-width="26"/>
+  </g>
+  <g id="speedometer-jarum" data-poros="256 300">
+    <path d="M256 300L397 248.7" stroke="#ffb400" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="256" cy="300" r="20" fill="#ffb400" stroke="#081120" stroke-width="5"/>
+  </g>
+</svg>
